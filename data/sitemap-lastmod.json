@@ -1,6 +1,6 @@
 {
   "https://openingdoorsforu.com/": {
-    "hash": "7a1a39a52178e952",
+    "hash": "5b322ac5ff5dd236",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/about/": {
@@ -20,7 +20,7 @@
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/859-west-condos/": {
-    "hash": "2a57a7905d71cbfe",
+    "hash": "733950e5e0449e4b",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/beyond-the-sea/": {
@@ -28,7 +28,7 @@
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/california-condos/": {
-    "hash": "26fe0ebfd6870661",
+    "hash": "6735f2849dea284d",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/cove-at-waterways/": {
@@ -39,8 +39,20 @@
     "hash": "ed814d11c5facc1c",
     "lastmod": "2026-12-15"
   },
+  "https://openingdoorsforu.com/etobicoke/condo/empire-phoenix/": {
+    "hash": "62d8011381f20c05",
+    "lastmod": "2026-12-15"
+  },
+  "https://openingdoorsforu.com/etobicoke/condo/explorer-at-waterview/": {
+    "hash": "b6fff50735b54b86",
+    "lastmod": "2026-12-15"
+  },
   "https://openingdoorsforu.com/etobicoke/condo/grand-harbour/": {
     "hash": "3c7359a2bfb2f4cf",
+    "lastmod": "2026-12-15"
+  },
+  "https://openingdoorsforu.com/etobicoke/condo/key-west/": {
+    "hash": "af7b136b98e62639",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/lago/": {
@@ -48,23 +60,31 @@
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/longhaven-townhomes/": {
-    "hash": "d0ee2fc110c973ad",
+    "hash": "4a4c5ca3f9bc3093",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/marina-del-rey-i/": {
-    "hash": "97327468a8d626c8",
+    "hash": "ce43dde1320c04b3",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/marina-del-rey-ii/": {
-    "hash": "c2a7d75e477e7572",
+    "hash": "f2942cc627944705",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/marina-del-rey-iii/": {
-    "hash": "a38de6609acfbc4b",
+    "hash": "31f5c70f1da077a5",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/minto-longbranch/": {
-    "hash": "684cd88f812cc3c4",
+    "hash": "36414c6af5e61eda",
+    "lastmod": "2026-12-15"
+  },
+  "https://openingdoorsforu.com/etobicoke/condo/nautilus-at-waterview/": {
+    "hash": "d8d65f5e87438d4f",
+    "lastmod": "2026-12-15"
+  },
+  "https://openingdoorsforu.com/etobicoke/condo/nevis-at-waterview/": {
+    "hash": "06de9cb1096c82c8",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/newport-beach/": {
@@ -84,11 +104,11 @@
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/qube-condos/": {
-    "hash": "695043f47b84c5bf",
+    "hash": "7002db5b7be3d6bf",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/queensway-park-condos/": {
-    "hash": "d2515c139d345046",
+    "hash": "8b7f8c0ab33375b9",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/riva-del-lago/": {
@@ -100,27 +120,39 @@
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/the-legend-at-mystic-pointe/": {
-    "hash": "758e165fc1e29573",
+    "hash": "87de0a3b3649feca",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/the-queensview-at-backyard/": {
-    "hash": "ad39be8ad7079ddc",
+    "hash": "c30eab2d8621ae04",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/the-tides-at-mystic-pointe/": {
-    "hash": "fd86bdda07d2b7bd",
+    "hash": "a8109a4f1a16396e",
+    "lastmod": "2026-12-15"
+  },
+  "https://openingdoorsforu.com/etobicoke/condo/vita-on-the-lake/": {
+    "hash": "abeb727e7fbecbe0",
+    "lastmod": "2026-12-15"
+  },
+  "https://openingdoorsforu.com/etobicoke/condo/vita-two/": {
+    "hash": "78f6c3f90d743192",
+    "lastmod": "2026-12-15"
+  },
+  "https://openingdoorsforu.com/etobicoke/condo/voyager-i-ii-at-waterview/": {
+    "hash": "5917e3f8d6f1a67f",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/warehouse-lofts-at-mystic-pointe/": {
-    "hash": "02b77ba54f6efa1e",
+    "hash": "f3019e9f33ae95c4",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/waterford-terrace-townhomes/": {
-    "hash": "51f8fe669b22d8ca",
+    "hash": "89dda098b2bc5033",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/watermark-long-branch/": {
-    "hash": "3df65e1c27545531",
+    "hash": "88de1929cfb75f05",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/waterscapes/": {
@@ -128,15 +160,15 @@
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/westlake-phase-i/": {
-    "hash": "5e7409f2736238cb",
+    "hash": "79433b4dda6edd16",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/westlake-phase-ii/": {
-    "hash": "6748169c218646e8",
+    "hash": "9a4819970f8c6f60",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/condo/westlake-phase-iii/": {
-    "hash": "a9df89f591a37046",
+    "hash": "33df01eb071282eb",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/neighbourhoods/": {
@@ -148,7 +180,11 @@
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/neighbourhoods/humber-bay-shores/": {
-    "hash": "d283c74f2cf041c8",
+    "hash": "2f97fae5d5a1f3e4",
+    "lastmod": "2026-12-15"
+  },
+  "https://openingdoorsforu.com/etobicoke/neighbourhoods/humber-bay-shores/restaurants-and-farmers-market/": {
+    "hash": "37b4a6b55f82d4d0",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/neighbourhoods/long-branch/": {
@@ -156,7 +192,7 @@
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/neighbourhoods/mimico/": {
-    "hash": "247a648b663c2bfa",
+    "hash": "631baa662ed71f69",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/etobicoke/neighbourhoods/new-toronto/": {
@@ -188,7 +224,7 @@
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/mississauga/condo/absolute-world/": {
-    "hash": "1a467d3308a1d8ca",
+    "hash": "61c1b9128d5a0d93",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/mississauga/condo/limelight-north-tower/": {
@@ -196,7 +232,7 @@
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/mississauga/condo/m-city-i/": {
-    "hash": "b29a2bdf0ecd818b",
+    "hash": "5bbe84ee4fc01ec6",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/mississauga/condo/pinnacle-grand-park-ii/": {
@@ -212,27 +248,27 @@
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/north-york/condo/emerald-park/": {
-    "hash": "2297609a784a4b74",
+    "hash": "fee826c9763c322a",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/north-york/condo/gibson-square-north-tower/": {
-    "hash": "6294b727e19bc757",
+    "hash": "dc0c314d54dae5c6",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/north-york/condo/gibson-square-south-tower/": {
-    "hash": "f654f53dab6aa71a",
+    "hash": "be34178c4298c20a",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/north-york/condo/hullmark-centre-ii/": {
-    "hash": "4200e4170f9c638b",
+    "hash": "e52c3e3c36d521e8",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/north-york/condo/meridian-ii/": {
-    "hash": "aaaf5cdb70d33d34",
+    "hash": "136abf556457d698",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/north-york/condo/meridian/": {
-    "hash": "148f762f78b02748",
+    "hash": "40f35a904ddbcb53",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/privacy/": {
@@ -492,59 +528,59 @@
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/11-yv/": {
-    "hash": "561013bdc4741168",
+    "hash": "454d498ab427e6dc",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/aura-at-college-park/": {
-    "hash": "8add5e59ff297ef5",
+    "hash": "185cbbed330b3c21",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/ayc-condos/": {
-    "hash": "4d7f2a141145f26d",
+    "hash": "7ff9a429a561af9c",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/casa-iii/": {
-    "hash": "1e349ef3632a299d",
+    "hash": "e5b5fc01762a7d59",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/festival-tower/": {
-    "hash": "dcee1496a77fcec4",
+    "hash": "cae91c1746cf7d71",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/four-seasons-private-residences/": {
-    "hash": "76b65c2b9be2b67b",
+    "hash": "0efe0477b0edac28",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/harbour-plaza-residences/": {
-    "hash": "53c3080c2ab7078a",
+    "hash": "48e48853ec31d6b4",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/ice-condos/": {
-    "hash": "68d1e20fdb6aba99",
+    "hash": "0aabbf6a519186e9",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/jac-condos/": {
-    "hash": "6f1f9642c3299ade",
+    "hash": "5a264525c525d951",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/king-blue/": {
-    "hash": "0299b00dfbe9b4e5",
+    "hash": "790ea8894d52d855",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/l-tower/": {
-    "hash": "8db9e01c4b574322",
+    "hash": "d9cf51daceb2c7a2",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/maple-leaf-square/": {
-    "hash": "160f3e5a5f7279c0",
+    "hash": "d29747dc605216b1",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/massey-tower/": {
-    "hash": "6adb5d02a615a740",
+    "hash": "3d64e06038ca857e",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/nobu-residences/": {
-    "hash": "df8d436eef2bc5b3",
+    "hash": "5c7c68e89ba98619",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/novus-at-garrison-point/": {
@@ -552,39 +588,39 @@
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/one-bloor/": {
-    "hash": "c6ced2f546f8dd64",
+    "hash": "d35c4db7dcdb0ff1",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/panda-condos/": {
-    "hash": "6a7bfedc1a004871",
+    "hash": "de3469cdb682481f",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/residences-of-the-ritz-carlton/": {
-    "hash": "557ba096ec09ece0",
+    "hash": "89bf4278bb4838d8",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/shangri-la-residences/": {
-    "hash": "b5322f5159441cfe",
+    "hash": "38737db6ed30c7bc",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/ten-york/": {
-    "hash": "028926822964a513",
+    "hash": "e6c8775b25d9f754",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/the-bartholomew/": {
-    "hash": "e5e9dfdd52767954",
+    "hash": "460a223ca94ede16",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/the-bloor-street-neighbourhood/": {
-    "hash": "0cec64d0a7e7e73c",
+    "hash": "26360dac26858a9e",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/the-st-regis-residences/": {
-    "hash": "b86b66d450df08c8",
+    "hash": "69f89b25ec0d25d6",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/toronto/condo/west-harbour-city-i/": {
-    "hash": "8d97f9ae0067fe3c",
+    "hash": "4af5c97792a5bccd",
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/vaughan/": {
@@ -600,7 +636,7 @@
     "lastmod": "2026-12-15"
   },
   "https://openingdoorsforu.com/vaughan/condo/transit-city/": {
-    "hash": "18edd89b97382cc8",
+    "hash": "b372b5c0a6db8fc9",
     "lastmod": "2026-12-15"
   }
 }

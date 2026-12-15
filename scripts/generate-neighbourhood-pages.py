@@ -236,6 +236,10 @@ def _living_links(slug: str, key: str) -> str:
     links = LIVING_LINKS.get((slug, key)) or []
     if not links:
         return ""
+    if (slug, key) == ("humber-bay-shores", "local"):
+        return '<p class="hood-living-links">' + '<a class="text-link" href="restaurants-and-farmers-market/">Restaurants and farmers\' market</a>' + "".join(
+            f'<a class="text-link" href="{esc(u)}" target="_blank" rel="noopener noreferrer">{esc(t)}</a>' for t, u in links
+        ) + "</p>"
     return '<p class="hood-living-links">' + "".join(
         f'<a class="text-link" href="{esc(u)}" target="_blank" rel="noopener noreferrer">{esc(t)}</a>' for t, u in links
     ) + "</p>"
@@ -373,9 +377,10 @@ NEIGHBOURHOODS = [{'slug': 'mimico',
                'and lookouts toward the downtown skyline. The Martin Goodman Trail crosses the '
                'Humber Bay Arch Bridge to Sunnyside and High Park. Restaurants and cafes line Marine Parade '
                "Drive, and the Humber Bay Shores Farmers' Market sets up in the park on Saturdays.",
-  'housing': 'Eleven condo buildings. Palace Pier (1978) and Palace Place (1993) have the largest suites, '
-             'starting above 800 sq ft. The nine built from 2000 to 2019 are newer and taller, up to 66 '
-             'storeys at Eau Du Soleil, and most have suites that start under 500 sq ft.',
+  'housing': 'Eighteen condo buildings are listed here. Palace Pier (1978) and Palace Place (1993) have the '
+             'largest suites, starting above 800 sq ft. Most of the rest were built from 2000 to 2022. They '
+             'are newer and taller, up to 66 storeys at Eau Du Soleil, and many have suites that start '
+             'under 500 sq ft.',
   'transit': 'TTC streetcars on Lake Shore Boulevard West, the Gardiner from Park Lawn Road, and Mimico GO '
              'on the Lakeshore West line. A Park Lawn GO station is planned but not built yet.',
   'why': ['More than 43 hectares of waterfront parkland',
@@ -432,7 +437,7 @@ def _area_table_rows(n: dict, depth: int) -> list[dict]:
 
 def _area_table_html(n: dict, depth: int) -> str:
     rows = _area_table_rows(n, depth)
-    if not rows or n["slug"] == "humber-bay-shores":
+    if not rows:
         return ""
     return compare_table_html(rows, f"{n['name']} condo buildings")
 
@@ -757,9 +762,7 @@ def build_page(n: dict) -> tuple[str, str]:
     )
     about_lead = esc(_fill(n["about"][0], stats))
     about_rest = "".join(f"<p>{esc(_fill(x, stats))}</p>" for x in n["about"][1:])
-    if n["slug"] == "humber-bay-shores":
-        hero_cta = f'<a class="btn btn-primary" href="{asset_href("etobicoke/south-etobicoke-condo-guide/", depth)}">See condo buildings</a>'
-    elif _area_table_rows(n, depth):
+    if _area_table_rows(n, depth):
         hero_cta = '<a class="btn btn-primary" href="#condos">See condo buildings</a>'
     else:
         hero_cta = '<a class="btn btn-primary" href="#results">See recent deals</a>'

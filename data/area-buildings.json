@@ -80,6 +80,15 @@
       "yearBuilt": null,
       "floors": 47,
       "units": 428
+    },
+    {
+      "name": "Empire Phoenix",
+      "address": "251 Manitoba St",
+      "builder": "Empire Communities",
+      "yearBuilt": 2022,
+      "floors": "Tower 29 · Mid-rise 11",
+      "units": 499,
+      "sizeRange": "510–1,490 sqft"
     }
   ],
   "long-branch": [
@@ -684,5 +693,113 @@
     "toronto": [
       "novus-at-garrison-point"
     ]
-  }
+  },
+  "humber-bay-shores": [
+    {
+      "name": "Explorer at Waterview",
+      "address": "58 Marine Parade Dr",
+      "builder": "Monarch",
+      "yearBuilt": 2007,
+      "units": 270,
+      "sizeRange": "339–3,042 sqft",
+      "gym": "Gym",
+      "pool": "Indoor pool",
+      "amenities": [
+        "Hot tub",
+        "Sauna",
+        "Theatre",
+        "Party room",
+        "Guest suites",
+        "Concierge"
+      ],
+      "floors": 13
+    },
+    {
+      "name": "Nautilus at Waterview",
+      "address": "16 Brookers Ln",
+      "builder": "Monarch",
+      "yearBuilt": 2012,
+      "floors": 39,
+      "units": 389,
+      "gym": "Gym",
+      "pool": "Indoor pool",
+      "amenities": [
+        "Sauna",
+        "Party room",
+        "Guest suites",
+        "Concierge"
+      ]
+    },
+    {
+      "name": "Nevis at Waterview",
+      "address": "80 & 88 Palace Pier Ct",
+      "builder": "Monarch",
+      "yearBuilt": 2003,
+      "units": 159,
+      "gym": "Gym",
+      "pool": "No pool listed",
+      "amenities": [
+        "Sauna",
+        "Rooftop terrace with BBQs",
+        "Car wash",
+        "Concierge"
+      ],
+      "floors": "88 Palace Pier 16 · 80 Palace Pier 6"
+    },
+    {
+      "name": "Voyager I & II at Waterview",
+      "address": "2119 & 2121 Lake Shore Blvd W",
+      "builder": "Monarch",
+      "yearBuilt": 2004,
+      "floors": "2121 Lake Shore 27 · 2119 Lake Shore 15",
+      "units": 506,
+      "gym": "Gym",
+      "pool": "Indoor pool",
+      "amenities": [
+        "Sauna",
+        "Party room",
+        "Guest suites",
+        "Concierge"
+      ]
+    },
+    {
+      "name": "Key West",
+      "address": "36 Park Lawn Rd",
+      "builder": "Times Group",
+      "yearBuilt": 2016,
+      "floors": 44,
+      "units": 421,
+      "gym": "Fitness centre and yoga studio",
+      "pool": "No pool listed",
+      "amenities": [
+        "Billiards room",
+        "Lounge",
+        "Dining room"
+      ]
+    },
+    {
+      "name": "Vita on the Lake",
+      "address": "70 Annie Craig Dr",
+      "builder": "Mattamy Homes, Biddington",
+      "yearBuilt": 2021,
+      "floors": 53,
+      "units": 489,
+      "sizeRange": "524–1,544 sqft",
+      "gym": "Gym and yoga studio",
+      "pool": "Outdoor pool",
+      "amenities": [
+        "Party room",
+        "Lounges with BBQs",
+        "Concierge"
+      ]
+    },
+    {
+      "name": "Vita Two",
+      "address": "65 Annie Craig Dr",
+      "builder": "Mattamy Homes, Biddington",
+      "yearBuilt": 2022,
+      "floors": 16,
+      "units": 174
+    }
+  ]
 }

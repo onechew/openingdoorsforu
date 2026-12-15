@@ -1618,6 +1618,7 @@ AREA_LABELS = {
     "mimico": "Mimico",
     "long-branch": "Long Branch",
     "stonegate-queensway": "Stonegate-Queensway",
+    "humber-bay-shores": "Humber Bay Shores",
 }
 
 
@@ -1641,7 +1642,7 @@ def _building_sentence(r: dict) -> str:
     return text + "."
 
 
-MAIN_BUILDING_AREAS = {"mimico", "long-branch", "stonegate-queensway", "toronto", "north-york"}
+MAIN_BUILDING_AREAS = {"mimico", "long-branch", "stonegate-queensway", "humber-bay-shores", "toronto", "north-york"}
 
 
 def area_building_has_page(key: str, r: dict) -> bool:
@@ -1736,6 +1737,7 @@ def write_area_building_pages() -> list[tuple[str, str, str]]:
                 ("floor", "Storeys", r.get("floors")),
                 ("grid_view", "Suites", f"{int(r['units']):,}" if r.get("units") else None),
                 ("home_work", "Developer", r.get("builder")),
+                ("straighten", "Suite sizes", r.get("sizeRange")),
             ]
             facts_html = "".join(
                 f'<li class="condo-fact-item">{icon(i)}<div class="condo-fact-copy">'
@@ -1789,6 +1791,64 @@ def write_area_building_pages() -> list[tuple[str, str, str]]:
                     + (f'      <ul class="amenity-chips">{chips}</ul>\n' if chips else "")
                     + "    </div>\n  </section>\n"
                 )
+            town = "Toronto" if city_slug in ("toronto", "etobicoke", "north-york", "scarborough") else city_name
+            faq_pairs = [(f"Where is {r['name']}?", f"{r['address']}, in {area_name}, {town}.")]
+            if r.get("builder") or r.get("yearBuilt"):
+                bits = []
+                if r.get("builder"):
+                    bits.append(f"built by {r['builder']}")
+                if r.get("yearBuilt"):
+                    bits.append(f"completed in {r['yearBuilt']}")
+                faq_pairs.append((f"Who built {r['name']} and when?", f"It was {' and '.join(bits)}."))
+            if r.get("floors") or r.get("units"):
+                bits = []
+                if r.get("floors"):
+                    fl = str(r["floors"])
+                    bits.append(f"{fl.replace(' · ', ' and ')} storeys")
+                if r.get("units"):
+                    bits.append(f"{int(r['units']):,} suites")
+                faq_pairs.append((f"How big is {r['name']}?", f"It has {' and '.join(bits)}."))
+            if r.get("sizeRange"):
+                faq_pairs.append(("What size are the suites?", f"Suites range from {str(r['sizeRange']).replace('–', ' to ')}."))
+            if r.get("gym") or r.get("pool"):
+                g_txt = str(r.get("gym") or "")
+                p_txt = str(r.get("pool") or "")
+                ans = []
+                if g_txt:
+                    ans.append(("It has a gym" if g_txt == "Gym" else g_txt) + (f", on floor {r['gymFloor']}" if r.get("gymFloor") else "") + ".")
+                if p_txt:
+                    ans.append(p_txt + (f", on floor {r['poolFloor']}" if r.get("poolFloor") else "") + ".")
+                faq_pairs.append((f"Does {r['name']} have a gym and a pool?", " ".join(ans)))
+            if deals:
+                faq_pairs.append((
+                    "Has Josh Schwartz closed deals in this building?",
+                    f"Yes, {len(deals)} sold or leased {'suite' if len(deals) == 1 else 'suites'} are listed on this page.",
+                ))
+            faq_items = [
+                '\n          <details class="seo-faq-item">'
+                f'<summary><span class="seo-faq-q">{esc(q)}</span><span class="seo-faq-toggle" aria-hidden="true"></span></summary>'
+                f'<div class="seo-faq-a"><p>{esc(a_)}</p></div></details>'
+                for q, a_ in faq_pairs
+            ]
+            half = (len(faq_items) + 1) // 2
+            faq_cols = "".join(
+                f'\n        <div class="seo-faq-col">{"".join(col)}\n        </div>'
+                for col in (faq_items[:half], faq_items[half:])
+                if col
+            )
+            faq_section = (
+                '\n  <section class="section seo-faq-section" id="faq">\n    <div class="container">\n'
+                "      <h2>FAQ</h2>\n"
+                f'      <div class="seo-faq-cols">{faq_cols}\n      </div>\n    </div>\n  </section>\n'
+            )
+            faq_ld = {
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a_}}
+                    for q, a_ in faq_pairs
+                ],
+            }
             others = [o for o in rows if o is not r and area_building_has_page(key, o)]
             with_img = [o for o in others if image_of(o)]
             tiles = ""
@@ -1850,7 +1910,7 @@ def write_area_building_pages() -> list[tuple[str, str, str]]:
       </div>
     </div>
   </section>
-{amen_html}{deals_html}{more_html}
+{amen_html}{deals_html}{faq_section}{more_html}
   <section class="section">
     <div class="container">
       <h2>Buying or leasing at {esc(r['name'])}</h2>
@@ -1906,7 +1966,8 @@ def write_area_building_pages() -> list[tuple[str, str, str]]:
             }
             html = html.replace(
                 "</head>",
-                f'<script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script>\n</head>',
+                f'<script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script>\n'
+                f'<script type="application/ld+json">{json.dumps(faq_ld, ensure_ascii=False)}</script>\n</head>',
                 1,
             )
             (out_dir / "index.html").write_text(html, encoding="utf-8")
@@ -1989,12 +2050,102 @@ def condo_guide_urls() -> list[tuple[str, str, str]]:
     return urls
 
 
+HBS_RESTAURANTS = [
+    ("Eden Trattoria", "58 Marine Parade Dr", "Italian, with a patio beside the lake"),
+    ("La Vecchia", "92 Marine Parade Dr", "Italian, takes reservations"),
+    ("Oakberry Acai", "162 Marine Parade Dr", "Acai bowls and smoothies"),
+    ("Huevos Gourmet", "170 Marine Parade Dr", "Mexican breakfast and brunch"),
+]
+
+
+def write_hbs_dining_page() -> list[tuple[str, str, str]]:
+    """Humber Bay Shores restaurants and the Saturday farmers' market."""
+    rel = "etobicoke/neighbourhoods/humber-bay-shores/restaurants-and-farmers-market/"
+    depth = 4
+    out_dir = ROOT / rel
+    out_dir.mkdir(parents=True, exist_ok=True)
+    canonical = f"{ORIGIN}/{rel}"
+    hood = asset_href("etobicoke/neighbourhoods/humber-bay-shores/", depth)
+
+    def maps(name: str, addr: str) -> str:
+        return "https://www.google.com/maps/search/?api=1&query=" + quote(f"{name}, {addr}, Toronto, ON")
+
+    items = "".join(
+        f'<li><a class="building-list-item" href="{esc(maps(n, a))}" target="_blank" rel="noopener noreferrer">'
+        f'<span class="building-list-name">{esc(n)}</span>'
+        f'<span class="building-list-addr">{esc(a)} · {esc(t)}</span></a></li>'
+        for n, a, t in HBS_RESTAURANTS
+    )
+    nearby = [
+        ("Explorer at Waterview", "58 Marine Parade Dr", "etobicoke/condo/explorer-at-waterview/"),
+        ("Waterscapes", "80 Marine Parade Dr", "etobicoke/condo/waterscapes/"),
+        ("Riva Del Lago", "110 Marine Parade Dr", "etobicoke/condo/riva-del-lago/"),
+    ]
+    nearby_html = "".join(
+        f'<li><a class="building-list-item" href="{asset_href(path, depth)}">'
+        f'<span class="building-list-name">{esc(n)}</span>'
+        f'<span class="building-list-addr">{esc(a)}</span></a></li>'
+        for n, a, path in nearby
+    )
+    map_src = "https://www.google.com/maps?q=" + quote("restaurants near 20 Shore Breeze Dr, Etobicoke, ON") + "&ll=43.6238,-79.4800&z=16&output=embed"
+    frame = 'style="display:block;width:100%;height:clamp(420px,68vh,680px);border:0;border-radius:16px" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen'
+    body = f"""
+  <section class="hero-band" id="overview">
+    <div class="container">
+      <p class="breadcrumb"><a href="{asset_href('', depth)}">Home</a> / <a href="{asset_href('etobicoke/', depth)}">Etobicoke</a> / <a href="{hood}">Humber Bay Shores</a> / Restaurants and farmers' market</p>
+      <h1>Restaurants and farmers' market</h1>
+    </div>
+  </section>
+  <section class="section" id="map">
+    <div class="container">
+      <iframe title="Map of restaurants in Humber Bay Shores" src="{esc(map_src)}" {frame}></iframe>
+      <p class="lead" style="margin-top:20px">Farmers' market: Saturdays, late May to mid-October, Humber Bay Park&nbsp;West.</p>
+      <p class="hood-living-links"><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Humber+Bay+Shores+Farmers+Market%2C+Humber+Bay+Park+West%2C+Toronto" target="_blank" rel="noopener noreferrer">Find it on Google&nbsp;Maps</a><a class="text-link" href="https://www.instagram.com/hbsfarmersmarket/" target="_blank" rel="noopener noreferrer">Market&nbsp;Instagram</a></p>
+    </div>
+  </section>
+"""
+    json_ld = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Restaurants on Marine Parade Drive, Humber Bay Shores",
+        "url": canonical,
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": i + 1,
+                "item": {
+                    "@type": "Restaurant",
+                    "name": n,
+                    "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": a,
+                        "addressLocality": "Toronto",
+                        "addressRegion": "ON",
+                        "addressCountry": "CA",
+                    },
+                },
+            }
+            for i, (n, a, _t) in enumerate(HBS_RESTAURANTS)
+        ],
+    }
+    html = page_shell(
+        title="Humber Bay Shores Restaurants and Farmers' Market",
+        description="Restaurants on Marine Parade Drive in Humber Bay Shores, plus the Saturday farmers' market in Humber Bay Park West, late May to mid-October.",
+        canonical=canonical,
+        depth=depth,
+        body=body,
+        json_ld=json_ld,
+    )
+    (out_dir / "index.html").write_text(html, encoding="utf-8")
+    return [(canonical, "monthly", "0.6")]
+
+
 def main():
     city_urls = write_city_pages()
     listing_urls = write_listing_pages()
     sold_hub_urls = write_sold_hub_page()
     neighbourhood_urls = write_neighbourhood_guide_pages()
-    building_urls = write_area_building_pages()
+    building_urls = write_area_building_pages() + write_hbs_dining_page()
     write_sitemap(
         city_urls
         + listing_urls
