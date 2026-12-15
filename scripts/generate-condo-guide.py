@@ -112,7 +112,7 @@ def page_shell(
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0..1,0&display=swap" />
-  <link rel="stylesheet" href="{prefix}assets/seo-pages.css?v=20261215j" />{ld}
+  <link rel="stylesheet" href="{prefix}assets/seo-pages.css?v=20261215header4" />{ld}
 </head>
 <body>
   <header class="site-header">
@@ -182,7 +182,7 @@ def page_shell(
           <span class="nav-menu-toggle-bars" aria-hidden="true"></span>
         </button>
         <div class="header-contact">
-          <a class="call-phone" href="tel:+16473608179" aria-label="Call Josh">
+          <a class="call-phone" href="tel:+16473608179" data-phone="+16473608179" data-tip="Call Josh" aria-label="Call Josh">
             <span class="flag" aria-hidden="true">🇨🇦</span>
             <span class="phone-text">647-360-8179</span>
           </a>
@@ -393,6 +393,43 @@ def page_shell(
           window.prompt("Copy email address:", email);
         }}
       }});
+
+    (function () {{
+      const ua = navigator.userAgent;
+      const isApplePhone = /iPhone|iPod/i.test(ua) || (ua.includes("iPad") && navigator.maxTouchPoints > 1);
+      const isAndroidPhone = /Android/i.test(ua) && /Mobile/i.test(ua);
+      const isMacDesktop = /Macintosh|Mac OS X/i.test(ua) && !isApplePhone;
+      const canDialNative = isApplePhone || isAndroidPhone || /Windows Phone/i.test(ua);
+      document.querySelectorAll(".header-contact .call-phone").forEach(link => {{
+        const phone = link.dataset.phone || "";
+        let copiedTimer;
+        if (isMacDesktop && phone) {{
+          link.setAttribute("href", "facetime-audio:" + phone);
+          link.setAttribute("data-tip", "Call Josh");
+          return;
+        }}
+        if (canDialNative) {{
+          link.setAttribute("data-tip", "Call Josh");
+          return;
+        }}
+        link.setAttribute("data-tip", "Copy phone");
+        link.addEventListener("click", async event => {{
+          event.preventDefault();
+          try {{
+            await copyText("647-360-8179");
+            link.setAttribute("data-tip", "Copied!");
+            link.classList.add("is-copied");
+            window.clearTimeout(copiedTimer);
+            copiedTimer = window.setTimeout(() => {{
+              link.setAttribute("data-tip", "Copy phone");
+              link.classList.remove("is-copied");
+            }}, 2000);
+          }} catch (error) {{
+            window.prompt("Phone number:", "647-360-8179");
+          }}
+        }});
+      }});
+    }})();
     }});
   </script>
 {footer_js}
