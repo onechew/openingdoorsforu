@@ -2430,7 +2430,7 @@
       font-weight: 700;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+      box-shadow: none;
     }
 
     .tag.lease {
@@ -11544,7 +11544,7 @@
         : "";
       if (!listing.image || /listing-placeholder\.svg/.test(listing.image)) return "";
       const mediaInner = `
-              <img src="${listing.image}" alt="${imageAlt}" loading="lazy" width="800" height="600" onerror="this.onerror=null;this.closest('.listing-card')?.remove();" />
+              <img src="${listing.image}" alt="${imageAlt}" loading="eager" decoding="async" width="800" height="600" onerror="this.onerror=null;this.closest('.listing-card')?.remove();" />
               <span class="tag ${listing.tagClass}">${listing.status}</span>
               ${newBadge}`;
       const media = mediaLink
