@@ -1,0 +1,688 @@
+{
+  "_note": "Condo buildings outside the full Condo Guide. Figures come from public building listings (Strata.ca, Condos.ca, REW, UrbanToronto) checked December 2026. Confirm with Josh before relying on them. Empty values were not confirmed.",
+  "mimico": [
+    {
+      "name": "Marina Del Rey I",
+      "address": "2261 Lake Shore Blvd W",
+      "builder": "Camrost-Felcorp",
+      "yearBuilt": 1989,
+      "floors": 17,
+      "units": 301
+    },
+    {
+      "name": "Marina Del Rey II",
+      "address": "2267 Lake Shore Blvd W",
+      "builder": "Camrost-Felcorp",
+      "yearBuilt": 1990,
+      "floors": 15,
+      "units": 263
+    },
+    {
+      "name": "Marina Del Rey III",
+      "address": "2269 Lake Shore Blvd W",
+      "builder": "Camrost-Felcorp",
+      "yearBuilt": 1991,
+      "floors": 32,
+      "units": 254
+    },
+    {
+      "name": "The Legend at Mystic Pointe",
+      "address": "190 Manitoba St",
+      "builder": "Camrost-Felcorp",
+      "yearBuilt": 1998,
+      "floors": 10,
+      "units": 104
+    },
+    {
+      "name": "Warehouse Lofts at Mystic Pointe",
+      "address": "300 Manitoba St",
+      "builder": "Camrost-Felcorp",
+      "yearBuilt": 1998,
+      "floors": 4,
+      "units": 82
+    },
+    {
+      "name": "The Tides at Mystic Pointe",
+      "address": "185 Legion Rd N",
+      "builder": "Camrost-Felcorp",
+      "yearBuilt": 2006,
+      "floors": 23,
+      "units": 304
+    },
+    {
+      "name": "California Condos",
+      "address": "165 Legion Rd N",
+      "builder": "Camrost-Felcorp",
+      "yearBuilt": 2013,
+      "floors": 30,
+      "units": 367
+    },
+    {
+      "name": "Westlake Phase I",
+      "address": "2220 Lake Shore Blvd W",
+      "builder": "Onni Group",
+      "yearBuilt": 2015,
+      "floors": 48,
+      "units": 490
+    },
+    {
+      "name": "Westlake Phase II",
+      "address": "2200 Lake Shore Blvd W",
+      "builder": "Onni Group",
+      "yearBuilt": 2015,
+      "floors": 44,
+      "units": 434
+    },
+    {
+      "name": "Westlake Phase III",
+      "address": "2212 Lake Shore Blvd W",
+      "builder": "Onni Group",
+      "yearBuilt": null,
+      "floors": 47,
+      "units": 428
+    }
+  ],
+  "long-branch": [
+    {
+      "name": "Watermark Long Branch",
+      "address": "3563 Lake Shore Blvd W",
+      "builder": "Queenscorp Group",
+      "yearBuilt": 2014,
+      "floors": 7,
+      "units": 72
+    },
+    {
+      "name": "Waterford Terrace Townhomes",
+      "address": "3531 Lake Shore Blvd W",
+      "builder": "Queenscorp Group",
+      "yearBuilt": 2000,
+      "floors": 3,
+      "units": 46
+    },
+    {
+      "name": "Minto Longbranch",
+      "address": "3600 Lake Shore Blvd W",
+      "builder": "Minto Communities",
+      "yearBuilt": 2019,
+      "floors": 4,
+      "units": 982
+    },
+    {
+      "name": "Longhaven Townhomes",
+      "address": "66 Long Branch Ave",
+      "builder": "Inmino Developments",
+      "yearBuilt": 2020,
+      "floors": 4,
+      "units": 28
+    }
+  ],
+  "stonegate-queensway": [
+    {
+      "name": "Qube Condos",
+      "address": "760 The Queensway",
+      "builder": "First Avenue Properties",
+      "yearBuilt": 2015,
+      "floors": 8,
+      "units": 74
+    },
+    {
+      "name": "Queensway Park Condos",
+      "address": "784 The Queensway",
+      "builder": "Urban Capital",
+      "yearBuilt": 2020,
+      "floors": null,
+      "units": 170
+    },
+    {
+      "name": "859 West Condos",
+      "address": "859 The Queensway",
+      "builder": "",
+      "yearBuilt": 2021,
+      "floors": 14,
+      "units": 228
+    },
+    {
+      "name": "The Queensview at Backyard",
+      "address": "25 Neighbourhood Ln",
+      "builder": "",
+      "yearBuilt": 2023,
+      "floors": 10,
+      "units": 134
+    }
+  ],
+  "toronto": [
+    {
+      "name": "11 YV",
+      "address": "11 Yorkville Ave",
+      "builder": "Capital Developments, Metropia, RioCan Living",
+      "yearBuilt": 2025,
+      "floors": 65,
+      "units": 593,
+      "sold": "11-yorkville-ave-4102",
+      "gym": "Fitness centre",
+      "pool": "Indoor and outdoor pool",
+      "amenities": [
+        "Hot tub",
+        "Steam room",
+        "Sauna",
+        "Piano lounge",
+        "Wine tasting room",
+        "Rooftop garden with BBQs",
+        "Party room",
+        "Guest suites",
+        "Concierge"
+      ]
+    },
+    {
+      "name": "Casa III",
+      "address": "50 Charles St E",
+      "builder": "Cresford Developments",
+      "yearBuilt": 2017,
+      "floors": 55,
+      "units": 578,
+      "sold": "50-charles-st-e-2301",
+      "gym": "Gym and yoga room",
+      "pool": "Outdoor rooftop pool",
+      "amenities": [
+        "Hot tub",
+        "Sauna",
+        "Rooftop lounge with BBQs",
+        "Media room",
+        "Games room",
+        "Party room",
+        "Guest suites",
+        "Concierge"
+      ]
+    },
+    {
+      "name": "King Blue",
+      "address": "115 & 125 Blue Jays Way",
+      "builder": "Greenland Group",
+      "yearBuilt": 2020,
+      "floors": "East 48 · West 44",
+      "units": 911,
+      "sold": "115-blue-jays-way-2112",
+      "gym": "Gym and yoga room",
+      "pool": "Indoor pool",
+      "amenities": [
+        "Sauna",
+        "Rooftop terrace",
+        "Theatre room",
+        "Games room",
+        "Party room",
+        "Guest suites",
+        "Concierge"
+      ]
+    },
+    {
+      "name": "Panda Condos",
+      "address": "20 Edward St",
+      "builder": "Lifetime Developments",
+      "yearBuilt": 2020,
+      "floors": 30,
+      "units": 555,
+      "sold": "20-edward-st-1706",
+      "gym": "Gym and yoga studio",
+      "pool": "No pool listed",
+      "amenities": [
+        "Rooftop terrace with BBQs",
+        "Outdoor sport court",
+        "Theatre room",
+        "Billiards and games room",
+        "Study lounge",
+        "Party room",
+        "Guest suites",
+        "Concierge"
+      ]
+    },
+    {
+      "name": "JAC Condos",
+      "address": "308 Jarvis St",
+      "builder": "Graywood, Phantom Developments",
+      "yearBuilt": 2024,
+      "floors": 34,
+      "units": 489,
+      "sold": "308-jarvis-st-1806",
+      "gym": "Fitness and yoga studio",
+      "pool": "No pool listed",
+      "amenities": [
+        "Rooftop BBQ terrace",
+        "Sun deck",
+        "Media and e-sports lounge",
+        "Study lounge",
+        "Coffee bar",
+        "Pet spa",
+        "Party room",
+        "Concierge"
+      ]
+    },
+    {
+      "name": "West Harbour City I",
+      "address": "628 Fleet St",
+      "builder": "Plazacorp",
+      "yearBuilt": 2010,
+      "floors": 36,
+      "units": 510,
+      "sold": "628-fleet-st-1003",
+      "gym": "Gym with weight and cardio rooms, yoga studio",
+      "gymFloor": 11,
+      "pool": "Indoor pool",
+      "poolFloor": 11,
+      "amenities": [
+        "Hot tub",
+        "Sauna",
+        "Rooftop terrace with BBQs",
+        "Theatre",
+        "Piano lounge",
+        "Billiards",
+        "Party room",
+        "Guest suites",
+        "Concierge"
+      ]
+    },
+    {
+      "name": "The Bloor Street Neighbourhood",
+      "address": "35 Hayden St",
+      "builder": "Cresford Developments",
+      "yearBuilt": 2010,
+      "floors": 32,
+      "units": 349,
+      "sold": "35-hayden-st-911",
+      "gym": "Two-storey gym",
+      "pool": "Indoor pool",
+      "amenities": [
+        "Hot tub",
+        "Rooftop deck with BBQs",
+        "Billiards room",
+        "Party room",
+        "Guest suites",
+        "Concierge"
+      ]
+    },
+    {
+      "name": "AYC Condos",
+      "address": "181 Bedford Rd",
+      "builder": "Metropia, Diamond Corp",
+      "yearBuilt": 2021,
+      "floors": 27,
+      "units": 245,
+      "sold": "181-bedford-rd-1404",
+      "gym": "Fitness centre",
+      "gymFloor": 3,
+      "pool": "No pool listed",
+      "amenities": [
+        "Rooftop lounge",
+        "Terrace with BBQs",
+        "Media room",
+        "Party room",
+        "Guest suites",
+        "Pet grooming station",
+        "Concierge"
+      ]
+    },
+    {
+      "name": "The Bartholomew",
+      "address": "200 Sackville St",
+      "builder": "The Daniels Corporation",
+      "yearBuilt": 2017,
+      "floors": 13,
+      "units": 188,
+      "sold": "200-sackville-st-1209",
+      "gym": "Gym and yoga studio",
+      "pool": "No pool listed",
+      "amenities": [
+        "Rooftop terrace with BBQs",
+        "Media room",
+        "Games room",
+        "Party room",
+        "Pet wash station",
+        "Concierge"
+      ]
+    },
+    {
+      "name": "ICE Condos",
+      "address": "12 & 14 York St",
+      "builder": "Lanterra Developments",
+      "yearBuilt": 2016,
+      "floors": "67 · 57",
+      "units": 1343,
+      "image": "assets/buildings/ice-condos.webp",
+      "pool": "Indoor pool",
+      "amenities": [
+        "PATH link to Union Station"
+      ]
+    },
+    {
+      "name": "Aura at College Park",
+      "address": "386 & 388 Yonge St",
+      "builder": "Canderel Residential",
+      "yearBuilt": 2014,
+      "floors": 78,
+      "units": 995,
+      "image": "assets/buildings/aura.webp"
+    },
+    {
+      "name": "One Bloor",
+      "address": "1 Bloor St E",
+      "builder": "Great Gulf",
+      "yearBuilt": 2017,
+      "floors": 76,
+      "units": 789,
+      "image": "assets/buildings/one-bloor.webp"
+    },
+    {
+      "name": "Maple Leaf Square",
+      "address": "55 & 65 Bremner Blvd",
+      "builder": "Lanterra Developments",
+      "yearBuilt": 2010,
+      "floors": "North 54 · South 50",
+      "units": 872,
+      "image": "assets/buildings/maple-leaf-square.webp",
+      "gym": "Fitness centre",
+      "pool": "Indoor and outdoor pools",
+      "amenities": [
+        "PATH link to Union Station",
+        "Concierge"
+      ]
+    },
+    {
+      "name": "Harbour Plaza Residences",
+      "address": "88 & 100 Harbour St",
+      "builder": "Menkes Developments",
+      "yearBuilt": 2017,
+      "floors": "66 · 62",
+      "units": 1305,
+      "image": "assets/buildings/harbour-plaza.webp"
+    },
+    {
+      "name": "Ten York",
+      "address": "10 York St",
+      "builder": "Tridel",
+      "yearBuilt": 2018,
+      "floors": 65,
+      "units": 725,
+      "image": "assets/buildings/ten-york.webp"
+    },
+    {
+      "name": "Shangri-La Residences",
+      "address": "180 University Ave",
+      "builder": "Westbank, Peterson",
+      "yearBuilt": 2012,
+      "floors": 66,
+      "units": 393,
+      "gym": "Fitness centre",
+      "pool": "Pool",
+      "amenities": [
+        "Spa",
+        "Hot tub",
+        "Theatre room"
+      ],
+      "image": "assets/buildings/shangri-la.webp"
+    },
+    {
+      "name": "Four Seasons Private Residences",
+      "address": "50 Yorkville Ave & 55 Scollard St",
+      "builder": "Menkes, Lifetime Developments, Alcion Ventures",
+      "yearBuilt": 2012,
+      "floors": "West 55 · East 26",
+      "units": 210,
+      "gym": "Gym",
+      "pool": "Indoor lap pool",
+      "amenities": [
+        "Spa",
+        "Hot tubs",
+        "Saunas",
+        "Valet parking",
+        "Concierge"
+      ]
+    },
+    {
+      "name": "Residences of The Ritz-Carlton",
+      "address": "183 Wellington St W",
+      "builder": "Graywood Developments, Cadillac Fairview",
+      "yearBuilt": 2011,
+      "floors": 52,
+      "units": 158,
+      "gym": "Gym",
+      "pool": "Indoor pool",
+      "amenities": [
+        "Spa",
+        "Sauna",
+        "Hot tub",
+        "Sky lobby",
+        "Media room",
+        "Party room",
+        "Guest suites",
+        "Valet parking",
+        "Concierge"
+      ],
+      "image": "assets/buildings/ritz-carlton.webp"
+    },
+    {
+      "name": "L Tower",
+      "address": "8 The Esplanade",
+      "builder": "Cityzen, Castlepoint, Fernbrook Homes",
+      "yearBuilt": 2015,
+      "floors": 58,
+      "units": 591,
+      "image": "assets/buildings/l-tower.webp"
+    },
+    {
+      "name": "Festival Tower",
+      "address": "80 John St",
+      "builder": "The Daniels Corporation",
+      "yearBuilt": 2011,
+      "floors": 42,
+      "units": 378
+    },
+    {
+      "name": "Massey Tower",
+      "address": "197 Yonge St",
+      "builder": "MOD Developments",
+      "yearBuilt": 2019,
+      "floors": 60,
+      "units": 697,
+      "gym": "Fitness centre",
+      "pool": "Pool",
+      "amenities": [
+        "Sauna",
+        "Steam room",
+        "Cocktail lounge",
+        "Piano bar",
+        "Party room",
+        "Guest suites",
+        "Concierge"
+      ]
+    },
+    {
+      "name": "Nobu Residences",
+      "address": "15 & 35 Mercer St",
+      "builder": "Madison Group, Westdale Properties",
+      "yearBuilt": 2024,
+      "floors": 45,
+      "units": 660
+    },
+    {
+      "name": "The St. Regis Residences",
+      "address": "311 Bay St",
+      "builder": "Talon International",
+      "yearBuilt": 2012,
+      "floors": null,
+      "units": 118,
+      "gym": "Exercise centre",
+      "pool": "Indoor pool",
+      "amenities": [
+        "Sauna",
+        "Meeting room",
+        "Guest suite",
+        "Concierge"
+      ]
+    }
+  ],
+  "mississauga": [
+    {
+      "name": "Absolute World",
+      "address": "50 & 60 Absolute Ave",
+      "builder": "Fernbrook Homes, Cityzen Development Group",
+      "yearBuilt": 2012,
+      "floors": "56 · 50",
+      "units": null,
+      "image": "assets/buildings/absolute-world.webp"
+    },
+    {
+      "name": "M City M1 & M2",
+      "address": "3900 & 3980 Confederation Pkwy",
+      "builder": "Rogers Real Estate Development, Urban Capital",
+      "yearBuilt": 2023,
+      "floors": 60,
+      "units": 1574,
+      "image": "assets/buildings/m-city.webp",
+      "slug": "m-city-i"
+    },
+    {
+      "name": "Pinnacle Grand Park",
+      "address": "3985 Grand Park Dr",
+      "builder": "Pinnacle International",
+      "yearBuilt": 2014,
+      "floors": 28,
+      "units": 319
+    },
+    {
+      "name": "Pinnacle Grand Park II",
+      "address": "3975 Grand Park Dr",
+      "builder": "Pinnacle International",
+      "yearBuilt": 2018,
+      "floors": 48,
+      "units": 469
+    },
+    {
+      "name": "Limelight North Tower",
+      "address": "360 & 370 Square One Dr",
+      "builder": "",
+      "yearBuilt": 2012,
+      "floors": 32,
+      "units": 381
+    }
+  ],
+  "vaughan": [
+    {
+      "name": "Transit City",
+      "address": "5 Buttermill Ave",
+      "builder": "CentreCourt, SmartCentres REIT",
+      "yearBuilt": 2021,
+      "floors": 55,
+      "units": 1700,
+      "image": "assets/buildings/transit-city.webp"
+    },
+    {
+      "name": "Expo City I",
+      "address": "2900 Highway 7",
+      "builder": "Cortel Group",
+      "yearBuilt": 2017,
+      "floors": 36,
+      "units": 353
+    },
+    {
+      "name": "Charisma",
+      "address": "8946 Jane St",
+      "builder": "Greenpark Group",
+      "yearBuilt": 2020,
+      "floors": 26,
+      "units": 600
+    }
+  ],
+  "north-york": [
+    {
+      "name": "Hullmark Centre II",
+      "address": "5 Sheppard Ave E",
+      "builder": "Tridel",
+      "yearBuilt": 2015,
+      "floors": 34,
+      "units": 335,
+      "image": "assets/buildings/hullmark-centre.webp"
+    },
+    {
+      "name": "Emerald Park",
+      "address": "9 & 11 Bogert Ave",
+      "builder": "Bazis, Metropia, Plaza",
+      "yearBuilt": 2015,
+      "floors": "40 · 31",
+      "units": 573,
+      "image": "assets/buildings/emerald-park.webp"
+    },
+    {
+      "name": "Gibson Square North Tower",
+      "address": "5168 Yonge St",
+      "builder": "Menkes",
+      "yearBuilt": 2015,
+      "floors": 42,
+      "units": 442
+    },
+    {
+      "name": "Gibson Square South Tower",
+      "address": "5162 Yonge St",
+      "builder": "Menkes",
+      "yearBuilt": 2015,
+      "floors": 42,
+      "units": 459
+    },
+    {
+      "name": "Meridian",
+      "address": "15 Greenview Ave",
+      "builder": "Tridel",
+      "yearBuilt": 2007,
+      "floors": 31,
+      "units": 416
+    },
+    {
+      "name": "Meridian II",
+      "address": "25 Greenview Ave",
+      "builder": "Tridel",
+      "yearBuilt": 2008,
+      "floors": 27,
+      "units": 349,
+      "sold": "25-greenview-ave-820"
+    }
+  ],
+  "markham": [
+    {
+      "name": "River Park at Uptown Markham",
+      "address": "8200 Birchmount Rd",
+      "builder": "Times Group Corporation",
+      "yearBuilt": 2014,
+      "floors": 20,
+      "units": 607
+    },
+    {
+      "name": "Nexus",
+      "address": "8110 & 8130 Birchmount Rd",
+      "builder": "The Remington Group",
+      "yearBuilt": 2014,
+      "floors": 14,
+      "units": 378
+    }
+  ],
+  "richmond-hill": [
+    {
+      "name": "The Beverly Hills",
+      "address": "9191 Yonge St",
+      "builder": "Great Lands Corporation",
+      "yearBuilt": 2019,
+      "floors": 24,
+      "units": 915
+    },
+    {
+      "name": "Xpression",
+      "address": "9471 Yonge St",
+      "builder": "Zancor Homes",
+      "yearBuilt": 2016,
+      "floors": 15,
+      "units": 450
+    }
+  ],
+  "_retired": {
+    "toronto": [
+      "novus-at-garrison-point"
+    ]
+  }
+}

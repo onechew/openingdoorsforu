@@ -1,6 +1,6 @@
 {
-  "_comment": "Homepage Open House banner. Keep index.html data-oh-* in sync. Banner shows from showFrom until endsAt; kicker switches to Happening now between liveStart and endsAt.",
-  "active": true,
+  "_comment": "Homepage Open House banner. Currently off: the banner block in index.html is commented out. To run a new one, set active true, restore that block and keep its data-oh-* values in sync with this file.",
+  "active": false,
   "title": "Open House",
   "address": "56 41st Street W, Toronto",
   "mapsQuery": "56 41st Street West, Toronto, ON",

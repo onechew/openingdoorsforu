@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -15,6 +16,18 @@ _SCRIPTS = Path(__file__).resolve().parent
 if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 from site_footer import render_site_footer, site_footer_script_tag  # noqa: E402
+from site_seo import (  # noqa: E402
+    OG_IMAGE,
+    agent_ref,
+    area_display,
+    bind_last_words,
+    building_for_listing,
+    contact_buttons,
+    img_src_attrs,
+    lastmod_map,
+    og_image_for,
+    web_image,
+)
 DATA = json.loads((ROOT / "data" / "condo-guide.json").read_text(encoding="utf-8"))
 ORIGIN = "https://openingdoorsforu.com"
 LASTMOD = (
@@ -61,7 +74,7 @@ def page_shell(
     og_image: str | None = None,
 ) -> str:
     prefix = "../" * depth
-    image = og_image or f"{ORIGIN}/assets/JS.jpg"
+    image = og_image or OG_IMAGE
     ld = ""
     if json_ld:
         ld = f'\n  <script type="application/ld+json">{json.dumps(json_ld, ensure_ascii=False)}</script>'
@@ -71,7 +84,7 @@ def page_shell(
         note_extra="Building facts are for guidance and may change.",
     )
     footer_js = site_footer_script_tag(root_href=root_href)
-    return f"""<!DOCTYPE html>
+    return bind_last_words(f"""<!DOCTYPE html>
 <html lang="en-CA">
 <head>
   <meta charset="UTF-8" />
@@ -81,11 +94,15 @@ def page_shell(
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <link rel="canonical" href="{esc(canonical)}" />
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_CA" />
+  <meta property="og:site_name" content="Josh Schwartz | Opening Doors For U" />
   <meta property="og:title" content="{esc(title)}" />
   <meta property="og:description" content="{esc(description)}" />
   <meta property="og:url" content="{esc(canonical)}" />
   <meta property="og:image" content="{esc(image)}" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{esc(title)}" />
+  <meta name="twitter:description" content="{esc(description)}" />
   <meta name="twitter:image" content="{esc(image)}" />
   <link rel="icon" href="{prefix}favicon.ico" sizes="any" />
   <link rel="icon" href="{prefix}assets/js.svg" type="image/svg+xml" />
@@ -95,7 +112,7 @@ def page_shell(
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0..1,0&display=swap" />
-  <link rel="stylesheet" href="{prefix}assets/seo-pages.css?v=20261031snapshot" />{ld}
+  <link rel="stylesheet" href="{prefix}assets/seo-pages.css?v=20261215j" />{ld}
 </head>
 <body>
   <header class="site-header">
@@ -127,7 +144,6 @@ def page_shell(
           </button>
           <div class="nav-drop-menu" id="navGuidesMenu" role="menu">
             <a href="{prefix}#areas" role="menuitem">Areas</a>
-            <a href="{prefix}etobicoke/neighbourhoods/" role="menuitem">Neighbourhoods</a>
             <a href="{prefix}#condo-guide" role="menuitem">Condo</a>
           </div>
         </div>
@@ -197,7 +213,9 @@ def page_shell(
       </div>
     </div>
   </header>
+  <main id="main">
 {body}
+  </main>
 {footer}
   <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" hidden>
     <span class="material-symbols-outlined" aria-hidden="true">arrow_upward</span>
@@ -266,32 +284,69 @@ def page_shell(
     }});
 
     (function initCondoGuideSort() {{
-      const grid = document.querySelector("[data-condo-guide-grid]");
-      const controls = document.querySelector("[data-condo-sort]");
-      if (!grid || !controls) return;
-      const cards = Array.from(grid.querySelectorAll(".condo-guide-tile"));
-      const buttons = Array.from(controls.querySelectorAll("[data-sort]"));
-      const apply = (mode) => {{
-        const sorted = cards.slice().sort((a, b) => {{
-          if (mode === "built") {{
-            const yb = Number(b.dataset.year || 0) - Number(a.dataset.year || 0);
-            if (yb !== 0) return yb;
-          }}
-          return String(a.dataset.name || "").localeCompare(String(b.dataset.name || ""), "en", {{ sensitivity: "base" }});
+      document.querySelectorAll("[data-condo-sort]").forEach((controls) => {{
+        const host = document.querySelector(controls.getAttribute("data-target") || "[data-condo-guide-grid]");
+        if (!host) return;
+        const items = Array.from(host.children);
+        const buttons = Array.from(controls.querySelectorAll("[data-sort]"));
+        const apply = (mode) => {{
+          const sorted = items.slice().sort((a, b) => {{
+            if (mode === "built") {{
+              const d = Number(b.dataset.year || 0) - Number(a.dataset.year || 0);
+              if (d !== 0) return d;
+            }}
+            if (mode === "suites") {{
+              const d = Number(b.dataset.units || 0) - Number(a.dataset.units || 0);
+              if (d !== 0) return d;
+            }}
+            return String(a.dataset.name || "").localeCompare(String(b.dataset.name || ""), "en", {{ sensitivity: "base" }});
+          }});
+          sorted.forEach((item) => host.appendChild(item));
+          buttons.forEach((btn) => {{
+            const active = btn.getAttribute("data-sort") === mode;
+            btn.classList.toggle("is-active", active);
+            btn.setAttribute("aria-pressed", active ? "true" : "false");
+          }});
+        }};
+        controls.addEventListener("click", (event) => {{
+          const btn = event.target.closest("[data-sort]");
+          if (!btn) return;
+          apply(btn.getAttribute("data-sort") || "az");
         }});
-        sorted.forEach((card) => grid.appendChild(card));
-        buttons.forEach((btn) => {{
-          const active = btn.getAttribute("data-sort") === mode;
-          btn.classList.toggle("is-active", active);
-          btn.setAttribute("aria-pressed", active ? "true" : "false");
+        apply("az");
+      }});
+    }})();
+
+    (function initCompareTableSort() {{
+      const body = document.querySelector("[data-condo-compare-body]");
+      if (!body) return;
+      const table = body.closest("table");
+      const buttons = Array.from(table.querySelectorAll(".condo-compare-sort"));
+      const rows = Array.from(body.children);
+      let state = {{ key: "name", dir: 1 }};
+      const apply = () => {{
+        const btn = buttons.find((b) => b.dataset.key === state.key);
+        const numeric = btn && btn.dataset.num === "1";
+        rows.slice().sort((a, b) => {{
+          let d = numeric
+            ? Number(a.dataset[state.key] || 0) - Number(b.dataset[state.key] || 0)
+            : String(a.dataset[state.key] || "").localeCompare(String(b.dataset[state.key] || ""), "en", {{ sensitivity: "base" }});
+          if (d === 0) return String(a.dataset.name).localeCompare(String(b.dataset.name), "en", {{ sensitivity: "base" }});
+          return d * state.dir;
+        }}).forEach((row) => body.appendChild(row));
+        buttons.forEach((b) => {{
+          const on = b.dataset.key === state.key;
+          const th = b.closest("th");
+          if (on) th.setAttribute("aria-sort", state.dir === 1 ? "ascending" : "descending");
+          else th.removeAttribute("aria-sort");
+          b.querySelector(".condo-compare-sort-icon").textContent = on ? (state.dir === 1 ? "arrow_upward" : "arrow_downward") : "arrow_upward";
         }});
       }};
-      controls.addEventListener("click", (event) => {{
-        const btn = event.target.closest("[data-sort]");
-        if (!btn) return;
-        apply(btn.getAttribute("data-sort") || "az");
-      }});
-      apply("az");
+      buttons.forEach((b) => b.addEventListener("click", () => {{
+        if (state.key === b.dataset.key) state.dir = -state.dir;
+        else state = {{ key: b.dataset.key, dir: b.dataset.num === "1" ? -1 : 1 }};
+        apply();
+      }}));
     }})();
 
     async function copyText(text) {{
@@ -343,7 +398,7 @@ def page_shell(
 {footer_js}
 </body>
 </html>
-"""
+""")
 
 
 FACT_ICONS = {
@@ -578,11 +633,17 @@ def location_block(b: dict) -> str:
 
 def media_block(b: dict, depth: int) -> str:
     """Hero right column: video when available, otherwise building cover."""
-    poster = asset(b.get("poster", ""), depth)
+    poster_path = b.get("poster", "")
+    poster = asset(web_image(poster_path, 1600), depth) if poster_path else ""
+    poster_img = (
+        img_src_attrs(poster_path, "../" * depth, "100vw")
+        if poster_path
+        else 'src=""'
+    )
     video_src = b.get("video") or ""
     video = asset(video_src, depth) if video_src else ""
     ig = b.get("instagram") or "https://www.instagram.com/openingdoorsforu/reels/"
-    avatar = asset("assets/J_S.png", depth)
+    avatar = asset(web_image("assets/J_S.png"), depth)
     if video:
         return f"""
         <div class="condo-media has-video">
@@ -599,7 +660,7 @@ def media_block(b: dict, depth: int) -> str:
         </div>"""
     return f"""
         <div class="condo-media condo-cover">
-          <img src="{esc(poster)}" alt="{esc(b['name'])} at {esc(b['address'])}" loading="eager" width="900" height="1200" />
+          <img {poster_img} alt="{esc(b['name'])} at {esc(b['address'])}" loading="eager" fetchpriority="high" decoding="async" width="900" height="1200" />
         </div>"""
 
 
@@ -615,7 +676,7 @@ def building_photo_block(b: dict, depth: int) -> str:
     if len(gallery) >= 2:
         slides = "".join(
             f'<figure class="condo-photo-rail-slide{" is-active" if i == 0 else ""}" data-rail-index="{i}">'
-            f'<img src="{esc(asset(src, depth))}" alt="{esc(b["name"])} detail {i + 1}" '
+            f'<img {img_src_attrs(src, "../" * depth, "(min-width: 1000px) 50vw, 100vw")} alt="{esc(b["name"])} detail {i + 1}" '
             f'loading="lazy" width="960" height="640" />'
             f"</figure>"
             for i, src in enumerate(gallery)
@@ -629,7 +690,7 @@ def building_photo_block(b: dict, depth: int) -> str:
     <div class="container">
       <div class="condo-photo-layout{" has-rail" if rail else ""}">
         <div class="condo-building-photo">
-          <img src="{esc(poster)}" alt="{esc(b['name'])} at {esc(b['address'])}" loading="lazy" width="1400" height="900" />
+          <img {img_src_attrs(b.get("poster", ""), "../" * depth, "100vw")} alt="{esc(b['name'])} at {esc(b['address'])}" loading="lazy" decoding="async" width="1400" height="900" />
         </div>
         {rail}
       </div>
@@ -1074,7 +1135,7 @@ def related_cards(current_slug: str, depth: int, limit: int = 3) -> str:
         cards.append(
             f"""
         <a class="card condo-guide-tile" href="{href}">
-          <div class="card-media"><img src="{esc(poster)}" alt="" loading="lazy" /></div>
+          <div class="card-media"><img {img_src_attrs(b.get("poster", ""), "../" * depth, "(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw")} alt="{esc(b['name'])} condo building" loading="lazy" decoding="async" /></div>
           <div class="card-body">
             <div class="card-chip-row">
               <span class="card-status">{esc(area_chip(b.get('area')))}</span>
@@ -1088,8 +1149,150 @@ def related_cards(current_slug: str, depth: int, limit: int = 3) -> str:
     return "".join(cards)
 
 
+def building_title(b: dict) -> str:
+    """'<Building> Condos, <address> | <Neighbourhood>' kept near 60 characters."""
+    hood, _ = area_display(b.get("area"))
+    name = b["name"]
+    label = name if "condo" in name.casefold() else f"{name} Condos"
+    address = str(b.get("address") or "")
+    title = f"{label}, {address} | {hood}"
+    if len(title) > 65:
+        first = address.split("·")[0].strip()
+        title = f"{label}, {first} | {hood}"
+    return title
+
+
+def building_description(b: dict) -> str:
+    """Fact-led meta description built from the guide data, max ~155 characters."""
+    hood, _ = area_display(b.get("area"))
+    address = str(b.get("address") or "").replace(" · ", ", ")
+    lead = f"{b['name']} at {address} in {hood}, Etobicoke"
+    facts = []
+    if b.get("yearBuilt"):
+        facts.append(f"built {b['yearBuilt']}")
+    if isinstance(b.get("floors"), int):
+        facts.append(f"{b['floors']} storeys")
+    if b.get("units"):
+        facts.append(f"{b['units']} suites")
+    tail = "Amenities, fees and who it fits, from local realtor Josh Schwartz."
+    short_tail = "Amenities, fees and fit, with Josh Schwartz."
+    for n in range(len(facts), -1, -1):
+        bits = ", ".join(facts[:n])
+        head = f"{lead}: {bits}." if bits else f"{lead}."
+        for t in (tail, short_tail):
+            desc = f"{head} {t}"
+            if len(desc) <= 158:
+                return desc
+    return f"{lead}. {short_tail}"
+
+
+def _listings_data() -> dict:
+    path = ROOT / "data" / "listings.json"
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def _month_year(value: object) -> str:
+    try:
+        return datetime.strptime(str(value)[:10], "%Y-%m-%d").strftime("%B %Y")
+    except ValueError:
+        return ""
+
+
+def building_results(b: dict) -> list[dict]:
+    """Josh's sold / leased records (data/listings.json) at this building."""
+    out = []
+    for item in _listings_data().get("sold", []):
+        match = building_for_listing(item.get("title", ""))
+        if match and match.get("slug") == b.get("slug"):
+            out.append(item)
+    return out
+
+
+def building_results_section(b: dict) -> str:
+    items = building_results(b)
+    if not items:
+        return ""
+    rows = []
+    for item in items:
+        when = _month_year(item.get("date"))
+        when_html = f" · {esc(when)}" if when else ""
+        rows.append(
+            f'<li><a class="building-list-item" href="../../../sold/{esc(item["slug"])}/">'
+            f'<span class="building-list-name">{esc(item["title"])}</span>'
+            f'<span class="building-list-addr">{esc(item.get("status") or "")}{when_html}</span>'
+            "</a></li>"
+        )
+    return f"""
+  <section class="section" id="results">
+    <div class="container">
+      <h2>Recent deals at {esc(b["name"])}</h2>
+      <ul class="building-list">{"".join(rows)}</ul>
+    </div>
+  </section>"""
+
+
+def _sort_th(label: str, key: str, *, num: bool = False, active: bool = False) -> str:
+    cls = ' class="num"' if num else ""
+    aria = ' aria-sort="ascending"' if active else ""
+    data_num = ' data-num="1"' if num else ""
+    return (
+        f'<th scope="col"{cls}{aria}><button type="button" class="condo-compare-sort" data-key="{key}"'
+        f"{data_num}>{label}"
+        '<span class="material-symbols-outlined condo-compare-sort-icon" aria-hidden="true">'
+        "arrow_upward</span></button></th>"
+    )
+
+
+def comparison_table() -> str:
+    """Plain HTML table of every building: easy for people and AI tools to read."""
+    rows = []
+    for b in sorted(DATA, key=lambda x: str(x["name"]).casefold()):
+        hood, _ = area_display(b.get("area"))
+        floors = b.get("floors")
+        parts = [x.strip() for x in str(floors or "").split("·") if x.strip()]
+        if len(parts) > 1:
+            floors_html = "".join(
+                f'<span class="condo-compare-line"><span class="condo-compare-tower">{esc(x.rsplit(" ", 1)[0])}</span> {esc(x.rsplit(" ", 1)[-1])}</span>'
+                for x in parts
+            )
+        else:
+            floors_html = esc(floors if floors else "")
+        units = b.get("units")
+        units_txt = f"{units:,}" if isinstance(units, int) else str(units or "")
+        nums = [int(x) for x in re.findall(r"\d+", str(floors or ""))]
+        rows.append(
+            f'<tr data-name="{esc(b["name"])}" data-builder="{esc(b.get("builder") or "")}" data-year="{esc(b.get("yearBuilt") or 0)}" data-floors="{max(nums) if nums else 0}" data-units="{esc(units if isinstance(units, int) else 0)}">'
+            f'<th scope="row"><a href="../condo/{esc(b["slug"])}/">{esc(b["name"])}</a>'
+            f'<span class="condo-compare-addr">{esc(b.get("address") or "")}</span></th>'
+            f"<td>{esc(b.get('builder') or '')}</td>"
+            f'<td class="num">{esc(b.get("yearBuilt") or "")}</td>'
+            f'<td class="num">{floors_html}</td>'
+            f'<td class="num">{esc(units_txt)}</td>'
+            "</tr>"
+        )
+    return (
+        '<div class="condo-compare-wrap"><table class="condo-compare">'
+        "<thead><tr>"
+        + _sort_th("Building", "name", active=True)
+        + _sort_th("Builder", "builder")
+        + _sort_th("Built", "year", num=True)
+        + _sort_th("Storeys", "floors", num=True)
+        + _sort_th("Suites", "units", num=True)
+        +
+        "</tr></thead>"
+        f"<tbody data-condo-compare-body>{''.join(rows)}</tbody></table></div>"
+    )
+
+
 def write_index() -> None:
     GUIDE_DIR.mkdir(parents=True, exist_ok=True)
+    hbs_count = sum(1 for b in DATA if area_display(b.get("area"))[1] == "humber-bay-shores")
+    mimico_count = sum(1 for b in DATA if area_display(b.get("area"))[1] == "mimico")
+    oldest = min(DATA, key=lambda b: b.get("yearBuilt") or 9999)
+    newest = max(DATA, key=lambda b: b.get("yearBuilt") or 0)
     tiles = []
     for b in DATA:
         href = f"../condo/{b['slug']}/"
@@ -1100,8 +1303,8 @@ def write_index() -> None:
         )
         tiles.append(
             f"""
-        <a class="card condo-guide-tile" href="{href}" data-name="{esc(b['name'])}" data-year="{esc(year)}">
-          <div class="card-media"><img src="{esc(poster)}" alt="{esc(b['name'])}" loading="lazy" /></div>
+        <a class="card condo-guide-tile" href="{href}" data-name="{esc(b['name'])}" data-year="{esc(year)}" data-units="{esc(b.get('units') if isinstance(b.get('units'), int) else 0)}">
+          <div class="card-media"><img {img_src_attrs(b.get("poster", ""), "../../", "(min-width: 1000px) 420px, (min-width: 640px) 50vw, 100vw")} alt="{esc(b['name'])} condo building, {esc(b['address'])}" loading="lazy" decoding="async" /></div>
           <div class="card-body">
             <div class="card-chip-row">
               <span class="card-status">{esc(area_chip(b.get('area')))}</span>
@@ -1117,13 +1320,10 @@ def write_index() -> None:
   <section class="hero-band">
     <div class="container">
       <p class="breadcrumb"><a href="../../">Home</a> / <a href="../">Etobicoke</a> / Condo Guide</p>
-      <p class="eyebrow">South Etobicoke</p>
       <h1>South Etobicoke Condo Guide</h1>
-      <p class="lead">Compare Humber Bay Shores and Mimico buildings by age, amenities, location, suite character, fees, and who each tower tends to fit.</p>
+      <p class="lead">Compare Humber Bay Shores and Mimico condo buildings by age, fees and amenities.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="../../#service-buy">Buy with Josh</a>
-        <a class="btn btn-secondary" href="../../#service-sell">Sell with Josh</a>
-        <a class="btn btn-secondary" href="../">Etobicoke listings</a>
+        {contact_buttons("Hi Josh, I have a question about a South Etobicoke condo.", email=False)}
       </div>
     </div>
   </section>
@@ -1132,8 +1332,7 @@ def write_index() -> None:
     <div class="container">
       <div class="condo-guide-heading">
         <div>
-          <h2>Condo buildings</h2>
-          <p class="section-copy">Open a building for history, amenities, neighbourhood context, fee notes, and who it tends to fit.</p>
+          <h2>All buildings</h2>
         </div>
         <div class="condo-guide-sort" data-condo-sort role="group" aria-label="Sort buildings">
           <span class="condo-guide-sort-label">Sort</span>
@@ -1147,34 +1346,90 @@ def write_index() -> None:
     </div>
   </section>
 
+  <section class="section" id="compare">
+    <div class="container">
+      <h2>Building details</h2>
+      {comparison_table()}
+    </div>
+  </section>
+
   <section class="section">
     <div class="container prose">
       <h2>Buying in South Etobicoke?</h2>
-      <p>Comparing fees, views, amenities, and building character tower-by-tower is the difference between a good condo and the right condo. Josh Schwartz can pull live inventory for any of these addresses.</p>
+      <p>Get current listings and recent sales for any of these buildings.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="../../#service-buy">Buy with Josh</a>
-        <a class="btn btn-secondary" href="../../#service-sell">Sell with Josh</a>
+        {contact_buttons("Hi Josh, I have a question about a South Etobicoke condo.")}
       </div>
     </div>
   </section>
 """
     html = page_shell(
         title="South Etobicoke Condo Guide | Humber Bay Shores & Mimico",
-        description="Compare 14 South Etobicoke condo buildings in Humber Bay Shores and Mimico: age, amenities, location, fees, and suitability with Josh Schwartz.",
+        description=f"Compare {len(DATA)} Humber Bay Shores and Mimico condo buildings by year built, size, amenities and fees. South Etobicoke condo guide by realtor Josh Schwartz.",
         canonical=f"{ORIGIN}/etobicoke/south-etobicoke-condo-guide/",
         depth=2,
         body=body,
         json_ld={
             "@context": "https://schema.org",
-            "@type": "CollectionPage",
-            "name": "South Etobicoke Condo Guide",
-            "url": f"{ORIGIN}/etobicoke/south-etobicoke-condo-guide/",
-            "about": [
-                {"@type": "Place", "name": "South Etobicoke"},
-                {"@type": "Place", "name": "Humber Bay Shores"},
-                {"@type": "Place", "name": "Mimico"},
+            "@graph": [
+                {
+                    "@type": "CollectionPage",
+                    "@id": f"{ORIGIN}/etobicoke/south-etobicoke-condo-guide/#webpage",
+                    "name": "South Etobicoke Condo Guide",
+                    "url": f"{ORIGIN}/etobicoke/south-etobicoke-condo-guide/",
+                    "inLanguage": "en-CA",
+                    "about": [
+                        {"@type": "Place", "name": "South Etobicoke"},
+                        {
+                            "@type": "Place",
+                            "name": "Humber Bay Shores",
+                            "url": f"{ORIGIN}/etobicoke/neighbourhoods/humber-bay-shores/",
+                        },
+                        {
+                            "@type": "Place",
+                            "name": "Mimico",
+                            "url": f"{ORIGIN}/etobicoke/neighbourhoods/mimico/",
+                        },
+                    ],
+                    "isPartOf": {"@id": f"{ORIGIN}/#website"},
+                    "author": {"@id": f"{ORIGIN}/#agent"},
+                    "mainEntity": {
+                        "@type": "ItemList",
+                        "name": "South Etobicoke condo buildings",
+                        "numberOfItems": len(DATA),
+                        "itemListElement": [
+                            {
+                                "@type": "ListItem",
+                                "position": i,
+                                "name": b["name"],
+                                "url": f"{ORIGIN}/etobicoke/condo/{b['slug']}/",
+                            }
+                            for i, b in enumerate(
+                                sorted(DATA, key=lambda x: str(x["name"]).casefold()), 1
+                            )
+                        ],
+                    },
+                },
+                agent_ref(),
+                {
+                    "@type": "BreadcrumbList",
+                    "itemListElement": [
+                        {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{ORIGIN}/"},
+                        {
+                            "@type": "ListItem",
+                            "position": 2,
+                            "name": "Etobicoke",
+                            "item": f"{ORIGIN}/etobicoke/",
+                        },
+                        {
+                            "@type": "ListItem",
+                            "position": 3,
+                            "name": "Condo Guide",
+                            "item": f"{ORIGIN}/etobicoke/south-etobicoke-condo-guide/",
+                        },
+                    ],
+                },
             ],
-            "isPartOf": {"@type": "WebSite", "url": f"{ORIGIN}/"},
         },
     )
     (GUIDE_DIR / "index.html").write_text(html, encoding="utf-8")
@@ -1255,48 +1510,50 @@ def write_building(b: dict) -> None:
 
     sms_body = quote(f"Hi Josh, I want to know more about {b['name']} at {b['address']}.")
     sms_href = f"sms:+16473608179?body={sms_body}"
-    last_updated = (b.get("lastUpdated") or LASTMOD[:10]).strip()
-    area_label = area_chip(b.get("area", "Etobicoke"))
+    hood_name, hood_slug = area_display(b.get("area"))
     hbs_faq = ""
     hbs_faq_ld: list[dict] = []
-    if area_label == "Humber Bay":
+    if hood_slug:
+        address_text = str(b["address"]).replace(" · ", ", ")
+        faq_pairs = [
+            (
+                f"Is {b['name']} in {hood_name}?",
+                f"Yes. It is at {address_text} in {hood_name}, South Etobicoke.",
+            ),
+            (
+                f"What should buyers compare at {b['name']}?",
+                "Fees, suite size, parking, views and recent sales in the building. "
+                "Read the status certificate before you offer.",
+            ),
+            (
+                f"Who can help me buy, sell or lease at {b['name']}?",
+                "Josh Schwartz, Sales Representative with Snobar Realty Group Inc., Brokerage. "
+                "Call or text +1-647-360-8179.",
+            ),
+        ]
+        faq_html = "".join(
+            f"\n      <h3>{esc(q)}</h3>\n      <p>"
+            + esc(ans).replace(
+                "+1-647-360-8179", '<a href="tel:+16473608179">+1-647-360-8179</a>'
+            )
+            + "</p>"
+            for q, ans in faq_pairs
+        )
         hbs_faq = f"""
   <section class="section" id="faq">
     <div class="container prose">
-      <h2>Humber Bay Shores FAQ</h2>
-      <h3>Is {esc(b["name"])} in Humber Bay Shores?</h3>
-      <p>Yes. {esc(b["name"])} at {esc(b["address"])} sits in the Humber Bay / Humber Bay Shores waterfront condo corridor in South Etobicoke.</p>
-      <h3>What should buyers compare before offering here?</h3>
-      <p>Compare maintenance fees, amenities, suite size, parking, views, and recent building comps against neighbouring Humber Bay Shores towers, not a single west-end average.</p>
-      <h3>Who can help with {esc(b["name"])} inventory?</h3>
-      <p>Josh Schwartz is a Sales Representative with Snobar Realty Group Inc., Brokerage. He works with Thapar Team and helps buyers and sellers compare Humber Bay Shores buildings. Call +1-647-360-8179.</p>
-      <p><a class="text-link" href="../../neighbourhoods/humber-bay-shores/">Humber Bay Shores neighbourhood guide</a></p>
+      <h2>{esc(b["name"])} FAQ</h2>{faq_html}
+      <p><a class="text-link" href="../../neighbourhoods/{hood_slug}/">{esc(hood_name)} neighbourhood guide</a></p>
     </div>
   </section>
 """
         hbs_faq_ld = [
             {
                 "@type": "Question",
-                "name": f"Is {b['name']} in Humber Bay Shores?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": (
-                        f"Yes. {b['name']} at {b['address']} sits in the Humber Bay / "
-                        "Humber Bay Shores waterfront condo corridor in South Etobicoke."
-                    ),
-                },
-            },
-            {
-                "@type": "Question",
-                "name": f"What should buyers compare before offering at {b['name']}?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": (
-                        "Compare maintenance fees, amenities, suite size, parking, views, "
-                        "and recent building comps against neighbouring Humber Bay Shores towers."
-                    ),
-                },
-            },
+                "name": q,
+                "acceptedAnswer": {"@type": "Answer", "text": ans},
+            }
+            for q, ans in faq_pairs
         ]
     body = f"""
   <section class="hero-band condo-hero" id="overview">
@@ -1344,6 +1601,8 @@ def write_building(b: dict) -> None:
 
   {media_html}
 
+  {building_results_section(b)}
+
   <section class="section condo-action" id="next">
     <div class="container condo-action-inner">
       <div class="condo-action-copy">
@@ -1351,8 +1610,7 @@ def write_building(b: dict) -> None:
         <p>Josh can pull live inventory, fee schedules, and recent comps for {esc(b["name"])}.</p>
       </div>
       <div class="cta-row">
-        <a class="btn btn-primary" href="{esc(sms_href)}">Text Josh for more</a>
-        <a class="btn btn-secondary" href="../../south-etobicoke-condo-guide/">All condo guides</a>
+        {contact_buttons(f"Hi Josh, I want to know more about {b['name']} at {b['address']}.")}
       </div>
     </div>
   </section>
@@ -1368,37 +1626,59 @@ def write_building(b: dict) -> None:
 """
 
     poster = (b.get("poster") or "").strip()
-    og_image = f"{ORIGIN}/{poster}" if poster else None
+    og_image = f"{ORIGIN}/{og_image_for(poster)}" if poster else None
     canonical = f"{ORIGIN}/etobicoke/condo/{b['slug']}/"
-    json_ld = {
-            "@context": "https://schema.org",
-            "@type": "Residence",
-            "name": b["name"],
-            "url": canonical,
-            "dateModified": last_updated,
-            "address": {
-                "@type": "PostalAddress",
-                "streetAddress": b["address"],
-                "addressLocality": "Toronto",
-                "addressRegion": "ON",
-                "addressCountry": "CA",
-            },
-        }
+    hood_place = {"@type": "Place", "name": hood_name}
+    if hood_slug:
+        hood_place["url"] = f"{ORIGIN}/etobicoke/neighbourhoods/{hood_slug}/"
+    hood_place["containedInPlace"] = {"@type": "Place", "name": "South Etobicoke, Toronto"}
+    desc = building_description(b)
+    complex_ld = {
+        "@type": "ApartmentComplex",
+        "@id": f"{canonical}#building",
+        "name": b["name"],
+        "url": canonical,
+        "description": (b.get("summary") or desc).strip(),
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": str(b["address"]).replace(" · ", ", "),
+            "addressLocality": "Toronto",
+            "addressRegion": "ON",
+            "addressCountry": "CA",
+        },
+        "containedInPlace": hood_place,
+    }
     if og_image:
-        json_ld["image"] = og_image
-    area = b.get("area") or "Etobicoke"
-    summary_bit = (b.get("summary") or "").strip()
-    if summary_bit and len(summary_bit) > 140:
-        summary_bit = summary_bit[:137].rsplit(" ", 1)[0] + "…"
-    lead = f"{b['name']} at {b['address']} in {area}."
-    if summary_bit:
-        # Avoid "Name at address… Name at address…" when summary already leads with the building.
-        if summary_bit.lower().startswith(b["name"].lower()):
-            desc = f"{summary_bit} Amenities, fees, neighbourhood context, and who it fits with Josh Schwartz."
-        else:
-            desc = f"{lead} {summary_bit} Amenities, fees, neighbourhood context, and who it fits with Josh Schwartz."
-    else:
-        desc = f"{lead} Amenities, fees, neighbourhood context, and who it fits with Josh Schwartz."
+        complex_ld["image"] = og_image
+    if b.get("units"):
+        complex_ld["numberOfAccommodationUnits"] = b["units"]
+    if "allowed" in str(b.get("pets") or "").casefold():
+        complex_ld["petsAllowed"] = str(b["pets"]).replace(" · ", ", ")
+    amenities = [a for a in (b.get("amenities") or []) if isinstance(a, str)]
+    if amenities:
+        complex_ld["amenityFeature"] = [
+            {"@type": "LocationFeatureSpecification", "name": a, "value": True}
+            for a in amenities
+        ]
+    json_ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebPage",
+                "@id": f"{canonical}#webpage",
+                "url": canonical,
+                "name": building_title(b),
+                "description": desc,
+                "inLanguage": "en-CA",
+                "dateModified": "@@LASTMOD@@",
+                "isPartOf": {"@id": f"{ORIGIN}/#website"},
+                "about": {"@id": f"{canonical}#building"},
+                "author": {"@id": f"{ORIGIN}/#agent"},
+            },
+            complex_ld,
+            agent_ref(),
+        ],
+    }
     crumbs = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
@@ -1425,7 +1705,7 @@ def write_building(b: dict) -> None:
         ],
     }
     html = page_shell(
-        title=f"{b['name']}, {b['address']} | Josh Schwartz",
+        title=building_title(b),
         description=desc,
         canonical=canonical,
         depth=depth,
@@ -1446,27 +1726,42 @@ def write_building(b: dict) -> None:
             f"</script>\n"
         )
     html = html.replace("</head>", inject + "</head>", 1)
-    (out / "index.html").write_text(html, encoding="utf-8")
+    page = out / "index.html"
+    page.write_text(html, encoding="utf-8")
+    # dateModified only moves when the page content changes (see site_seo.lastmod_map).
+    modified = (b.get("lastUpdated") or lastmod_map([canonical])[canonical]).strip()
+    page.write_text(html.replace("@@LASTMOD@@", modified), encoding="utf-8")
 
 
 def update_sitemap() -> None:
+    """Add missing condo URLs and refresh their lastmod when content changed."""
+    import re
+
     sitemap = ROOT / "sitemap.xml"
     text = sitemap.read_text(encoding="utf-8")
     urls = [
         f"{ORIGIN}/etobicoke/south-etobicoke-condo-guide/",
         *[f"{ORIGIN}/etobicoke/condo/{b['slug']}/" for b in DATA],
     ]
+    dates = lastmod_map(urls)
     for url in urls:
-        entry = (
-            f"  <url>\n"
-            f"    <loc>{url}</loc>\n"
-            f"    <lastmod>{LASTMOD}</lastmod>\n"
-            f"    <changefreq>monthly</changefreq>\n"
-            f"    <priority>0.8</priority>\n"
-            f"  </url>\n"
-        )
-        if f"<loc>{url}</loc>" not in text:
+        loc = f"<loc>{xml_escape(url)}</loc>"
+        if loc not in text:
+            entry = (
+                f"  <url>\n"
+                f"    {loc}\n"
+                f"    <lastmod>{dates[url]}</lastmod>\n"
+                f"    <changefreq>monthly</changefreq>\n"
+                f"    <priority>0.8</priority>\n"
+                f"  </url>\n"
+            )
             text = text.replace("</urlset>", entry + "</urlset>")
+        else:
+            text = re.sub(
+                re.escape(loc) + r"(\s*)<lastmod>[^<]*</lastmod>",
+                lambda m, d=dates[url]: f"{loc}{m.group(1)}<lastmod>{d}</lastmod>",
+                text,
+            )
     sitemap.write_text(text, encoding="utf-8")
 
 
@@ -1475,6 +1770,9 @@ def main() -> None:
     for building in DATA:
         write_building(building)
     update_sitemap()
+    from site_seo import add_areas_crumb
+
+    add_areas_crumb(ROOT)
     print(f"Generated guide + {len(DATA)} condo pages")
 
 

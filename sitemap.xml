@@ -1,542 +1,1064 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://openingdoorsforu.com/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/hero-bg.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/JS-avatar.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/about/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/JS-about.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/privacy/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/toronto/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/etobicoke/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/north-york/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/markham/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/richmond-hill/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/vaughan/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/scarborough/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/mississauga/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/56-forty-first-st/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/listings/56-forty-first.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/10-creekbank-rd-main/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/10-creekbank-main.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/150-portland-st-3/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/listings/portland.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/11-yorkville-ave-4102/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/4102-11-yorkville.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/15-legion-rd-2203/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/listings/legion.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/36-olive-ave-1706/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/1706-36-olive.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/35-hayden-st-911/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/911-35-hayden.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/97-lawton-blvd-604/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/604-97-lawton.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/371-jones-ave-lower/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/371-jones-lower.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/1523-fish-hatchery-rd-25/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/25-1523-fish-hatchery.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/80-marine-parade-dr-403/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/403-80-marine-parade.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/2212-lake-shore-blvd-w-1005/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/1005-2212-lake-shore.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/59-annie-craig-dr-1907/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/1907-59-annie-craig.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/880-the-queensway-605/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/605-880-queensway.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/20-shore-breeze-dr/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/20-shore-breeze.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/22-east-haven-dr-518/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/518-22-east-haven.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/50-charles-st-e-2301/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/2301-50-charles.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/115-blue-jays-way-2112/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/2112-115-blue-jays.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/308-jarvis-st-1806/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/1806-808-jarvis.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/11-ordnance-st-711/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/711-11-ordnance.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/315-dunsmore-lane/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/315-dunsmore.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/160-wellington-st-e-304/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/304-160-wellington.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/628-fleet-st-1003/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/1003-628-fleet.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/133-torresdale-ave-2501/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/2501-123-torresdale.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/20-edward-st-1706/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/170-edward.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/69-joymar-dr/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/69-joymar.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/59b-hackwood-cres/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/59b-hackwood.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/25-greenview-ave-820/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/820-25-greenview.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/30-meadowglen-pl-2707/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/2707-30-meadowglen.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/365-dundas-st-e-201/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/201-365-dundas.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/15-legion-rd-2203-2025/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/2203-15-legion.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/37-metcalfe-st-5/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/5-37-metcalfe.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/36-ruscoe-cres/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/36-ruscoe.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/115-ranee-ave-leased/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/115-ranee-leased.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/158-judith-ave/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/158-judith.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/209472-hwy-26-4/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/4-209472-hwy-26.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/88-caines-ave-bsmt/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/88-caines-bsmt.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/75-rockwood-cres/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/75-rockwood.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/1-treen-cres/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/1-terrn.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/2321-pindar-cres/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/2321-pindar.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/23-finlay-rd-upper/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/23-finlay-upper.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/53-newbury-dr/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/53-newbury.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/23-finlay-rd-lower/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/23-finlay-lower.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/38-chichester-rd/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/38-chichester.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/1032-lemar-rd/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/1032-lemar.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/481-rosewell-ave-409/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/409-481-rosewell.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/24155-thorah-park-blvd/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/24155-thorah-park.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/16220-weston-rd/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/16220-weston.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/181-bedford-rd-1404/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/1404-181-bedford.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/294-church-st-s/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/294-church-s.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/125-mccauley-ct/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/125-mccauley.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/260-heath-st-w-1204/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/1204-260-heath.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/167-locksley-ave/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/167-locksley.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/200-sackville-st-1209/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/1209-200-sackville.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/115-ranee-ave-sold/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/115-ranee-sold.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/1068-william-st/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/1068-william.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/sold/19-alma-ave/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/past/19-alma.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/etobicoke/neighbourhoods/mimico/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/neighbourhoods/mimico-commons.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/etobicoke/neighbourhoods/long-branch/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/neighbourhoods/long-branch-commons.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/etobicoke/neighbourhoods/humber-bay-shores/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/neighbourhoods/humber-bay.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/etobicoke/neighbourhoods/stonegate-queensway/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/neighbourhoods/stonegate-queensway-commons.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/etobicoke/condo/marina-del-rey-i/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://openingdoorsforu.com/etobicoke/neighbourhoods/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://openingdoorsforu.com/etobicoke/condo/marina-del-rey-ii/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://openingdoorsforu.com/etobicoke/neighbourhoods/mimico/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://openingdoorsforu.com/etobicoke/condo/marina-del-rey-iii/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://openingdoorsforu.com/etobicoke/neighbourhoods/long-branch/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://openingdoorsforu.com/etobicoke/condo/the-legend-at-mystic-pointe/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://openingdoorsforu.com/etobicoke/neighbourhoods/alderwood/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://openingdoorsforu.com/etobicoke/condo/warehouse-lofts-at-mystic-pointe/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://openingdoorsforu.com/etobicoke/neighbourhoods/new-toronto/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://openingdoorsforu.com/etobicoke/condo/the-tides-at-mystic-pointe/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://openingdoorsforu.com/etobicoke/neighbourhoods/humber-bay-shores/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://openingdoorsforu.com/etobicoke/condo/california-condos/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://openingdoorsforu.com/etobicoke/neighbourhoods/stonegate-queensway/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://openingdoorsforu.com/etobicoke/condo/westlake-phase-i/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/etobicoke/condo/westlake-phase-ii/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/etobicoke/condo/westlake-phase-iii/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/etobicoke/condo/watermark-long-branch/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/etobicoke/condo/waterford-terrace-townhomes/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/etobicoke/condo/minto-longbranch/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/etobicoke/condo/longhaven-townhomes/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/etobicoke/condo/qube-condos/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/etobicoke/condo/queensway-park-condos/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/etobicoke/condo/859-west-condos/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/etobicoke/condo/the-queensview-at-backyard/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/11-yv/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/casa-iii/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/king-blue/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/panda-condos/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/jac-condos/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/west-harbour-city-i/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/the-bloor-street-neighbourhood/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/ayc-condos/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/the-bartholomew/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/ice-condos/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/aura-at-college-park/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/one-bloor/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/maple-leaf-square/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/harbour-plaza-residences/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/ten-york/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/shangri-la-residences/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/four-seasons-private-residences/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/residences-of-the-ritz-carlton/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/l-tower/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/festival-tower/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/massey-tower/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/nobu-residences/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/toronto/condo/the-st-regis-residences/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/mississauga/condo/absolute-world/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/mississauga/condo/m-city-i/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/vaughan/condo/transit-city/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/north-york/condo/hullmark-centre-ii/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/north-york/condo/emerald-park/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/north-york/condo/gibson-square-north-tower/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/north-york/condo/gibson-square-south-tower/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/north-york/condo/meridian/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openingdoorsforu.com/north-york/condo/meridian-ii/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/etobicoke/south-etobicoke-condo-guide/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/etobicoke/condo/200-manitoba/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/condo-guide/200-manitoba-exterior.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/etobicoke/condo/33-shore-breeze/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/condo-guide/33-shore-breeze-building.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/etobicoke/condo/beyond-the-sea/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/condo-guide/beyond-the-sea-alt.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/etobicoke/condo/cove-at-waterways/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/condo-guide/cove-building.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/etobicoke/condo/eau-du-soleil/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/condo-guide/eau-du-soleil-building.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/etobicoke/condo/grand-harbour/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/condo-guide/grand-harbour-building.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/etobicoke/condo/lago/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/condo-guide/lago-building.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/etobicoke/condo/newport-beach/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/condo-guide/newport-beach-building.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/etobicoke/condo/ocean-club-waterfront/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/condo-guide/ocean-club-alt.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/etobicoke/condo/palace-pier/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/condo-guide/palace-pier-exterior.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/etobicoke/condo/palace-place/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/condo-guide/palace-place-building.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/etobicoke/condo/riva-del-lago/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/condo-guide/riva-del-lago-building.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/etobicoke/condo/south-beach/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/condo-guide/south-beach-building.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/etobicoke/condo/waterscapes/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://openingdoorsforu.com/assets/condo-guide/waterscapes.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://openingdoorsforu.com/reviews/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>

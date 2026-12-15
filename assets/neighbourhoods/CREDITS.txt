@@ -1,27 +1,29 @@
-Neighbourhood card photography (free licenses for commercial use)
-================================================================
-mimico.jpg
-  Source: Wikimedia Commons, "Toronto skyline from Humber Bay"
-  License: check file page on Commons (typically CC BY-SA / free)
+Neighbourhood card photography
+==============================
+Photos from Wikimedia Commons, resized and converted to WebP for the site.
 
-long-branch.jpg
-  Source: Wikimedia Commons, "Marie Curtis Park"
-  License: check file page on Commons
+mimico-commons.jpg
+  "Mimico Waterfront Park rocks" by Makeworldpedia, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Mimico_Waterfront_Park_rocks.jpg
 
-alderwood.jpg
-  Source: Pexels photo 1396122 (residential home / greenery)
-  License: Pexels License (https://www.pexels.com/license/)
+long-branch-commons.jpg
+  "Marie Curtis Park wide beach" by Secondarywaltz, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Marie_Curtis_Park_wide_beach.JPG
 
-new-toronto.jpg
-  Source: Pexels photo 2480807
-  License: Pexels License (https://www.pexels.com/license/)
+new-toronto-commons.jpg
+  "Lakeshore Blvd W at Tenth Street, May 16 2026 (03)" by Dillan Payne, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Lakeshore_Blvd_W_at_Tenth_Street,_May_16_2026_(03).jpg
 
-humber-bay.jpg: Josh Schwartz original photo (Humber Bay Park / waterfront cover)
-  Source: Wikimedia Commons, "Humber Bay Park East"
-  License: check file page on Commons
+alderwood-commons.jpg
+  "Alderwood TPL" by SimonP, CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Alderwood_TPL.jpg
 
-stonegate-queensway.jpg
-  Source: Pexels photo 466685
-  License: Pexels License
+stonegate-queensway-commons.jpg
+  "Humber River from The Queensway, Toronto 2026" by Chicken4War, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Humber_River_from_The_Queensway,_Toronto_2026.jpg
 
-Owner may replace any file with original neighbourhood photography.
+humber-bay.jpg
+  Humber Bay Park waterfront cover (unchanged).
+
+Licences: https://creativecommons.org/licenses/by-sa/4.0/ and https://creativecommons.org/licenses/by-sa/3.0/
+The earlier stock files (mimico.jpg, long-branch.jpg, alderwood.jpg, new-toronto.jpg, stonegate-queensway.jpg) are no longer used by any page.

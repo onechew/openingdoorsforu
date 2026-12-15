@@ -1,3 +1,37 @@
-City tile photography (reuse free-license neighbourhood / hero stock)
-See assets/neighbourhoods/CREDITS.txt for sources.
-Owner may replace with original city photography.
+City card photography
+=====================
+Photos from Wikimedia Commons, resized and converted to WebP for the site.
+
+etobicoke-commons.jpg
+  "Etobicoke ON Humber-Bay-Park-East 2024-07-01 (28)" by Milan Suvajac, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Etobicoke_ON_Humber-Bay-Park-East_2024-07-01_(28).jpg
+
+toronto-commons.jpg
+  "Toronto skyline from Humber Bay Park, Apr 2013" by Michael from Calgary, CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:Toronto_skyline_from_Humber_Bay_Park,_Apr_2013_(8615377130).jpg
+
+mississauga-commons.jpg
+  "Mississauga skyline from Pearson" by Haljackey, CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Mississauga_skyline_from_Pearson.jpg
+
+markham-commons.jpg
+  "Main Street-Unionville" by Nath87, CC0
+  https://commons.wikimedia.org/wiki/File:Main_Street-Unionville.jpg
+
+vaughan-commons.jpg
+  "Vaughan Metro Centre skyline 2019" by Transportfan70, CC0
+  https://commons.wikimedia.org/wiki/File:Vaughan_Metro_Centre_skyline_2019.jpg
+
+richmond-hill-commons.jpg
+  "Downtown Richmond Hill" by VerifiedCactus, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Downtown_Richmond_Hill.jpg
+
+north-york-commons.jpg
+  "Yonge St in North York 2022 (cropped)" by Canmenwalker, CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Yonge_St_in_North_York_2022_(cropped).jpg
+
+The earlier stock files (toronto.jpg, etobicoke.jpg and so on) are no longer used by any page.
+
+scarborough-commons.webp (from scarborough-b-commons.jpg)
+  "Bluffers Park-Scarborough Bluffs- Scarborough-Ontario (2)" by Mhsheikholeslami, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Bluffers_Park-Scarborough_Bluffs-_Scarborough-Ontario_(2).jpg

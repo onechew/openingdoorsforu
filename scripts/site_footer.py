@@ -30,7 +30,7 @@ def render_site_footer(*, root_href: str = "", note_extra: str = "") -> str:
         <div>Josh Schwartz · Sales Representative · Snobar</div>
       </div>
       <p class="footer-note">
-        © <span id="year">2026</span> Design by Wanshu Lu
+        © <span id="year">2026</span> Design by <a href="https://wanshulu.com/project/opening-doors/" target="_blank" rel="noopener">Wanshu Lu</a>
       </p>
     </div>
   </footer>"""

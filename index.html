@@ -3,8 +3,6 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate" />
-  <meta http-equiv="Pragma" content="no-cache" />
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-722E5PD8H3"></script>
@@ -37,7 +35,7 @@
   <title>Josh Schwartz | South Etobicoke &amp; Humber Bay Shores Realtor</title>
   <meta
     name="description"
-    content="Josh Schwartz, Sales Representative with Snobar Realty Group Inc., Brokerage. Buy, sell, and lease in South Etobicoke, Humber Bay Shores, Mimico, and across Toronto."
+    content="Humber Bay Shores and South Etobicoke realtor Josh Schwartz, Snobar Realty Group Inc., Brokerage. Buy, sell or lease condos and homes in Mimico, Etobicoke and Toronto."
   />
   <meta name="author" content="Josh Schwartz" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -58,7 +56,9 @@
     property="og:description"
     content="Josh Schwartz helps buyers, sellers, and renters in South Etobicoke, Humber Bay Shores, Mimico, and across Toronto. Snobar Realty Group Inc., Brokerage."
   />
-  <meta property="og:image" content="https://openingdoorsforu.com/assets/JS.jpg" />
+  <meta property="og:image" content="https://openingdoorsforu.com/assets/og-josh-schwartz.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Josh Schwartz, South Etobicoke and Humber Bay Shores realtor" />
   <meta property="og:image:type" content="image/jpeg" />
 
@@ -69,7 +69,7 @@
     name="twitter:description"
     content="Buy, sell, and lease with Josh Schwartz in South Etobicoke, Humber Bay Shores, Mimico, and across Toronto."
   />
-  <meta name="twitter:image" content="https://openingdoorsforu.com/assets/JS.jpg" />
+  <meta name="twitter:image" content="https://openingdoorsforu.com/assets/og-josh-schwartz.jpg" />
 
   <script type="application/ld+json">
   {
@@ -396,7 +396,13 @@
         ],
         "description": "Josh Schwartz, Sales Representative with Snobar Realty Group Inc., Brokerage. South Etobicoke, Humber Bay Shores, Mimico, and Toronto real estate for buyers, sellers, and renters.",
         "inLanguage": "en-CA",
-        "publisher": { "@id": "https://openingdoorsforu.com/#agent" }
+        "publisher": { "@id": "https://openingdoorsforu.com/#agent" },
+        "creator": {
+          "@type": "Person",
+          "name": "Wanshu Lu",
+          "url": "https://wanshulu.com/",
+          "sameAs": ["https://wanshulu.com/project/opening-doors/"]
+        }
       },
       {
         "@type": "WebPage",
@@ -408,7 +414,7 @@
         "about": { "@id": "https://openingdoorsforu.com/#agent" },
         "primaryImageOfPage": {
           "@type": "ImageObject",
-          "url": "https://openingdoorsforu.com/assets/JS.jpg"
+          "url": "https://openingdoorsforu.com/assets/JS-1200.jpg"
         },
         "inLanguage": "en-CA"
       },
@@ -419,7 +425,7 @@
         "alternateName": "Opening Doors For U",
         "identifier": "4781243",
         "url": "https://openingdoorsforu.com/",
-        "image": "https://openingdoorsforu.com/assets/JS.jpg",
+        "image": "https://openingdoorsforu.com/assets/JS-1200.jpg",
         "logo": "https://openingdoorsforu.com/assets/js.svg",
         "telephone": "+1-647-360-8179",
         "email": "josh@thaparteam.ca",
@@ -470,7 +476,7 @@
         },
         "sameAs": [
           "https://www.realtor.ca/agent/1993023/josh-schwartz-3353-the-credit-woodlands-mississauga-ontario-l5c2k1",
-          "https://www.google.com/maps/search/?api=1&query=Josh+Schwartz+Profesional+Real+Estate+Corporation%2C+362+Royal+York+Rd%2C+Etobicoke%2C+ON+M8Y+2R2",
+          "https://www.google.com/maps/place/Josh+Schwartz+Etobicoke+Realtor/@43.6181065,-79.4994489,17z/data=!4m8!3m7!1s0x882b335c3b75da2b:0x3c4f1a4edaea3637!8m2!3d43.6181065!4d-79.4994489",
           "https://www.linkedin.com/in/josh-schwartz-a5ba312a",
           "https://www.instagram.com/openingdoorsforu/",
           "https://www.facebook.com/OpeningdoorsforU/",
@@ -800,14 +806,14 @@
   }
   </script>
 
-  <link rel="preconnect" href="https://images.unsplash.com" />
-  <link rel="preconnect" href="https://www.instagram.com" />
-  <!-- LCP: full-resolution hero (WebP, same pixel dimensions as original JPG) -->
+  <!-- LCP hero: AVIF first, WebP fallback. Largest step keeps the original 3881px photo;
+       smaller steps are only picked when the screen cannot show more pixels. -->
   <link
     rel="preload"
     as="image"
-    href="assets/hero-bg.webp"
-    type="image/webp"
+    imagesrcset="assets/hero-bg-1920.avif 1920w, assets/hero-bg-2560.avif 2560w, assets/hero-bg.avif 3881w"
+    imagesizes="(max-aspect-ratio: 4/3) 134vh, 100vw"
+    type="image/avif"
     fetchpriority="high"
   />
   <link
@@ -1281,8 +1287,11 @@
 
     .header-contact {
       display: flex;
-      align-items: center;
-      gap: 14px;
+      flex-direction: column;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 3px;
+      line-height: 1.15;
     }
 
     .header-contact a,
@@ -5164,9 +5173,16 @@
 
     .areas-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 10px;
     }
+
+    /* Row one: the two main areas. Row two: the other six, small. */
+    .areas-grid > .area-tile { grid-column: span 3; }
+    .areas-grid > .area-tile:nth-child(n + 3) { grid-column: span 1; aspect-ratio: 4 / 5; }
+    .areas-grid > .area-tile:nth-child(n + 3) .area-tile-label { padding: 10px; }
+    .areas-grid > .area-tile:nth-child(n + 3) .area-tile-name { font-size: clamp(15px, 1.5vw, 20px); letter-spacing: -0.01em; }
+    .areas-grid > .area-tile:nth-child(n + 3) .area-tile-meta { display: none; }
 
     .area-tile {
       position: relative;
@@ -5232,13 +5248,12 @@
 
     @media (max-width: 720px) {
       .areas-grid {
-        grid-template-columns: 1fr;
-        gap: 14px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
       }
 
-      .area-tile {
-        aspect-ratio: 16 / 11;
-      }
+      .areas-grid > .area-tile { grid-column: span 2; aspect-ratio: 16 / 11; }
+      .areas-grid > .area-tile:nth-child(n + 3) { grid-column: span 1; aspect-ratio: 4 / 3; }
     }
 
     .condo-guide-header {
@@ -6443,6 +6458,21 @@
       color: rgba(255, 255, 255, 0.78);
     }
 
+    /* Phone numbers stay on one line */
+    a[href^="tel:"] { white-space: nowrap; }
+
+    /* No single-word last lines */
+    main p, main li, main blockquote, main figcaption { text-wrap: pretty; }
+    main h1, main h2, main h3, main h4 { text-wrap: balance; }
+
+    .footer-note a,
+    .footer-note a:hover,
+    .footer-note a:focus {
+      color: inherit !important;
+      text-decoration: none !important;
+      cursor: default;
+    }
+
     .footer-note {
       position: relative;
       z-index: 2;
@@ -6519,6 +6549,12 @@
     }
 
     /* Dark contact band: light tip so it stays clear without a wireframe. */
+    @media (min-width: 901px) {
+      .site-header .header-contact .call-phone[data-tip]::after {
+        top: calc(200% + 12px);
+      }
+    }
+
     .contact-section [data-tip]::after {
       background: #ffffff;
       color: #121417;
@@ -7445,7 +7481,6 @@
           </button>
           <div class="nav-drop-menu" id="navGuidesMenu" role="menu">
             <a href="#areas" role="menuitem">Areas</a>
-            <a href="etobicoke/neighbourhoods/" role="menuitem">Neighbourhoods</a>
             <a href="#condo-guide" role="menuitem">Condo</a>
           </div>
         </div>
@@ -7521,7 +7556,8 @@
     <section class="hero">
       <div class="hero-media" aria-hidden="true">
         <picture>
-          <source srcset="assets/hero-bg.webp" type="image/webp" />
+          <source type="image/avif" srcset="assets/hero-bg-1920.avif 1920w, assets/hero-bg-2560.avif 2560w, assets/hero-bg.avif 3881w" sizes="(max-aspect-ratio: 4/3) 134vh, 100vw" />
+          <source type="image/webp" srcset="assets/hero-bg-1920.webp 1920w, assets/hero-bg-2560.webp 2560w, assets/hero-bg.webp 3881w" sizes="(max-aspect-ratio: 4/3) 134vh, 100vw" />
           <img
             class="hero-media-img"
             src="assets/hero-bg.JPG"
@@ -7552,11 +7588,11 @@
         <h1>Josh Schwartz<span class="visually-hidden">, South Etobicoke &amp; Humber Bay Shores Realtor</span></h1>
 
         <p class="hero-eyebrow">
-          Sales Representative · Snobar Realty Group
+          Sales Representative · Snobar Realty&nbsp;Group
         </p>
 
         <p class="hero-subtitle">
-          Helping buyers, sellers, and renters in South Etobicoke, Humber Bay Shores, Mimico, and across Toronto.
+          Helping buyers, sellers, and renters in South Etobicoke, Humber Bay Shores, Mimico, and across&nbsp;Toronto.
         </p>
 
         <div class="hero-actions">
@@ -7592,7 +7628,9 @@
         </div>
       </div>
 
-      <!-- Open House: sync with data/open-house.json; live status + auto-expire via data-oh-* -->
+      <!-- Open House banner: off (last one ended 2026-10-25). To reuse, set data/open-house.json
+           "active": true, restore this block and update the data-oh-* dates.
+      
       <aside
         class="hero-oh"
         id="open-house"
@@ -7626,10 +7664,10 @@
             <li class="hero-oh-sun">
               <span class="hero-oh-day">Sun</span>
               <span class="hero-oh-date">Oct 25</span>
-              <span class="hero-oh-time">2–4 PM</span>
+              <span class="hero-oh-time">2–4&nbsp;PM</span>
             </li>
           </ul>
-          <p class="hero-oh-lotto">Free lotto ticket when you visit!</p>
+          <p class="hero-oh-lotto">Free lotto ticket when you&nbsp;visit!</p>
           <a
             class="hero-oh-cta"
             href="sms:+16473608179&body=Hi%20Josh%2C%20I%27d%20like%20details%20on%20the%20Open%20House%20at%2056%2041st%20Street%20W%20(Oct%2025)."
@@ -7638,6 +7676,7 @@
           </a>
         </div>
       </aside>
+      -->
       <script>
         (function () {
           var banner = document.getElementById("open-house");
@@ -7761,7 +7800,7 @@
           </div>
           <p class="listings-more-claim">
             <span class="listings-more-medal" aria-hidden="true">🥇</span>
-            <span class="listings-more-claim-text">Josh Schwartz · works with Thapar Team (#1 in Etobicoke)</span>
+            <span class="listings-more-claim-text">Josh Schwartz · works with Thapar Team (#1 in&nbsp;Etobicoke)</span>
           </p>
         </div>
       </div>
@@ -7773,58 +7812,65 @@
           <div>
             <h2 id="areas-heading" class="section-title">Areas</h2>
             <p class="section-copy">
-              City pages for listings, sold, and leased results across the GTA.
+              City pages for listings, sold, and leased results across the&nbsp;GTA.
             </p>
           </div>
         </div>
         <div class="areas-grid reveal" data-reveal aria-label="City pages">
-          <a class="area-tile" href="toronto/" aria-label="Toronto real estate">
-            <img src="assets/cities/toronto.jpg" alt="" loading="lazy" width="1600" height="1000" />
+          <a class="area-tile" href="toronto/" aria-label="Downtown Toronto real estate">
+            <img src="assets/cities/toronto-commons.webp" alt="Toronto skyline seen from Humber Bay Park" loading="lazy" decoding="async" width="2400" height="1800" />
             <span class="area-tile-label">
-              <span class="area-tile-name">Toronto</span>
-              <span class="area-tile-meta">Homes for sale, sold &amp; lease</span>
+              <span class="area-tile-name">Downtown Toronto</span>
+              <span class="area-tile-meta">Condos near the core</span>
             </span>
           </a>
           <a class="area-tile" href="etobicoke/" aria-label="Etobicoke real estate">
-            <img src="assets/cities/etobicoke.jpg" alt="" loading="lazy" width="1600" height="1000" />
+            <img src="assets/cities/etobicoke-commons.webp" alt="Condo towers beside Humber Bay Park East in Etobicoke" loading="lazy" decoding="async" width="2400" height="1602" />
             <span class="area-tile-label">
               <span class="area-tile-name">Etobicoke</span>
-              <span class="area-tile-meta">Lake shore &amp; family homes</span>
+              <span class="area-tile-meta">Lake shore condos and family streets</span>
             </span>
           </a>
           <a class="area-tile" href="north-york/" aria-label="North York real estate">
-            <img src="assets/cities/north-york.jpg" alt="" loading="lazy" width="1600" height="1000" />
+            <img src="assets/cities/north-york-commons.webp" alt="Yonge Street in North York" loading="lazy" decoding="async" width="2400" height="1440" />
             <span class="area-tile-label">
               <span class="area-tile-name">North York</span>
-              <span class="area-tile-meta">Condos &amp; homes</span>
+              <span class="area-tile-meta">Subway-line condos and houses</span>
             </span>
           </a>
           <a class="area-tile" href="markham/" aria-label="Markham real estate">
-            <img src="assets/cities/markham.jpg" alt="" loading="lazy" width="1600" height="1000" />
+            <img src="assets/cities/markham-commons.webp" alt="Main Street Unionville in Markham from above" loading="lazy" decoding="async" width="2400" height="1800" />
             <span class="area-tile-label">
               <span class="area-tile-name">Markham</span>
-              <span class="area-tile-meta">Homes for sale &amp; sold</span>
+              <span class="area-tile-meta">Unionville and family homes</span>
             </span>
           </a>
           <a class="area-tile" href="richmond-hill/" aria-label="Richmond Hill real estate">
-            <img src="assets/cities/richmond-hill.jpg" alt="" loading="lazy" width="1600" height="1000" />
+            <img src="assets/cities/richmond-hill-commons.webp" alt="Yonge Street in downtown Richmond Hill" loading="lazy" decoding="async" width="2400" height="1719" />
             <span class="area-tile-label">
               <span class="area-tile-name">Richmond Hill</span>
-              <span class="area-tile-meta">Sold homes &amp; local guidance</span>
+              <span class="area-tile-meta">Yonge Street towns and houses</span>
             </span>
           </a>
           <a class="area-tile" href="vaughan/" aria-label="Vaughan real estate">
-            <img src="assets/cities/vaughan.jpg" alt="" loading="lazy" width="1600" height="1000" />
+            <img src="assets/cities/vaughan-commons.webp" alt="Vaughan Metropolitan Centre skyline" loading="lazy" decoding="async" width="2400" height="1390" />
             <span class="area-tile-label">
               <span class="area-tile-name">Vaughan</span>
-              <span class="area-tile-meta">Homes sold &amp; for lease</span>
+              <span class="area-tile-meta">New condos by the subway</span>
+            </span>
+          </a>
+          <a class="area-tile" href="scarborough/" aria-label="Scarborough real estate">
+            <img src="assets/cities/scarborough-commons.webp" alt="Scarborough Bluffs seen from Bluffer's Park" loading="lazy" decoding="async" width="2400" height="1800" />
+            <span class="area-tile-label">
+              <span class="area-tile-name">Scarborough</span>
+              <span class="area-tile-meta">Bluffs, bungalows and condos</span>
             </span>
           </a>
           <a class="area-tile" href="mississauga/" aria-label="Mississauga real estate">
-            <img src="assets/cities/mississauga.jpg" alt="" loading="lazy" width="1600" height="1000" />
+            <img src="assets/cities/mississauga-commons.webp" alt="Mississauga skyline" loading="lazy" decoding="async" width="2400" height="1065" />
             <span class="area-tile-label">
               <span class="area-tile-name">Mississauga</span>
-              <span class="area-tile-meta">West GTA homes</span>
+              <span class="area-tile-meta">Square One condos to Port Credit</span>
             </span>
           </a>
         </div>
@@ -7837,7 +7883,7 @@
           <div>
             <h2 id="condo-guide-heading" class="section-title">South Etobicoke Condo Guide</h2>
             <p class="section-copy">
-              Humber Bay Shores &amp; Mimico building guides for age, amenities, fees, and fit.
+              Humber Bay Shores &amp; Mimico building guides for age, amenities, fees, and&nbsp;fit.
             </p>
           </div>
           <div class="condo-guide-paths">
@@ -7875,9 +7921,9 @@
           <div class="about-copy-wrap">
             <h2 class="about-title">Hi, I'm Josh</h2>
             <hr class="about-rule" />
-            <p class="about-kicker">Sales Representative · Snobar Realty Group · Registration No. 4781243</p>
+            <p class="about-kicker">Sales Representative · Snobar Realty Group · Registration No.&nbsp;4781243</p>
             <p class="about-copy">
-              With about 15 years in real estate and a luxury hospitality background, I help buyers and sellers across Etobicoke, Toronto, North York, Markham, Richmond Hill, Vaughan, Mississauga, and the GTA with clear facts, no gimmicks. I work with Thapar Team while representing clients through Snobar Realty Group Inc., Brokerage. My job is to put you in the driver's seat so you can make confident decisions and get the deal you actually want. <a class="text-link" href="/about/">More about Josh</a>.
+              With about 15 years in real estate and a luxury hospitality background, I help buyers and sellers across Etobicoke, Toronto, North York, Markham, Richmond Hill, Vaughan, Mississauga, and the GTA with clear facts, no gimmicks. I work with Thapar Team while representing clients through Snobar Realty Group Inc., Brokerage. My job is to put you in the driver's seat so you can make confident decisions and get the deal you actually want. <a class="text-link" href="/about/">More about&nbsp;Josh</a>.
             </p>
             <div class="about-actions">
               <a class="about-cta about-cta--buy" href="#service-buy" aria-label="Buy with Josh, open buyer form">
@@ -7925,7 +7971,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>Josh has been nothing short of WONDERFUL! Toronto market is a difficult task to tackle but has been very easy to maneuver through with the help of Josh! We were running short on time and had little to no experience with the Toronto market, coming from Alberta. Josh helped us secure a beautiful walk out basement with beautiful interior design, in a great location and for an AMAZING price. Could not be happier with our outcome. Thank you so much Josh!</p></blockquote>
+          <blockquote><p>Josh has been nothing short of WONDERFUL! Toronto market is a difficult task to tackle but has been very easy to maneuver through with the help of Josh! We were running short on time and had little to no experience with the Toronto market, coming from Alberta. Josh helped us secure a beautiful walk out basement with beautiful interior design, in a great location and for an AMAZING price. Could not be happier with our outcome. Thank you so much&nbsp;Josh!</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-google-josh-luba-gdan">
@@ -7941,7 +7987,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>Josh did everything right to sell my house when the market was shifting and prices were going down. It was stressful but his advice and professionalism made me feel like I was making the best decision for my family. From start to finish, I’m very glad I chose Josh as my Realtor, and won’t hesitate to use him again!</p></blockquote>
+          <blockquote><p>Josh did everything right to sell my house when the market was shifting and prices were going down. It was stressful but his advice and professionalism made me feel like I was making the best decision for my family. From start to finish, I’m very glad I chose Josh as my Realtor, and won’t hesitate to use him&nbsp;again!</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-google-josh-s-l">
@@ -7957,7 +8003,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>Best real estate agent around! Goes above and beyond to help his clients in every aspect. Helped us get our dream home for a great price during a crazy housing market and got us well over asking on the sale of our house. Surrounded by a great team, amazing marketing, unmatched knowledge and honesty, always available and ready to answer any questions. Could not be happier with Josh and his amazing work. We owe ya!</p></blockquote>
+          <blockquote><p>Best real estate agent around! Goes above and beyond to help his clients in every aspect. Helped us get our dream home for a great price during a crazy housing market and got us well over asking on the sale of our house. Surrounded by a great team, amazing marketing, unmatched knowledge and honesty, always available and ready to answer any questions. Could not be happier with Josh and his amazing work. We owe&nbsp;ya!</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-google-josh-h-r">
@@ -7973,7 +8019,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>Thank you so so so much Josh for all your help! You made the process of moving across the country so easy and answered literally every single question. As students, we were lost and STRUGGLING to land a place before classes start, but Josh got the job done so quick! This is a huge stress relief, and I couldn’t be happier!</p></blockquote>
+          <blockquote><p>Thank you so so so much Josh for all your help! You made the process of moving across the country so easy and answered literally every single question. As students, we were lost and STRUGGLING to land a place before classes start, but Josh got the job done so quick! This is a huge stress relief, and I couldn’t be&nbsp;happier!</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-google-mitch-ranft">
@@ -7989,7 +8035,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>When I met Josh Schwartz with the Monica Thapar Team it was clear he was the right choice! Josh’s market analysis was thorough, and the resulting listing strategy was spot on. Everything was handled so professionally; the amazing social media reach, the photography, prepping for listing and communication. Josh was a pleasure to work with and provided stellar support throughout the process; he was quick to respond to any questions/concerns and Josh didn’t hesitate to accommodate my request to be on-site to review offers. Josh was skillful in negotiating and - end result -I had multiple offers and sold for well over asking! I highly recommend Josh Schwartz with the Monica Thapar Team!</p></blockquote>
+          <blockquote><p>When I met Josh Schwartz with the Monica Thapar Team it was clear he was the right choice! Josh’s market analysis was thorough, and the resulting listing strategy was spot on. Everything was handled so professionally; the amazing social media reach, the photography, prepping for listing and communication. Josh was a pleasure to work with and provided stellar support throughout the process; he was quick to respond to any questions/concerns and Josh didn’t hesitate to accommodate my request to be on-site to review offers. Josh was skillful in negotiating and - end result -I had multiple offers and sold for well over asking! I highly recommend Josh Schwartz with the Monica Thapar&nbsp;Team!</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-google-darren-gobin">
@@ -8005,7 +8051,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>We had the pleasure of working with Josh Schwartz of Team Thapar and we couldn&#x27;t be happier with the experience. Josh&#x27;s knowledge of the market and dedication to finding the perfect home for us were evident from our very first meeting. He was always available to answer our questions, address any concerns, and provide expert guidance throughout the entire process. Josh&#x27;s professionalism, integrity, and genuine care for his clients truly set him apart. We highly recommend Josh to anyone in need of a top-notch realtor.</p></blockquote>
+          <blockquote><p>We had the pleasure of working with Josh Schwartz of Team Thapar and we couldn&#x27;t be happier with the experience. Josh&#x27;s knowledge of the market and dedication to finding the perfect home for us were evident from our very first meeting. He was always available to answer our questions, address any concerns, and provide expert guidance throughout the entire process. Josh&#x27;s professionalism, integrity, and genuine care for his clients truly set him apart. We highly recommend Josh to anyone in need of a top-notch&nbsp;realtor.</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-google-bryan-mills">
@@ -8021,7 +8067,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>Josh from The Thapar Team helped me and my friend find a place in the east Toronto area. It was great to work with him; he was super flexible with timing and willing to put in work at all hours to close the deal. He was friendly and straightforward, so we always felt like we were getting all the facts and could trust him. All in all great experience.</p></blockquote>
+          <blockquote><p>Josh from The Thapar Team helped me and my friend find a place in the east Toronto area. It was great to work with him; he was super flexible with timing and willing to put in work at all hours to close the deal. He was friendly and straightforward, so we always felt like we were getting all the facts and could trust him. All in all great&nbsp;experience.</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-google-carine-rozen">
@@ -8037,7 +8083,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>Working with Josh Schwartz from the Thapar Team totally exceeded my expectations! His positive attitude, professionalism, responsiveness and wealth of experience helped me secure wonderful new tenants for my rental property in Humber Bay.  Highly recommended to anyone looking to buy/sell/lease a property!</p></blockquote>
+          <blockquote><p>Working with Josh Schwartz from the Thapar Team totally exceeded my expectations! His positive attitude, professionalism, responsiveness and wealth of experience helped me secure wonderful new tenants for my rental property in Humber Bay.  Highly recommended to anyone looking to buy/sell/lease a&nbsp;property!</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-google-dana-blufarb">
@@ -8053,7 +8099,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>I needed a place to live and with the assistance and guidance from Josh Schwartz at Team Thapar. If you need to move your real estate Josh is the man he has a keen understanding of the market and also an ability to move properties quickly!</p></blockquote>
+          <blockquote><p>I needed a place to live and with the assistance and guidance from Josh Schwartz at Team Thapar. If you need to move your real estate Josh is the man he has a keen understanding of the market and also an ability to move properties&nbsp;quickly!</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-facebook-josh-humberbay">
@@ -8069,7 +8115,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>Best realtor in Toronto, no question. If you want someone who actually knows what they’re doing, this is the one</p></blockquote>
+          <blockquote><p>Best realtor in Toronto, no question. If you want someone who actually knows what they’re doing, this is the&nbsp;one</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-aaron-damaris-michael">
@@ -8085,7 +8131,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>Josh made the somewhat daunting home buying experience comforting at every turn. From setting up showings at a moments notice, at locations across the city, to drawing up a successful hardball negotiation strategy that wound up landing us our dream home. Our growing family, which includes our 6mo old son, owe a lot of future memories in our new forever home to Josh&#x27;s hard work, careful attention, and outstanding industry expertise.</p></blockquote>
+          <blockquote><p>Josh made the somewhat daunting home buying experience comforting at every turn. From setting up showings at a moments notice, at locations across the city, to drawing up a successful hardball negotiation strategy that wound up landing us our dream home. Our growing family, which includes our 6mo old son, owe a lot of future memories in our new forever home to Josh&#x27;s hard work, careful attention, and outstanding industry&nbsp;expertise.</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-keswick">
@@ -8101,7 +8147,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>Josh has been so patient and helpful during our search for our first home. He stuck with us while we were looking into renting, buying, renting then finally making the big move to buy! He always jumped at the opportunity to meet us at showings all around the GTA and beyond always with a great attitude and some good jokes to help ease the stress! Thank you Josh we are so happy we found our first home with you!</p></blockquote>
+          <blockquote><p>Josh has been so patient and helpful during our search for our first home. He stuck with us while we were looking into renting, buying, renting then finally making the big move to buy! He always jumped at the opportunity to meet us at showings all around the GTA and beyond always with a great attitude and some good jokes to help ease the stress! Thank you Josh we are so happy we found our first home with&nbsp;you!</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-roz">
@@ -8117,7 +8163,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>I was impressed with every aspect of dealing with Josh during a recent real estate transaction. From the time he listed our property to the time he sold it for over the asking price to his post sale service he has been a consummate professional and a charming and thoughtful man. Josh is a hard worker who truly does the utmost for his clients and I recommend him highly.</p></blockquote>
+          <blockquote><p>I was impressed with every aspect of dealing with Josh during a recent real estate transaction. From the time he listed our property to the time he sold it for over the asking price to his post sale service he has been a consummate professional and a charming and thoughtful man. Josh is a hard worker who truly does the utmost for his clients and I recommend him&nbsp;highly.</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-jeffrey">
@@ -8133,7 +8179,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>One of the best! Josh is always my first call when I&#x27;m thinking real estate.</p></blockquote>
+          <blockquote><p>One of the best! Josh is always my first call when I&#x27;m thinking real&nbsp;estate.</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-rukie">
@@ -8149,7 +8195,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>Josh was an absolute pleasure to deal with, and was tremendously patient when it came to finding the right place for me! He really goes above and beyond!</p></blockquote>
+          <blockquote><p>Josh was an absolute pleasure to deal with, and was tremendously patient when it came to finding the right place for me! He really goes above and&nbsp;beyond!</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-aly">
@@ -8165,7 +8211,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>I would definitely recommend Josh as a trusted and intelligent real estate agent.</p></blockquote>
+          <blockquote><p>I would definitely recommend Josh as a trusted and intelligent real estate&nbsp;agent.</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-ainsley">
@@ -8181,7 +8227,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>Josh is a dedicated real estate professional who goes above and beyond for all his clients. He is extremely thoughtful, patient, and supportive in his approach to finding you the perfect home. I would absolutely recommend him to any of my friends or family.</p></blockquote>
+          <blockquote><p>Josh is a dedicated real estate professional who goes above and beyond for all his clients. He is extremely thoughtful, patient, and supportive in his approach to finding you the perfect home. I would absolutely recommend him to any of my friends or&nbsp;family.</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-rick-kathi">
@@ -8197,7 +8243,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>Thank You Josh! You did a fantastic job! Even the Co-Op Agent said to us, &quot;you have a great Agent.&quot; She is right! We are amazed at your great communication and the pace you work at. Please use us a reference any time.</p></blockquote>
+          <blockquote><p>Thank You Josh! You did a fantastic job! Even the Co-Op Agent said to us, &quot;you have a great Agent.&quot; She is right! We are amazed at your great communication and the pace you work at. Please use us a reference any&nbsp;time.</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-dean-linda">
@@ -8213,7 +8259,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>Josh worked tirelessly to sell our family home in a shifting market. He was quick to change strategies when we faced hurdles and communicated with us every step of the way. His top priority was getting us the most amount of money for our home, and he did that and more. From start to finish, we are very glad we chose Josh as our Realtor.</p></blockquote>
+          <blockquote><p>Josh worked tirelessly to sell our family home in a shifting market. He was quick to change strategies when we faced hurdles and communicated with us every step of the way. His top priority was getting us the most amount of money for our home, and he did that and more. From start to finish, we are very glad we chose Josh as our&nbsp;Realtor.</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-greg">
@@ -8229,7 +8275,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>Josh&#x27;s knowledge and experience in the Toronto real estate scene helped me identify and secure the best solution for my needs during the 2018–19 season.</p></blockquote>
+          <blockquote><p>Josh&#x27;s knowledge and experience in the Toronto real estate scene helped me identify and secure the best solution for my needs during the 2018–19&nbsp;season.</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-susan">
@@ -8245,7 +8291,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>My neighbour had a very successful experience selling their home with Josh as realtor. They advised me to contact Josh if I was ever considering selling my home of 30 years. I contacted Josh and met with him numerous times during the sales process. He made helpful suggestions and adjusted the plan during the very volatile market. My home sold for over asking and I am very grateful for Josh&#x27;s guidance. I would highly recommend Josh Schwartz for any real estate transaction.</p></blockquote>
+          <blockquote><p>My neighbour had a very successful experience selling their home with Josh as realtor. They advised me to contact Josh if I was ever considering selling my home of 30 years. I contacted Josh and met with him numerous times during the sales process. He made helpful suggestions and adjusted the plan during the very volatile market. My home sold for over asking and I am very grateful for Josh&#x27;s guidance. I would highly recommend Josh Schwartz for any real estate&nbsp;transaction.</p></blockquote>
         </article>
 
         <article class="review-card" data-review-id="review-don-cathy">
@@ -8261,7 +8307,7 @@
               </cite>
             </div>
           </div>
-          <blockquote><p>Josh impressed us from the start. We have sold a number of houses and compared to other agents, his marketing knowledge, materials and strategies to sell our house are far superior, from the quality of his brochures and the wonderful work he did in showcasing our house. It took us some time to realize we weren&#x27;t going to get the price we wanted for our house, but Josh was patient, very positive and professional with us during the process. We are still working with Josh to find a property to build on. Josh&#x27;s hard work and commitment is impressive, but he is also fun to work with. We give Josh our highest recommendation.</p></blockquote>
+          <blockquote><p>Josh impressed us from the start. We have sold a number of houses and compared to other agents, his marketing knowledge, materials and strategies to sell our house are far superior, from the quality of his brochures and the wonderful work he did in showcasing our house. It took us some time to realize we weren&#x27;t going to get the price we wanted for our house, but Josh was patient, very positive and professional with us during the process. We are still working with Josh to find a property to build on. Josh&#x27;s hard work and commitment is impressive, but he is also fun to work with. We give Josh our highest&nbsp;recommendation.</p></blockquote>
         </article>
 
       </div>
@@ -8279,8 +8325,7 @@
           </div>
 
           <p class="section-copy">
-            Recent Etobicoke &amp; Toronto real estate clips from
-            <a class="text-link" href="https://www.instagram.com/openingdoorsforu/reels/" target="_blank" rel="noopener noreferrer">@openingdoorsforu</a>.
+            Recent Etobicoke &amp; Toronto real estate clips&nbsp;from&nbsp;<a class="text-link" href="https://www.instagram.com/openingdoorsforu/reels/" target="_blank" rel="noopener noreferrer">@openingdoorsforu</a>.
           </p>
         </div>
 
@@ -8296,7 +8341,7 @@
           </div>
 
           <p class="section-copy">
-            Buy, sell, and lease across Etobicoke, Toronto, and the GTA.
+            Buy, sell, and lease across Etobicoke, Toronto, and the&nbsp;GTA.
           </p>
         </div>
 
@@ -8324,7 +8369,7 @@
                   <svg class="icon-solid" viewBox="0 0 24 24"><path d="M3 20h18v2H3v-2zm4-2h2V11H7v7zm5 0h2V8h-2v10zm5 0h2V5h-2v13z"/></svg>
                 </span>
                 <div class="service-item-copy">
-                  <p>Share a clear Etobicoke market brief before you start looking, so neighbourhood choice and budget stay realistic.</p>
+                  <p>Share a clear Etobicoke market brief before you start looking, so neighbourhood choice and budget stay&nbsp;realistic.</p>
                 </div>
               </li>
               <li>
@@ -8333,7 +8378,7 @@
                   <svg class="icon-solid" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M11 2a9 9 0 1 0 5.74 16.03l3.12 3.11a1 1 0 0 0 1.41-1.41l-3.11-3.12A9 9 0 0 0 11 2Zm-1 5a1 1 0 0 1 1-1h.01a1 1 0 0 1 1 1v3h3a1 1 0 1 1 0 2h-3v3a1 1 0 1 1-2 0v-3H8a1 1 0 1 1 0-2h3V7Z" clip-rule="evenodd"/></svg>
                 </span>
                 <div class="service-item-copy">
-                  <p>Match homes to what you actually need, not a long list of options that waste evenings.</p>
+                  <p>Match homes to what you actually need, not a long list of options that waste&nbsp;evenings.</p>
                 </div>
               </li>
               <li>
@@ -8342,7 +8387,7 @@
                   <svg class="icon-solid" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.3 7.7a1 1 0 0 0-1.4-1.4L11 12.17l-1.9-1.9a1 1 0 0 0-1.4 1.42l2.6 2.6a1 1 0 0 0 1.4 0l4.6-4.59Z" clip-rule="evenodd"/></svg>
                 </span>
                 <div class="service-item-copy">
-                  <p>Guide first-time buyers step by step, with no up-front agent fee from you when you buy.</p>
+                  <p>Guide first-time buyers step by step, with no up-front agent fee from you when you&nbsp;buy.</p>
                 </div>
               </li>
               <li>
@@ -8351,7 +8396,7 @@
                   <svg class="icon-solid" viewBox="0 0 24 24"><path d="M12 2.2 3 7v5.2c0 5.7 3.8 9.5 9 10.2 5.2-.7 9-4.5 9-10.2V7L12 2.2z"/></svg>
                 </span>
                 <div class="service-item-copy">
-                  <p>Include a new-buyer guide and a mortgage consult with my in-house advisor so financing stays on track.</p>
+                  <p>Include a new-buyer guide and a mortgage consult with my in-house advisor so financing stays on&nbsp;track.</p>
                 </div>
               </li>
               <li>
@@ -8360,7 +8405,7 @@
                   <svg class="icon-solid" viewBox="0 0 24 24"><path d="M8 2a1 1 0 0 1 1 1v1h6V3a1 1 0 1 1 2 0v1h1a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1V3a1 1 0 0 1 1-1Zm1 9a1 1 0 1 0 0 2h6a1 1 0 1 0 0-2H9z"/></svg>
                 </span>
                 <div class="service-item-copy">
-                  <p>Negotiate under pressure so you get the home you want at a price that still makes sense.</p>
+                  <p>Negotiate under pressure so you get the home you want at a price that still makes&nbsp;sense.</p>
                 </div>
               </li>
               <li>
@@ -8369,7 +8414,7 @@
                   <svg class="icon-solid" viewBox="0 0 24 24"><path d="M5 5a3 3 0 0 0-3 3v2h20V8a3 3 0 0 0-3-3H5zm17 7H2v5a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-5zm-14 3a1 1 0 0 1 1-1h3a1 1 0 1 1 0 2H9a1 1 0 0 1-1-1z"/></svg>
                 </span>
                 <div class="service-item-copy">
-                  <p>Stay focused on your needs, not rushing another closing for the sake of volume.</p>
+                  <p>Stay focused on your needs, not rushing another closing for the sake of&nbsp;volume.</p>
                 </div>
               </li>
               </ul>
@@ -8393,9 +8438,9 @@
 
                   <div class="service-panel-intro">
                     <h4>Buying a Home in South Etobicoke</h4>
-                    <p>Buying a home is one of the biggest financial decisions you will make. Whether you are purchasing your first condo, upgrading to a detached home, or investing in Toronto real estate, I provide guidance from your first showing through closing day.</p>
-                    <p>Working primarily in South Etobicoke, I help buyers compare neighbourhoods, understand local market value, navigate competitive offers, and make confident decisions based on real market insight.</p>
-                    <p>Complete the form below and I will personally follow up with recommendations, local guidance, and the next steps for your home search.</p>
+                    <p>Buying a home is one of the biggest financial decisions you will make. Whether you are purchasing your first condo, upgrading to a detached home, or investing in Toronto real estate, I provide guidance from your first showing through closing&nbsp;day.</p>
+                    <p>Working primarily in South Etobicoke, I help buyers compare neighbourhoods, understand local market value, navigate competitive offers, and make confident decisions based on real market&nbsp;insight.</p>
+                    <p>Complete the form below and I will personally follow up with recommendations, local guidance, and the next steps for your home&nbsp;search.</p>
                   </div>
 
                   <div class="service-form-grid service-form-grid--split">
@@ -8437,7 +8482,7 @@
                   </fieldset>
 
                   <div class="realtor-yes-panel" hidden>
-                    <p class="realtor-yes-note">Please share your realtor’s name and phone so I can coordinate properly.</p>
+                    <p class="realtor-yes-note">Please share your realtor’s name and phone so I can coordinate&nbsp;properly.</p>
                     <div class="service-form-grid service-form-grid--split">
                       <div class="service-field">
                         <label for="buy-realtor-name">👨🏻‍💼 Realtor’s full name <span class="req" aria-hidden="true">*</span></label>
@@ -8581,7 +8626,7 @@
                   <svg class="icon-solid" viewBox="0 0 24 24"><path d="M6 9a1 1 0 0 1 1 1v10a1 1 0 1 1-2 0V10a1 1 0 0 1 1-1zm5-4a1 1 0 0 1 1 1v14a1 1 0 1 1-2 0V6a1 1 0 0 1 1-1zm5-3a1 1 0 0 1 1 1v17a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1z"/></svg>
                 </span>
                 <div class="service-item-copy">
-                  <p>Show you what nearby homes actually sold for, so pricing stays grounded in facts.</p>
+                  <p>Show you what nearby homes actually sold for, so pricing stays grounded in&nbsp;facts.</p>
                 </div>
               </li>
               <li>
@@ -8590,7 +8635,7 @@
                   <svg class="icon-solid" viewBox="0 0 24 24"><path d="M3 4a1 1 0 0 1 1 1v13h16a1 1 0 1 1 0 2H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm4.5 9.1 2.6-3.47a1 1 0 0 1 1.45-.14l2.35 1.57 3.4-4.25a1 1 0 0 1 1.4 1.43l-4.1 5.13a1 1 0 0 1-1.4.14L10.8 12.1 8.9 14.6A1 1 0 0 1 7.5 13.1z"/></svg>
                 </span>
                 <div class="service-item-copy">
-                  <p>Skip the cheesy sales lines. You get clear advice on how to position the home for a stronger result.</p>
+                  <p>Skip the cheesy sales lines. You get clear advice on how to position the home for a stronger&nbsp;result.</p>
                 </div>
               </li>
               <li>
@@ -8599,7 +8644,7 @@
                   <svg class="icon-solid" viewBox="0 0 24 24"><path d="M8 3a1 1 0 0 0-1 1v3H5a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1h-2V4a1 1 0 0 0-1-1H8zm1 2h6v2H9V5zm0 7a1 1 0 1 0 0 2h6a1 1 0 1 0 0-2H9zm0 4a1 1 0 1 0 0 2h4a1 1 0 1 0 0-2H9z"/></svg>
                 </span>
                 <div class="service-item-copy">
-                  <p>Market with purpose across MLS, social, and the channels that reach serious buyers.</p>
+                  <p>Market with purpose across MLS, social, and the channels that reach serious&nbsp;buyers.</p>
                 </div>
               </li>
               <li>
@@ -8608,7 +8653,7 @@
                   <svg class="icon-solid" viewBox="0 0 24 24"><path d="M12 3.2 4.5 9.4A1 1 0 0 0 4 10.2V19a1 1 0 0 0 1 1h5v-6a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v6h5a1 1 0 0 0 1-1v-8.8a1 1 0 0 0-.5-.8L12 3.2zM3 21a1 1 0 1 0 0 2h18a1 1 0 1 0 0-2H3z"/></svg>
                 </span>
                 <div class="service-item-copy">
-                  <p>Keep you in control of decisions while we push for the best offer the market will support.</p>
+                  <p>Keep you in control of decisions while we push for the best offer the market will&nbsp;support.</p>
                 </div>
               </li>
               </ul>
@@ -8632,8 +8677,8 @@
 
                   <div class="service-panel-intro">
                     <h4>Selling Your Home in South Etobicoke</h4>
-                    <p>Selling your home starts with the right strategy. I combine local market knowledge, accurate pricing, professional marketing, and thoughtful negotiation to help position your property for the strongest possible result.</p>
-                    <p>From preparing your home for market through reviewing offers and coordinating closing, I work with you every step of the way to make the selling process straightforward and well planned.</p>
+                    <p>Selling your home starts with the right strategy. I combine local market knowledge, accurate pricing, professional marketing, and thoughtful negotiation to help position your property for the strongest possible&nbsp;result.</p>
+                    <p>From preparing your home for market through reviewing offers and coordinating closing, I work with you every step of the way to make the selling process straightforward and well&nbsp;planned.</p>
                   </div>
 
                   <div class="service-form-grid service-form-grid--split">
@@ -8675,7 +8720,7 @@
                   </fieldset>
 
                   <div class="realtor-yes-panel" hidden>
-                    <p class="realtor-yes-note">Please share your realtor’s name and phone so I can coordinate properly.</p>
+                    <p class="realtor-yes-note">Please share your realtor’s name and phone so I can coordinate&nbsp;properly.</p>
                     <div class="service-form-grid service-form-grid--split">
                       <div class="service-field">
                         <label for="sell-realtor-name">👨🏻‍💼 Realtor’s full name <span class="req" aria-hidden="true">*</span></label>
@@ -8820,7 +8865,7 @@
                   <svg class="icon-solid" viewBox="0 0 24 24"><path d="M8 2a1 1 0 0 1 1 1v1h6V3a1 1 0 1 1 2 0v1h1a3 3 0 0 1 3 3v2H3V7a3 3 0 0 1 3-3h1V3a1 1 0 0 1 1-1zM3 11h18v9a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3v-9z"/></svg>
                 </span>
                 <div class="service-item-copy">
-                  <p>Align rent expectations with current lease comps so pricing and offers stay realistic from day one.</p>
+                  <p>Align rent expectations with current lease comps so pricing and offers stay realistic from day&nbsp;one.</p>
                 </div>
               </li>
               <li>
@@ -8829,7 +8874,7 @@
                   <svg class="icon-solid" viewBox="0 0 24 24"><path d="M12 5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7zm-7.5 2a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zm15 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM12 14c-3.2 0-6 2-6 4.5V20a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-1.5c0-2.5-2.8-4.5-6-4.5zm-8.2.1A4.6 4.6 0 0 0 2 18.2V20a1 1 0 0 0 1 1h1.2c.1-.5.2-1 .2-1.5 0-1.5.6-2.8 1.4-3.9a5.4 5.4 0 0 0-1.6-.5zM22 18.2a4.6 4.6 0 0 0-1.8-4.1 5.4 5.4 0 0 0-1.6.5c.8 1.1 1.4 2.4 1.4 3.9 0 .5.1 1 .2 1.5H21a1 1 0 0 0 1-1v-1.8z"/></svg>
                 </span>
                 <div class="service-item-copy">
-                  <p>Shortlist homes or tenants that fit criteria, timeline, and budget without wasting showings.</p>
+                  <p>Shortlist homes or tenants that fit criteria, timeline, and budget without wasting&nbsp;showings.</p>
                 </div>
               </li>
               <li>
@@ -8838,7 +8883,7 @@
                   <svg class="icon-solid" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M8 2a1 1 0 0 0-1 1v4H6a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1h-1V3a1 1 0 0 0-1-1H8zm1 2h6v3H9V4zm4.7 9.3a1 1 0 0 0-1.4 0L11 14.59l-.8-.8a1 1 0 1 0-1.4 1.42l1.5 1.5a1 1 0 0 0 1.4 0l2.5-2.5a1 1 0 0 0 0-1.41z" clip-rule="evenodd"/></svg>
                 </span>
                 <div class="service-item-copy">
-                  <p>Guide applications, deposits, and lease language so the agreement is clear before anyone signs.</p>
+                  <p>Guide applications, deposits, and lease language so the agreement is clear before anyone&nbsp;signs.</p>
                 </div>
               </li>
               <li>
@@ -8847,7 +8892,7 @@
                   <svg class="icon-solid" viewBox="0 0 24 24"><path d="M4 11a1 1 0 1 0 0 2h11.6l-4.3 4.3a1 1 0 1 0 1.4 1.4l6-6a1 1 0 0 0 0-1.4l-6-6a1 1 0 1 0-1.4 1.4l4.3 4.3H4z"/></svg>
                 </span>
                 <div class="service-item-copy">
-                  <p>Keep the handoff organized from showings to move-in or tenant placement.</p>
+                  <p>Keep the handoff organized from showings to move-in or tenant&nbsp;placement.</p>
                 </div>
               </li>
               </ul>
@@ -8871,8 +8916,8 @@
 
                   <div class="service-panel-intro">
                     <h4>Leasing in Etobicoke &amp; Toronto</h4>
-                    <p>Whether you are a landlord looking for qualified tenants or a tenant searching for the right rental, I help make the leasing process simple, organized, and transparent.</p>
-                    <p>From pricing and marketing to applications, tenant screening, and lease agreements, every step is managed carefully to help reduce delays and create a smoother leasing experience.</p>
+                    <p>Whether you are a landlord looking for qualified tenants or a tenant searching for the right rental, I help make the leasing process simple, organized, and&nbsp;transparent.</p>
+                    <p>From pricing and marketing to applications, tenant screening, and lease agreements, every step is managed carefully to help reduce delays and create a smoother leasing&nbsp;experience.</p>
                   </div>
 
                   <div class="service-form-grid service-form-grid--split">
@@ -8929,7 +8974,7 @@
                     </fieldset>
 
                     <div class="realtor-yes-panel" hidden>
-                      <p class="realtor-yes-note">Please share your realtor’s name and phone so I can coordinate properly.</p>
+                      <p class="realtor-yes-note">Please share your realtor’s name and phone so I can coordinate&nbsp;properly.</p>
                       <div class="service-form-grid service-form-grid--split">
                         <div class="service-field">
                           <label for="lease-tenant-realtor-name">👨🏻‍💼 Realtor’s full name <span class="req" aria-hidden="true">*</span></label>
@@ -9155,7 +9200,7 @@
                     </fieldset>
 
                     <div class="realtor-yes-panel" hidden>
-                      <p class="realtor-yes-note">Please share your realtor’s name and phone so I can coordinate properly.</p>
+                      <p class="realtor-yes-note">Please share your realtor’s name and phone so I can coordinate&nbsp;properly.</p>
                       <div class="service-form-grid service-form-grid--split">
                         <div class="service-field">
                           <label for="lease-ll-realtor-name">👨🏻‍💼 Realtor’s full name <span class="req" aria-hidden="true">*</span></label>
@@ -9282,7 +9327,7 @@
                       </div>
                     </div>
 
-                    <p class="service-form-note">For Ontario leases we typically prepare the standard OREA / Residential Tenancy paperwork and screening package after we connect.</p>
+                    <p class="service-form-note">For Ontario leases we typically prepare the standard OREA / Residential Tenancy paperwork and screening package after we&nbsp;connect.</p>
                     </div>
                   </div>
 
@@ -9312,7 +9357,7 @@
             <h2 class="section-title" id="faq-heading">FAQ</h2>
           </div>
           <p class="section-copy">
-            Answers for buyers, sellers, and renters across Etobicoke, Toronto, and the GTA.
+            Answers for buyers, sellers, and renters across Etobicoke, Toronto, and the&nbsp;GTA.
           </p>
         </div>
         <div class="faq-toolbar">
@@ -9330,14 +9375,14 @@
               <span class="faq-q">Who is Josh Schwartz?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Josh Schwartz is a Sales Representative with Snobar Realty Group Inc., Brokerage (RECO Registration No. 4781243). He has 15 years in real estate and a background in luxury hospitality, and he works primarily with buyers, sellers, landlords and tenants in <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a>, <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a> and South Etobicoke. He is supported by the Thapar Team. Call or text <a href="tel:+16473608179">647-360-8179</a>.</p></div>
+            <div class="faq-a"><p>Josh Schwartz is a Sales Representative with Snobar Realty Group Inc., Brokerage (RECO Registration No. 4781243). He has 15 years in real estate and a background in luxury hospitality, and he works primarily with buyers, sellers, landlords and tenants in <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a>, <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a> and South Etobicoke. He is supported by the Thapar Team. Call or text&nbsp;<a href="tel:+16473608179">647-360-8179</a>.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">Which areas does Josh Schwartz specialize in?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Josh focuses on <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a>, <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a> and South Etobicoke, including <a href="/etobicoke/neighbourhoods/long-branch/">Long Branch</a>, <a href="/etobicoke/neighbourhoods/alderwood/">Alderwood</a>, <a href="/etobicoke/neighbourhoods/new-toronto/">New Toronto</a> and <a href="/etobicoke/neighbourhoods/stonegate-queensway/">Stonegate-Queensway</a>. He also helps clients across Toronto and the wider GTA, including North York, Markham, Richmond Hill, Vaughan and Mississauga. If you are unsure whether he covers your area, contact him and he will let you know.</p></div>
+            <div class="faq-a"><p>Josh focuses on <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a>, <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a> and South Etobicoke, including <a href="/etobicoke/neighbourhoods/long-branch/">Long Branch</a>, Alderwood, New Toronto and <a href="/etobicoke/neighbourhoods/stonegate-queensway/">Stonegate-Queensway</a>. He also helps clients across Toronto and the wider GTA, including North York, Markham, Richmond Hill, Vaughan and Mississauga. If you are unsure whether he covers your area, contact him and he will let you&nbsp;know.</p></div>
           </details>
             </div>
             <div class="faq-col">
@@ -9346,7 +9391,7 @@
               <span class="faq-q">Why work with Josh Schwartz in South Etobicoke?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Josh provides building-level guidance for <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a> and <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a> condos, recent comparable sales for pricing, and an organized process for buying, selling and leasing. Buyers can also request a mortgage consultation with an in-house advisor, and first-time buyers are guided step by step. Contact <a href="tel:+16473608179">647-360-8179</a> to discuss your goals.</p></div>
+            <div class="faq-a"><p>Josh provides building-level guidance for <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a> and <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a> condos, recent comparable sales for pricing, and an organized process for buying, selling and leasing. Buyers can also request a mortgage consultation with an in-house advisor, and first-time buyers are guided step by step. Contact <a href="tel:+16473608179">647-360-8179</a> to discuss your&nbsp;goals.</p></div>
           </details>
             </div>
           </div>
@@ -9360,28 +9405,28 @@
               <span class="faq-q">Where is <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a>?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Humber Bay Shores is a waterfront community in South Etobicoke, Toronto, along Lake Ontario around Lake Shore Boulevard West, Park Lawn Road and Marine Parade Drive. It is known for its condo towers, Humber Bay Park and the waterfront trail system. See Josh’s <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores neighbourhood guide</a> for more detail.</p></div>
+            <div class="faq-a"><p>Humber Bay Shores is a waterfront community in South Etobicoke, Toronto, along Lake Ontario around Lake Shore Boulevard West, Park Lawn Road and Marine Parade Drive. It is known for its condo towers, Humber Bay Park and the waterfront trail system. See Josh’s <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores neighbourhood guide</a> for more&nbsp;detail.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">Which <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a> and <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a> condo buildings does Josh cover?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Josh’s <a href="/etobicoke/south-etobicoke-condo-guide/">South Etobicoke Condo Guide</a> compares 14 buildings in <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a> and <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a>. They include <a href="/etobicoke/condo/palace-pier/">Palace Pier</a> (built 1978), <a href="/etobicoke/condo/palace-place/">Palace Place</a> (1993), <a href="/etobicoke/condo/newport-beach/">Newport Beach</a> (2000), <a href="/etobicoke/condo/waterscapes/">Waterscapes</a> (2014), <a href="/etobicoke/condo/lago/">Lago</a> (2017), <a href="/etobicoke/condo/cove-at-waterways/">Cove at Waterways</a> (2019) and <a href="/etobicoke/condo/eau-du-soleil/">Eau Du Soleil</a> (2019). Each building has its own page covering age, amenities, location and who it tends to suit. Josh can pull live inventory for any of these addresses.</p></div>
+            <div class="faq-a"><p>Josh’s <a href="/etobicoke/south-etobicoke-condo-guide/">South Etobicoke Condo Guide</a> compares 14 buildings in <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a> and <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a>. They include <a href="/etobicoke/condo/palace-pier/">Palace Pier</a> (built 1978), <a href="/etobicoke/condo/palace-place/">Palace Place</a> (1993), <a href="/etobicoke/condo/newport-beach/">Newport Beach</a> (2000), <a href="/etobicoke/condo/waterscapes/">Waterscapes</a> (2014), <a href="/etobicoke/condo/lago/">Lago</a> (2017), <a href="/etobicoke/condo/cove-at-waterways/">Cove at Waterways</a> (2019) and <a href="/etobicoke/condo/eau-du-soleil/">Eau Du Soleil</a> (2019). Each building has its own page covering age, amenities, location and who it tends to suit. Josh can pull live inventory for any of these&nbsp;addresses.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">What is the difference between older and newer condo buildings in <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a>?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>The area includes towers from the 1970s and 1990s, such as <a href="/etobicoke/condo/palace-pier/">Palace Pier</a> and <a href="/etobicoke/condo/palace-place/">Palace Place</a>, and newer waterfront buildings completed in the 2010s, such as <a href="/etobicoke/condo/waterscapes/">Waterscapes</a>, <a href="/etobicoke/condo/lago/">Lago</a> and <a href="/etobicoke/condo/cove-at-waterways/">Cove at Waterways</a>. Building age can affect suite layouts, amenities, maintenance fees and the condition of the reserve fund, so buyers should always review the status certificate before making an offer. Compare them side by side in the <a href="/etobicoke/south-etobicoke-condo-guide/">condo guide</a>.</p></div>
+            <div class="faq-a"><p>The area includes towers from the 1970s and 1990s, such as <a href="/etobicoke/condo/palace-pier/">Palace Pier</a> and <a href="/etobicoke/condo/palace-place/">Palace Place</a>, and newer waterfront buildings completed in the 2010s, such as <a href="/etobicoke/condo/waterscapes/">Waterscapes</a>, <a href="/etobicoke/condo/lago/">Lago</a> and <a href="/etobicoke/condo/cove-at-waterways/">Cove at Waterways</a>. Building age can affect suite layouts, amenities, maintenance fees and the condition of the reserve fund, so buyers should always review the status certificate before making an offer. Compare them side by side in the <a href="/etobicoke/south-etobicoke-condo-guide/">condo&nbsp;guide</a>.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">How do I compare <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a> condo buildings?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Start with age, amenities, location within the community, suite types, maintenance fees and the condo corporation’s finances. Then review the status certificate, recent sales in the same building and what similar units are currently listed for. Josh’s <a href="/etobicoke/south-etobicoke-condo-guide/">condo guide</a> is organized around these factors, and he can prepare a comparison for the buildings on your shortlist.</p></div>
+            <div class="faq-a"><p>Start with age, amenities, location within the community, suite types, maintenance fees and the condo corporation’s finances. Then review the status certificate, recent sales in the same building and what similar units are currently listed for. Josh’s <a href="/etobicoke/south-etobicoke-condo-guide/">condo guide</a> is organized around these factors, and he can prepare a comparison for the buildings on your&nbsp;shortlist.</p></div>
           </details>
             </div>
             <div class="faq-col">
@@ -9390,28 +9435,28 @@
               <span class="faq-q">How is <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a> different from <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a>?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Both are in South Etobicoke along the lakeshore, but they differ in feel and housing. <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a> is a newer, tower-dominated waterfront community, while <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a> is an older neighbourhood with a mix of low-rise streets, townhomes and condos near its own waterfront and the <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a> GO station. Read Josh’s <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a> and <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a> guides to compare.</p></div>
+            <div class="faq-a"><p>Both are in South Etobicoke along the lakeshore, but they differ in feel and housing. <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a> is a newer, tower-dominated waterfront community, while <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a> is an older neighbourhood with a mix of low-rise streets, townhomes and condos near its own waterfront and the <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a> GO station. Read Josh’s <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a> and <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a> guides to&nbsp;compare.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">How do I get downtown from <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a>?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Residents commonly use the Gardiner Expressway, TTC service along Lake Shore Boulevard West, or the <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a> GO station on the Lakeshore West line. The best option depends on the specific building, so check routes and walking time from the address you are considering before you buy or rent.</p></div>
+            <div class="faq-a"><p>Residents commonly use the Gardiner Expressway, TTC service along Lake Shore Boulevard West, or the <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a> GO station on the Lakeshore West line. The best option depends on the specific building, so check routes and walking time from the address you are considering before you buy or&nbsp;rent.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">Is <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a> a good choice for first-time buyers?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>It can be, depending on budget and priorities. Many first-time buyers consider condos in the area for the waterfront setting, building amenities and access to the Gardiner and public transit. Josh helps first-time buyers compare buildings, review maintenance fees and status certificates, and set a realistic budget before touring. Start with a mortgage pre-approval and a short conversation about your goals.</p></div>
+            <div class="faq-a"><p>It can be, depending on budget and priorities. Many first-time buyers consider condos in the area for the waterfront setting, building amenities and access to the Gardiner and public transit. Josh helps first-time buyers compare buildings, review maintenance fees and status certificates, and set a realistic budget before touring. Start with a mortgage pre-approval and a short conversation about your&nbsp;goals.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">Does Josh Schwartz help with renting in <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a>?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Yes. Josh helps tenants find rentals and helps landlords price, market, screen applicants and prepare lease paperwork for units in <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a>, <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a> and across Toronto. Use the <a href="#service-lease">leasing form</a> on this page or text <a href="tel:+16473608179">647-360-8179</a>.</p></div>
+            <div class="faq-a"><p>Yes. Josh helps tenants find rentals and helps landlords price, market, screen applicants and prepare lease paperwork for units in <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a>, <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a> and across Toronto. Use the <a href="#service-lease">leasing form</a> on this page or text&nbsp;<a href="tel:+16473608179">647-360-8179</a>.</p></div>
           </details>
             </div>
           </div>
@@ -9425,49 +9470,49 @@
               <span class="faq-q">Should I buy first or sell first?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>The right strategy depends on your financial situation, market conditions, and comfort with risk. Some clients benefit from selling first for certainty, while others prefer buying first to secure their next home. Josh helps create a plan based on your goals rather than using a one size fits all approach.</p></div>
+            <div class="faq-a"><p>The right strategy depends on your financial situation, market conditions, and comfort with risk. Some clients benefit from selling first for certainty, while others prefer buying first to secure their next home. Josh helps create a plan based on your goals rather than using a one size fits all&nbsp;approach.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">How much down payment do I need?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>The required down payment depends on the purchase price of the property and current mortgage lending rules in Canada. Josh can connect you with trusted mortgage professionals who can explain your options and help you understand what fits your budget.</p></div>
+            <div class="faq-a"><p>The required down payment depends on the purchase price of the property and current mortgage lending rules in Canada. Josh can connect you with trusted mortgage professionals who can explain your options and help you understand what fits your&nbsp;budget.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">Do I need a mortgage pre approval before touring homes?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>It is strongly recommended. A pre approval helps you understand your budget, strengthens your offer, and allows you to move quickly when the right property becomes available.</p></div>
+            <div class="faq-a"><p>It is strongly recommended. A pre approval helps you understand your budget, strengthens your offer, and allows you to move quickly when the right property becomes&nbsp;available.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">How long does closing take?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Most residential transactions in Ontario close within thirty to ninety days, although the timeline depends on the agreement between the buyer and seller. Every transaction is different, and Josh will help keep you informed throughout the process.</p></div>
+            <div class="faq-a"><p>Most residential transactions in Ontario close within thirty to ninety days, although the timeline depends on the agreement between the buyer and seller. Every transaction is different, and Josh will help keep you informed throughout the&nbsp;process.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">What is a status certificate?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>A status certificate provides important information about a condominium corporation, including finances, fees, rules, and any legal matters. It helps buyers understand the condition of the condo corporation before completing the purchase.</p></div>
+            <div class="faq-a"><p>A status certificate provides important information about a condominium corporation, including finances, fees, rules, and any legal matters. It helps buyers understand the condition of the condo corporation before completing the&nbsp;purchase.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">How much are closing costs?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Closing costs vary depending on the property and buyer. They may include land transfer tax, legal fees, title insurance, adjustments, and other transaction related expenses. Buyers should budget beyond the purchase price.</p></div>
+            <div class="faq-a"><p>Closing costs vary depending on the property and buyer. They may include land transfer tax, legal fees, title insurance, adjustments, and other transaction related expenses. Buyers should budget beyond the purchase&nbsp;price.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">What is land transfer tax?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Land transfer tax is paid when purchasing property in Ontario. Buyers in Toronto may also pay Toronto Municipal Land Transfer Tax in addition to the provincial tax. First time home buyers may qualify for rebates.</p></div>
+            <div class="faq-a"><p>Land transfer tax is paid when purchasing property in Ontario. Buyers in Toronto may also pay Toronto Municipal Land Transfer Tax in addition to the provincial tax. First time home buyers may qualify for&nbsp;rebates.</p></div>
           </details>
             </div>
             <div class="faq-col">
@@ -9476,42 +9521,42 @@
               <span class="faq-q">Should I buy a condo or a house?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>It depends on your lifestyle, budget, maintenance preferences, and long term goals. Condos often require less maintenance, while freehold homes typically provide more space and flexibility.</p></div>
+            <div class="faq-a"><p>It depends on your lifestyle, budget, maintenance preferences, and long term goals. Condos often require less maintenance, while freehold homes typically provide more space and&nbsp;flexibility.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">What should I look for during a home showing?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Pay attention to the overall condition of the property, layout, natural light, storage, neighbourhood, future maintenance needs, and any signs of structural or moisture related issues. Josh also points out details buyers may overlook.</p></div>
+            <div class="faq-a"><p>Pay attention to the overall condition of the property, layout, natural light, storage, neighbourhood, future maintenance needs, and any signs of structural or moisture related issues. Josh also points out details buyers may&nbsp;overlook.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">Can I buy and sell at the same time?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Yes. Many homeowners coordinate both transactions together. Timing, financing, and market conditions all play a role. Josh helps create a strategy that minimizes stress and unnecessary risk.</p></div>
+            <div class="faq-a"><p>Yes. Many homeowners coordinate both transactions together. Timing, financing, and market conditions all play a role. Josh helps create a strategy that minimizes stress and unnecessary&nbsp;risk.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">Can foreign buyers purchase property in Canada?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Eligibility depends on current federal and provincial regulations. Josh can explain the current rules and connect you with legal professionals when additional advice is required.</p></div>
+            <div class="faq-a"><p>Eligibility depends on current federal and provincial regulations. Josh can explain the current rules and connect you with legal professionals when additional advice is&nbsp;required.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">What are condo maintenance fees?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Condo maintenance fees cover shared building expenses such as common area upkeep, amenities, insurance for the corporation, and reserve fund contributions. Fees vary by building and should be reviewed with the status certificate before you buy. Compare fees building by building in the <a href="/etobicoke/south-etobicoke-condo-guide/">condo guide</a>.</p></div>
+            <div class="faq-a"><p>Condo maintenance fees cover shared building expenses such as common area upkeep, amenities, insurance for the corporation, and reserve fund contributions. Fees vary by building and should be reviewed with the status certificate before you buy. Compare fees building by building in the <a href="/etobicoke/south-etobicoke-condo-guide/">condo&nbsp;guide</a>.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">Is now a good time to buy a home in Toronto?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>It depends on your personal timeline, financing, and the neighbourhood you are targeting. Toronto conditions shift by pocket and price point. Josh reviews current local inventory, recent sales, and your goals so you can decide with clarity rather than headlines.</p></div>
+            <div class="faq-a"><p>It depends on your personal timeline, financing, and the neighbourhood you are targeting. Toronto conditions shift by pocket and price point. Josh reviews current local inventory, recent sales, and your goals so you can decide with clarity rather than&nbsp;headlines.</p></div>
           </details>
             </div>
           </div>
@@ -9525,14 +9570,14 @@
               <span class="faq-q">What is the difference between list price and sale price?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>The list price is the price chosen when a property is marketed. The final sale price is the amount agreed upon by the buyer and seller. Depending on market conditions, a home may sell above, below, or at the asking price.</p></div>
+            <div class="faq-a"><p>The list price is the price chosen when a property is marketed. The final sale price is the amount agreed upon by the buyer and seller. Depending on market conditions, a home may sell above, below, or at the asking&nbsp;price.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">Should sellers renovate before listing?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Not every renovation increases value. Josh helps sellers identify improvements that are most likely to make a positive impact, while avoiding unnecessary expenses that may not provide a return.</p></div>
+            <div class="faq-a"><p>Not every renovation increases value. Josh helps sellers identify improvements that are most likely to make a positive impact, while avoiding unnecessary expenses that may not provide a&nbsp;return.</p></div>
           </details>
             </div>
             <div class="faq-col">
@@ -9541,14 +9586,14 @@
               <span class="faq-q">How do I prepare my home for sale?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Preparing a home often includes decluttering, cleaning, staging, professional photography, pricing strategy, and marketing. The goal is to present the property in its best possible light to attract qualified buyers.</p></div>
+            <div class="faq-a"><p>Preparing a home often includes decluttering, cleaning, staging, professional photography, pricing strategy, and marketing. The goal is to present the property in its best possible light to attract qualified&nbsp;buyers.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">How much is my <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a> or South Etobicoke home worth?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Value depends on recent comparable sales, the specific building or street, size and layout, condition and renovations, parking and locker, and view or floor level for condos. Josh provides a complimentary home evaluation based on those factors and current market conditions, which is more reliable than a generic online estimate. Use the <a href="#service-sell">selling form</a> or text <a href="tel:+16473608179">647-360-8179</a>.</p></div>
+            <div class="faq-a"><p>Value depends on recent comparable sales, the specific building or street, size and layout, condition and renovations, parking and locker, and view or floor level for condos. Josh provides a complimentary home evaluation based on those factors and current market conditions, which is more reliable than a generic online estimate. Use the <a href="#service-sell">selling form</a> or text&nbsp;<a href="tel:+16473608179">647-360-8179</a>.</p></div>
           </details>
             </div>
           </div>
@@ -9562,7 +9607,7 @@
               <span class="faq-q">Can you help with leasing?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Yes. Josh assists both landlords and tenants with residential leasing, including pricing guidance, marketing, tenant screening, lease negotiations, and finding suitable rental properties.</p></div>
+            <div class="faq-a"><p>Yes. Josh assists both landlords and tenants with residential leasing, including pricing guidance, marketing, tenant screening, lease negotiations, and finding suitable rental&nbsp;properties.</p></div>
           </details>
             </div>
             <div class="faq-col">
@@ -9579,21 +9624,21 @@
               <span class="faq-q">Is the GTA one housing market?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>No. Every neighbourhood performs differently. Conditions in South Etobicoke may differ significantly from North York, Markham, or Vaughan. Local knowledge is important when making buying or selling decisions.</p></div>
+            <div class="faq-a"><p>No. Every neighbourhood performs differently. Conditions in South Etobicoke may differ significantly from North York, Markham, or Vaughan. Local knowledge is important when making buying or selling&nbsp;decisions.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">How competitive is the Toronto housing market?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Market conditions change throughout the year and vary by neighbourhood. Some communities experience multiple offers, while others provide more room for negotiation. Josh helps clients understand current local conditions before making decisions.</p></div>
+            <div class="faq-a"><p>Market conditions change throughout the year and vary by neighbourhood. Some communities experience multiple offers, while others provide more room for negotiation. Josh helps clients understand current local conditions before making&nbsp;decisions.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">What are the main neighbourhoods in South Etobicoke?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>Josh’s guides cover <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a>, <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a>, <a href="/etobicoke/neighbourhoods/long-branch/">Long Branch</a>, <a href="/etobicoke/neighbourhoods/alderwood/">Alderwood</a>, <a href="/etobicoke/neighbourhoods/new-toronto/">New Toronto</a> and <a href="/etobicoke/neighbourhoods/stonegate-queensway/">Stonegate-Queensway</a>. Each covers lifestyle, housing mix, transit and who the neighbourhood tends to suit.</p></div>
+            <div class="faq-a"><p>Josh’s guides cover <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a>, <a href="/etobicoke/neighbourhoods/humber-bay-shores/">Humber Bay Shores</a>, <a href="/etobicoke/neighbourhoods/long-branch/">Long Branch</a>, Alderwood, New Toronto and <a href="/etobicoke/neighbourhoods/stonegate-queensway/">Stonegate-Queensway</a>. Each covers lifestyle, housing mix, transit and who the neighbourhood tends to&nbsp;suit.</p></div>
           </details>
             </div>
             <div class="faq-col">
@@ -9602,21 +9647,21 @@
               <span class="faq-q">Is South Etobicoke a good place to live?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>South Etobicoke offers waterfront parks, established neighbourhoods, convenient transit, strong community amenities, and easy access to downtown Toronto. It is popular with families, professionals, and downsizers. See Josh’s <a href="/etobicoke/neighbourhoods/">neighbourhood guides</a> for each community.</p></div>
+            <div class="faq-a"><p>South Etobicoke offers waterfront parks, established neighbourhoods, convenient transit, strong community amenities, and easy access to downtown Toronto. It is popular with families, professionals, and downsizers. See Josh’s <a href="/etobicoke/neighbourhoods/">neighbourhood guides</a> for each&nbsp;community.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">What are the best schools in South Etobicoke?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>School options vary by catchment and grade level across <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a>, <a href="/etobicoke/neighbourhoods/long-branch/">Long Branch</a>, <a href="/etobicoke/neighbourhoods/alderwood/">Alderwood</a>, <a href="/etobicoke/neighbourhoods/new-toronto/">New Toronto</a>, and nearby pockets. Josh helps families understand the local school landscape and how it may affect neighbourhood choice, then connects you with current resources before you write an offer.</p></div>
+            <div class="faq-a"><p>School options vary by catchment and grade level across <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a>, <a href="/etobicoke/neighbourhoods/long-branch/">Long Branch</a>, Alderwood, New Toronto, and nearby pockets. Josh helps families understand the local school landscape and how it may affect neighbourhood choice, then connects you with current resources before you write an&nbsp;offer.</p></div>
           </details>
 <details class="faq-item">
             <summary>
               <span class="faq-q">What makes South Etobicoke different from other Toronto neighbourhoods?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>South Etobicoke combines waterfront living, established residential streets, and relatively quick access to downtown, with distinct communities like <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a>, <a href="/etobicoke/neighbourhoods/long-branch/">Long Branch</a>, and <a href="/etobicoke/neighbourhoods/alderwood/">Alderwood</a>. Housing mix, lifestyle, and pricing can feel very different from midtown or North York, which is why local guidance matters.</p></div>
+            <div class="faq-a"><p>South Etobicoke combines waterfront living, established residential streets, and relatively quick access to downtown, with distinct communities like <a href="/etobicoke/neighbourhoods/mimico/">Mimico</a>, <a href="/etobicoke/neighbourhoods/long-branch/">Long Branch</a>, and Alderwood. Housing mix, lifestyle, and pricing can feel very different from midtown or North York, which is why local guidance&nbsp;matters.</p></div>
           </details>
             </div>
           </div>
@@ -9630,7 +9675,7 @@
               <span class="faq-q">Why should I work with a local real estate agent?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>A local agent understands neighbourhood pricing, buyer demand, market trends, and negotiation strategies that are specific to your community. This local knowledge can help you make more informed decisions throughout the buying or selling process.</p></div>
+            <div class="faq-a"><p>A local agent understands neighbourhood pricing, buyer demand, market trends, and negotiation strategies that are specific to your community. This local knowledge can help you make more informed decisions throughout the buying or selling&nbsp;process.</p></div>
           </details>
             </div>
             <div class="faq-col">
@@ -9639,7 +9684,7 @@
               <span class="faq-q">How do I get started?</span>
               <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-a"><p>The first step is simply reaching out for a conversation. Josh will discuss your goals, answer your questions, and create a plan that fits your timeline whether you are buying, selling, investing, or leasing.</p></div>
+            <div class="faq-a"><p>The first step is simply reaching out for a conversation. Josh will discuss your goals, answer your questions, and create a plan that fits your timeline whether you are buying, selling, investing, or&nbsp;leasing.</p></div>
           </details>
             </div>
           </div>
@@ -9713,7 +9758,7 @@
         <div>Josh Schwartz · Sales Representative · Snobar</div>
       </div>
       <p class="footer-note">
-        © <span id="year">2026</span> Design by Wanshu Lu
+        © <span id="year">2026</span> Design by <a href="https://wanshulu.com/project/opening-doors/" target="_blank" rel="noopener">Wanshu Lu</a>
       </p>
     </div>
   </footer>
@@ -9729,7 +9774,7 @@
   </button>
 
   <script src="assets/site-footer.js?v=20261025navmenu" defer></script>
-  <script src="assets/active-listings.js?v=20261106151746"></script>
+  <script src="assets/active-listings.js?v=20261215130506"></script>
   <script>
     const header = document.getElementById("siteHeader");
     const backToTop = document.getElementById("backToTop");
@@ -11199,6 +11244,15 @@
       const tab = listingsTabFromLocation();
       if (!tab) return;
       setListingsTab(tab, { preserveScroll: false });
+      // #listings-sold has no element of its own, so scroll to the listings section here.
+      const listingsSection = document.getElementById("listings");
+      if (listingsSection) {
+        const jump = () => listingsSection.scrollIntoView({ block: "start" });
+        requestAnimationFrame(jump);
+        if (document.readyState !== "complete") {
+          window.addEventListener("load", jump, { once: true });
+        }
+      }
       // Normalize old ?tab=sold bookmarks to the clean hash.
       if (tab === "sold") {
         const url = new URL(window.location.href);
@@ -12904,22 +12958,22 @@
             w    \\|/     v      \\|/      w     \\|/
            /|\\    |     /|\\      |      /|\\     |
           v | w  /|\\   w | v    /|\\    v | w   /|\\
-___,,______\\_|_|_\\|/_\\___\\_|_|____\\|/_\\___\\_|_|_\\|/___,,_`,
+___,,_______|____\\|/_____|______\\|/______|_____\\|/____,,_`,
 `                  {yellow:❁}              {lavender:✿}              {coral:❀}
             v     |/     w      \\|       v      |/
            /|\\    |     /|\\      |\\     /|\\     |
           w | v  /|\\   v | w    /|\\    w | v   /|\\
-___,,______\\_|_|_\\|/_\\___\\_|_|____\\|/_\\___\\_|_|_\\|/___,,_`,
+___,,_______|____\\|/_____|______\\|/______|_____\\|/____,,_`,
 `                  {pink:✿}              {blue:❁}              {yellow:✿}
             w    \\|      v       |/      w     \\|/
            /|\\    |\\    /|\\      |      /|\\     |
           v | w  /|\\   w | v    /|\\    v | w   /|\\
-___,,______\\_|_|_\\|/_\\___\\_|_|____\\|/_\\___\\_|_|_\\|/___,,_`,
+___,,_______|____\\|/_____|______\\|/______|_____\\|/____,,_`,
 `                  {lavender:❁}              {coral:✿}              {pink:❀}
             v     |/      w     \\|/      v     \\|
            /|\\    |     /|\\      |      /|\\     |\\
           w | v  /|\\   v | w    /|\\    w | v   /|\\
-___,,______\\_|_|_\\|/_\\___\\_|_|____\\|/_\\___\\_|_|_\\|/___,,_`
+___,,_______|____\\|/_____|______\\|/______|_____\\|/____,,_`
       ];
 
       /* Desktop: flowers between left garden and house */
@@ -12928,46 +12982,46 @@ ___,,______\\_|_|_\\|/_\\___\\_|_|____\\|/_\\___\\_|_|_\\|/___,,_`
             w    \\|/        v    \\|/
            /|\\    |        /|\\    |
           v | w  /|\\      w | v  /|\\
-___,,______\\_|_|_\\|/_\\___\\_|_|_\\|/___,,_`,
+___,,_______|____\\|/________|____\\|/_,,_`,
 `                  {yellow:❁}               {lavender:✿}
             v     |/        w    \\|
            /|\\    |        /|\\    |\\
           w | v  /|\\      v | w  /|\\
-___,,______\\_|_|_\\|/_\\___\\_|_|_\\|/___,,_`,
+___,,_______|____\\|/________|____\\|/_,,_`,
 `                  {coral:❀}               {pink:✿}
             w    \\|         v    \\|/
            /|\\    |\\       /|\\    |
           v | w  /|\\      w | v  /|\\
-___,,______\\_|_|_\\|/_\\___\\_|_|_\\|/___,,_`,
+___,,_______|____\\|/________|____\\|/_,,_`,
 `                  {blue:❁}               {yellow:✿}
             v     |/        w    \\|
            /|\\    |        /|\\    |\\
           w | v  /|\\      v | w  /|\\
-___,,______\\_|_|_\\|/_\\___\\_|_|_\\|/___,,_`
+___,,_______|____\\|/________|____\\|/_,,_`
       ];
 
       /* Desktop: plants extending past the right of the house */
       const gardenRightDesktopFrames = [
-`      v          {yellow:❁}
-w   /|\\         \\|/
+`      v           {yellow:❁}
+ w   /|\\         \\|/
 /|\\   |           |
 w|v  /|\\         /|\\
-,,_\\_|_|______,,____,,_`,
-`      w          {pink:✿}
-v   /|\\          |/
+_|___\\|/______,,_\\|/___`,
+`      w           {pink:✿}
+ v   /|\\          |/
 /|\\   |           |
 v|w  /|\\         /|\\
-,,_\\_|_|______,,____,,_`,
-`      v          {lavender:❀}
-w    |/         \\|/
+_|___\\|/______,,_\\|/___`,
+`      v           {lavender:❀}
+ w    |/         \\|/
 /|\\   |           |
 w|v  /|\\         /|\\
-,,_\\_|_|______,,____,,_`,
-`      w          {coral:✿}
-v   /|\\         \\|
+_|___\\|/______,,_\\|/___`,
+`      w           {coral:✿}
+ v   /|\\         \\|
 /|\\   |           |\\
 v|w  /|\\         /|\\
-,,_\\_|_|______,,____,,_`
+_|___\\|/______,,_\\|/___`
       ];
 
       /* Mobile: reference garden frames (wind sway, sides of house) */
@@ -12976,22 +13030,22 @@ v|w  /|\\         /|\\
             w    \\|/     v      \\|/      w     \\|/
            /|\\    |     /|\\      |      /|\\     |
           v | w  /|\\   w | v    /|\\    v | w   /|\\
-___,,______\\_|_|_\\|/_\\___\\_|_|____\\|/_\\___\\_|_|_\\|/___,,_`,
+___,,_______|____\\|/_____|______\\|/______|_____\\|/____,,_`,
 `                  {yellow:❁}              {lavender:✿}              {coral:❀}
             v     |/     w      \\|       v      |/
            /|\\    |     /|\\      |\\     /|\\     |
           w | v  /|\\   v | w    /|\\    w | v   /|\\
-___,,______\\_|_|_\\|/_\\___\\_|_|____\\|/_\\___\\_|_|_\\|/___,,_`,
+___,,_______|____\\|/_____|______\\|/______|_____\\|/____,,_`,
 `                  {pink:✿}              {blue:❁}              {yellow:✿}
             w    \\|      v       |/      w     \\|/
            /|\\    |\\    /|\\      |      /|\\     |
           v | w  /|\\   w | v    /|\\    v | w   /|\\
-___,,______\\_|_|_\\|/_\\___\\_|_|____\\|/_\\___\\_|_|_\\|/___,,_`,
+___,,_______|____\\|/_____|______\\|/______|_____\\|/____,,_`,
 `                  {lavender:❁}              {coral:✿}              {pink:❀}
             v     |/      w     \\|/      v     \\|
            /|\\    |     /|\\      |      /|\\     |\\
           w | v  /|\\   v | w    /|\\    w | v   /|\\
-___,,______\\_|_|_\\|/_\\___\\_|_|____\\|/_\\___\\_|_|_\\|/___,,_`
+___,,_______|____\\|/_____|______\\|/______|_____\\|/____,,_`
       ];
 
       const gardenRightMobileFrames = [
@@ -12999,17 +13053,17 @@ ___,,______\\_|_|_\\|/_\\___\\_|_|____\\|/_\\___\\_|_|_\\|/___,,_`
           \\|/          w        /|\\
            |          /|\\        |
           /|\\        w | v      /|\\
-___,,______|____,,____\\_|_|______|______,,___`,
+___,,_____\\|/___,,_____|________\\|/_____,,___`,
 `           {yellow:❁}                     w
            |/          v        /|\\
            |          /|\\        |
           /|\\        v | w      /|\\
-___,,______|____,,____\\_|_|______|______,,___`,
+___,,_____\\|/___,,_____|________\\|/_____,,___`,
 `           {pink:✿}                     v
           \\|           w         |/
            |\\         /|\\        |
           /|\\        w | v      /|\\
-___,,______|____,,____\\_|_|______|______,,___`
+___,,_____\\|/___,,_____|________\\|/_____,,___`
       ];
 
       function colorizeAscii(template) {

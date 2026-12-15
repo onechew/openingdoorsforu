@@ -1,0 +1,568 @@
+{
+  "assets/J_S.png": {
+    "webp": [
+      [
+        853,
+        "assets/J_S.webp"
+      ]
+    ]
+  },
+  "assets/cities/etobicoke-commons.jpg": {
+    "height": 2563,
+    "webp": [
+      [
+        2400,
+        "assets/cities/etobicoke-commons.webp"
+      ]
+    ],
+    "width": 3840
+  },
+  "assets/cities/etobicoke.jpg": {
+    "height": 844,
+    "webp": [
+      [
+        1920,
+        "assets/cities/etobicoke.webp"
+      ]
+    ],
+    "width": 1920
+  },
+  "assets/cities/markham-commons.jpg": {
+    "height": 2880,
+    "webp": [
+      [
+        2400,
+        "assets/cities/markham-commons.webp"
+      ]
+    ],
+    "width": 3840
+  },
+  "assets/cities/markham.jpg": {
+    "height": 1200,
+    "webp": [
+      [
+        1800,
+        "assets/cities/markham.webp"
+      ]
+    ],
+    "width": 1800
+  },
+  "assets/cities/mississauga-commons.jpg": {
+    "height": 1623,
+    "webp": [
+      [
+        2400,
+        "assets/cities/mississauga-commons.webp"
+      ]
+    ],
+    "width": 3658
+  },
+  "assets/cities/mississauga.jpg": {
+    "height": 683,
+    "webp": [
+      [
+        1024,
+        "assets/cities/mississauga.webp"
+      ]
+    ],
+    "width": 1024
+  },
+  "assets/cities/north-york-commons.jpg": {
+    "height": 2304,
+    "webp": [
+      [
+        2400,
+        "assets/cities/north-york-commons.webp"
+      ]
+    ],
+    "width": 3840
+  },
+  "assets/cities/north-york.jpg": {
+    "height": 1192,
+    "webp": [
+      [
+        1800,
+        "assets/cities/north-york.webp"
+      ]
+    ],
+    "width": 1800
+  },
+  "assets/cities/richmond-hill-commons.jpg": {
+    "height": 2750,
+    "webp": [
+      [
+        2400,
+        "assets/cities/richmond-hill-commons.webp"
+      ]
+    ],
+    "width": 3840
+  },
+  "assets/cities/richmond-hill.jpg": {
+    "height": 1440,
+    "webp": [
+      [
+        1920,
+        "assets/cities/richmond-hill.webp"
+      ]
+    ],
+    "width": 1920
+  },
+  "assets/cities/toronto-commons.jpg": {
+    "height": 2250,
+    "webp": [
+      [
+        2400,
+        "assets/cities/toronto-commons.webp"
+      ]
+    ],
+    "width": 3000
+  },
+  "assets/cities/toronto.jpg": {
+    "height": 683,
+    "webp": [
+      [
+        1024,
+        "assets/cities/toronto.webp"
+      ]
+    ],
+    "width": 1024
+  },
+  "assets/cities/vaughan-commons.jpg": {
+    "height": 2224,
+    "webp": [
+      [
+        2400,
+        "assets/cities/vaughan-commons.webp"
+      ]
+    ],
+    "width": 3840
+  },
+  "assets/cities/vaughan.jpg": {
+    "height": 1117,
+    "webp": [],
+    "width": 1800
+  },
+  "assets/condo-guide/200-manitoba-building.jpg": {
+    "height": 1068,
+    "og": "assets/condo-guide/200-manitoba-building-1200.jpg",
+    "webp": [
+      [
+        960,
+        "assets/condo-guide/200-manitoba-building-960.webp"
+      ],
+      [
+        1600,
+        "assets/condo-guide/200-manitoba-building.webp"
+      ]
+    ],
+    "width": 1600
+  },
+  "assets/condo-guide/200-manitoba-exterior.jpg": {
+    "height": 1600,
+    "og": "assets/condo-guide/200-manitoba-exterior-1200.jpg",
+    "webp": [
+      [
+        960,
+        "assets/condo-guide/200-manitoba-exterior-960.webp"
+      ],
+      [
+        1200,
+        "assets/condo-guide/200-manitoba-exterior.webp"
+      ]
+    ],
+    "width": 1200
+  },
+  "assets/condo-guide/33-shore-breeze-building.jpg": {
+    "height": 1263,
+    "og": "assets/condo-guide/33-shore-breeze-building-1200.jpg",
+    "webp": [
+      [
+        960,
+        "assets/condo-guide/33-shore-breeze-building-960.webp"
+      ],
+      [
+        1600,
+        "assets/condo-guide/33-shore-breeze-building-1600.webp"
+      ],
+      [
+        1900,
+        "assets/condo-guide/33-shore-breeze-building.webp"
+      ]
+    ],
+    "width": 1900
+  },
+  "assets/condo-guide/annie-building.jpg": {
+    "height": 4672,
+    "og": "assets/condo-guide/annie-building-1200.jpg",
+    "webp": [
+      [
+        960,
+        "assets/condo-guide/annie-building-960.webp"
+      ],
+      [
+        1600,
+        "assets/condo-guide/annie-building-1600.webp"
+      ],
+      [
+        3200,
+        "assets/condo-guide/annie-building.webp"
+      ]
+    ],
+    "width": 7008
+  },
+  "assets/condo-guide/beyond-the-sea-alt.jpg": {
+    "height": 1667,
+    "og": "assets/condo-guide/beyond-the-sea-alt-1200.jpg",
+    "webp": [
+      [
+        960,
+        "assets/condo-guide/beyond-the-sea-alt-960.webp"
+      ],
+      [
+        1600,
+        "assets/condo-guide/beyond-the-sea-alt-1600.webp"
+      ],
+      [
+        2500,
+        "assets/condo-guide/beyond-the-sea-alt.webp"
+      ]
+    ],
+    "width": 2500
+  },
+  "assets/condo-guide/cove-building.jpg": {
+    "height": 1414,
+    "og": "assets/condo-guide/cove-building-1200.jpg",
+    "webp": [
+      [
+        960,
+        "assets/condo-guide/cove-building-960.webp"
+      ],
+      [
+        1600,
+        "assets/condo-guide/cove-building-1600.webp"
+      ],
+      [
+        2124,
+        "assets/condo-guide/cove-building.webp"
+      ]
+    ],
+    "width": 2124
+  },
+  "assets/condo-guide/eau-du-soleil-building.jpg": {
+    "height": 1367,
+    "og": "assets/condo-guide/eau-du-soleil-building-1200.jpg",
+    "webp": [
+      [
+        960,
+        "assets/condo-guide/eau-du-soleil-building-960.webp"
+      ],
+      [
+        1600,
+        "assets/condo-guide/eau-du-soleil-building-1600.webp"
+      ],
+      [
+        2048,
+        "assets/condo-guide/eau-du-soleil-building.webp"
+      ]
+    ],
+    "width": 2048
+  },
+  "assets/condo-guide/grand-harbour-building.jpg": {
+    "height": 1667,
+    "og": "assets/condo-guide/grand-harbour-building-1200.jpg",
+    "webp": [
+      [
+        960,
+        "assets/condo-guide/grand-harbour-building-960.webp"
+      ],
+      [
+        1600,
+        "assets/condo-guide/grand-harbour-building-1600.webp"
+      ],
+      [
+        2500,
+        "assets/condo-guide/grand-harbour-building.webp"
+      ]
+    ],
+    "width": 2500
+  },
+  "assets/condo-guide/lago-alt.jpg": {
+    "height": 1067,
+    "og": "assets/condo-guide/lago-alt-1200.jpg",
+    "webp": [
+      [
+        960,
+        "assets/condo-guide/lago-alt-960.webp"
+      ],
+      [
+        1600,
+        "assets/condo-guide/lago-alt.webp"
+      ]
+    ],
+    "width": 1600
+  },
+  "assets/condo-guide/lago-building.jpg": {
+    "height": 1067,
+    "og": "assets/condo-guide/lago-building-1200.jpg",
+    "webp": [
+      [
+        960,
+        "assets/condo-guide/lago-building-960.webp"
+      ],
+      [
+        1600,
+        "assets/condo-guide/lago-building.webp"
+      ]
+    ],
+    "width": 1600
+  },
+  "assets/condo-guide/newport-beach-building.jpg": {
+    "height": 1667,
+    "og": "assets/condo-guide/newport-beach-building-1200.jpg",
+    "webp": [
+      [
+        960,
+        "assets/condo-guide/newport-beach-building-960.webp"
+      ],
+      [
+        1600,
+        "assets/condo-guide/newport-beach-building-1600.webp"
+      ],
+      [
+        2500,
+        "assets/condo-guide/newport-beach-building.webp"
+      ]
+    ],
+    "width": 2500
+  },
+  "assets/condo-guide/ocean-club-alt.jpg": {
+    "height": 4672,
+    "og": "assets/condo-guide/ocean-club-alt-1200.jpg",
+    "webp": [
+      [
+        960,
+        "assets/condo-guide/ocean-club-alt-960.webp"
+      ],
+      [
+        1600,
+        "assets/condo-guide/ocean-club-alt-1600.webp"
+      ],
+      [
+        3200,
+        "assets/condo-guide/ocean-club-alt.webp"
+      ]
+    ],
+    "width": 7008
+  },
+  "assets/condo-guide/palace-pier-building.jpg": {
+    "height": 1600,
+    "og": "assets/condo-guide/palace-pier-building-1200.jpg",
+    "webp": [
+      [
+        960,
+        "assets/condo-guide/palace-pier-building-960.webp"
+      ],
+      [
+        1200,
+        "assets/condo-guide/palace-pier-building.webp"
+      ]
+    ],
+    "width": 1200
+  },
+  "assets/condo-guide/palace-pier-exterior.jpg": {
+    "height": 1600,
+    "og": "assets/condo-guide/palace-pier-exterior-1200.jpg",
+    "webp": [
+      [
+        960,
+        "assets/condo-guide/palace-pier-exterior-960.webp"
+      ],
+      [
+        1200,
+        "assets/condo-guide/palace-pier-exterior.webp"
+      ]
+    ],
+    "width": 1200
+  },
+  "assets/condo-guide/palace-place-building.jpg": {
+    "height": 4672,
+    "og": "assets/condo-guide/palace-place-building-1200.jpg",
+    "webp": [
+      [
+        960,
+        "assets/condo-guide/palace-place-building-960.webp"
+      ],
+      [
+        1600,
+        "assets/condo-guide/palace-place-building-1600.webp"
+      ],
+      [
+        3200,
+        "assets/condo-guide/palace-place-building.webp"
+      ]
+    ],
+    "width": 7008
+  },
+  "assets/condo-guide/riva-del-lago-building.jpg": {
+    "height": 1707,
+    "og": "assets/condo-guide/riva-del-lago-building-1200.jpg",
+    "webp": [
+      [
+        960,
+        "assets/condo-guide/riva-del-lago-building-960.webp"
+      ],
+      [
+        1600,
+        "assets/condo-guide/riva-del-lago-building-1600.webp"
+      ],
+      [
+        2560,
+        "assets/condo-guide/riva-del-lago-building.webp"
+      ]
+    ],
+    "width": 2560
+  },
+  "assets/condo-guide/south-beach-building.jpg": {
+    "height": 1361,
+    "og": "assets/condo-guide/south-beach-building-1200.jpg",
+    "webp": [
+      [
+        960,
+        "assets/condo-guide/south-beach-building-960.webp"
+      ],
+      [
+        1600,
+        "assets/condo-guide/south-beach-building-1600.webp"
+      ],
+      [
+        1920,
+        "assets/condo-guide/south-beach-building.webp"
+      ]
+    ],
+    "width": 1920
+  },
+  "assets/condo-guide/waterscapes.jpg": {
+    "height": 1667,
+    "og": "assets/condo-guide/waterscapes-1200.jpg",
+    "webp": [
+      [
+        960,
+        "assets/condo-guide/waterscapes-960.webp"
+      ],
+      [
+        1600,
+        "assets/condo-guide/waterscapes-1600.webp"
+      ],
+      [
+        2500,
+        "assets/condo-guide/waterscapes.webp"
+      ]
+    ],
+    "width": 2500
+  },
+  "assets/neighbourhoods/alderwood-commons.jpg": {
+    "height": 2304,
+    "webp": [
+      [
+        2400,
+        "assets/neighbourhoods/alderwood-commons.webp"
+      ]
+    ],
+    "width": 3072
+  },
+  "assets/neighbourhoods/alderwood.jpg": {
+    "height": 1200,
+    "webp": [
+      [
+        1800,
+        "assets/neighbourhoods/alderwood.webp"
+      ]
+    ],
+    "width": 1800
+  },
+  "assets/neighbourhoods/humber-bay.jpg": {
+    "height": 844,
+    "webp": [
+      [
+        1920,
+        "assets/neighbourhoods/humber-bay.webp"
+      ]
+    ],
+    "width": 1920
+  },
+  "assets/neighbourhoods/long-branch-commons.jpg": {
+    "height": 2160,
+    "webp": [
+      [
+        2400,
+        "assets/neighbourhoods/long-branch-commons.webp"
+      ]
+    ],
+    "width": 3840
+  },
+  "assets/neighbourhoods/long-branch.jpg": {
+    "height": 1440,
+    "webp": [
+      [
+        1920,
+        "assets/neighbourhoods/long-branch.webp"
+      ]
+    ],
+    "width": 1920
+  },
+  "assets/neighbourhoods/mimico-commons.jpg": {
+    "height": 2883,
+    "webp": [
+      [
+        2400,
+        "assets/neighbourhoods/mimico-commons.webp"
+      ]
+    ],
+    "width": 3840
+  },
+  "assets/neighbourhoods/mimico.jpg": {
+    "height": 683,
+    "webp": [
+      [
+        1024,
+        "assets/neighbourhoods/mimico.webp"
+      ]
+    ],
+    "width": 1024
+  },
+  "assets/neighbourhoods/new-toronto-commons.jpg": {
+    "height": 2560,
+    "webp": [
+      [
+        2400,
+        "assets/neighbourhoods/new-toronto-commons.webp"
+      ]
+    ],
+    "width": 3840
+  },
+  "assets/neighbourhoods/new-toronto.jpg": {
+    "height": 1192,
+    "webp": [
+      [
+        1800,
+        "assets/neighbourhoods/new-toronto.webp"
+      ]
+    ],
+    "width": 1800
+  },
+  "assets/neighbourhoods/stonegate-queensway-commons.jpg": {
+    "height": 2560,
+    "webp": [
+      [
+        2400,
+        "assets/neighbourhoods/stonegate-queensway-commons.webp"
+      ]
+    ],
+    "width": 3840
+  },
+  "assets/neighbourhoods/stonegate-queensway.jpg": {
+    "height": 1117,
+    "webp": [],
+    "width": 1800
+  }
+}
