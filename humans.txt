@@ -5,7 +5,7 @@ Case study: https://wanshulu.com/project/opening-doors/
 Location: Toronto, Ontario, Canada
 
 /* SITE */
-Client: Josh Schwartz, Sales Representative, Snobar Realty Group Inc., Brokerage
+Client: Josh Schwartz, Sales Representative, Right at Home Realty, Brokerage
 Launched: 2026
 Work by Wanshu Lu on this project:
 - Website design and build (openingdoorsforu.com)

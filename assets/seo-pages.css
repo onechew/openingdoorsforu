@@ -230,17 +230,17 @@ img { max-width: 100%; height: auto; display: block; }
   white-space: nowrap;
 }
 
-.brand-snobar {
+.brand-brokerage {
   display: block;
-  height: 34px;
+  height: 46px;
   width: auto;
   max-width: none;
   flex: 0 0 auto;
-  opacity: 0.92;
+  opacity: 1;
 }
 
 @media (max-width: 1280px) {
-  .brand-snobar {
+  .brand-brokerage {
     display: none;
   }
 
@@ -250,7 +250,7 @@ img { max-width: 100%; height: auto; display: block; }
 }
 
 @media (max-width: 720px) {
-  .brand-snobar {
+  .brand-brokerage {
     display: none;
   }
 }
@@ -4350,7 +4350,7 @@ button.btn.copy-email[data-tip]::after {
   max-height: 72px;
 }
 
-.about-brokerage--snobar img {
+.about-brokerage--main img {
   max-height: 56px;
   max-width: 160px;
 }

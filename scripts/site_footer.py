@@ -27,7 +27,7 @@ def render_site_footer(*, root_href: str = "", note_extra: str = "") -> str:
           <a href="/privacy/">Privacy</a> ·
           <a href="/about/">About</a>
         </p>
-        <div>Josh Schwartz · Sales Representative · Snobar</div>
+        <div>Josh Schwartz · Sales Representative · Right at Home Realty</div>
       </div>
       <p class="footer-note">
         © <span id="year">2026</span> Design by <a href="https://wanshulu.com/project/opening-doors/" target="_blank" rel="noopener">Wanshu Lu</a>

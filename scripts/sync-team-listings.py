@@ -360,7 +360,7 @@ def convert(prop: dict) -> dict:
     if status_raw and status_raw.lower() not in {"active", "new", "price change"}:
         # Skip non-active inventory rather than mislabel
         raise ValueError(f"Non-active status for {mls}: {status_raw}")
-    office = ((prop.get("office") or {}).get("name") or "Snobar Realty Group Inc.").strip()
+    office = ((prop.get("office") or {}).get("name") or "Right at Home Realty").strip()
     img = photo_url(prop)
     if not img or "listing-placeholder" in img or not photo_is_live(img):
         raise ValueError(f"Missing or dead photo for {mls}")

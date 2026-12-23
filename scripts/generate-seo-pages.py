@@ -161,7 +161,7 @@ CITIES = {
         "description": "South Etobicoke realtor Josh Schwartz: Humber Bay Shores, Mimico and wider Etobicoke. Current listings, recent sold and leased homes, condo and neighbourhood guides.",
         "facts": {'about': "Toronto's west side, from the Humber River to the Mississauga border.", 'housing': 'Lake shore condos in Humber Bay Shores and Mimico. Detached homes and bungalows inland.', 'getting': 'Line 2 subway to Kipling, Lakeshore West GO trains at Mimico and Long Branch, and the Gardiner, QEW and Highway 427.', 'schools': "Humber College's Lakeshore campus and Etobicoke School of the Arts are in the south end."},
         "lead": "Toronto's west side: lake shore condos in Humber Bay Shores and Mimico, and family streets inland.",
-        "about": "Etobicoke is a primary focus for Josh Schwartz and Opening Doors For U. From Mimico and the lake shore to Islington and inland family streets, he helps clients buy, sell, and lease with practical guidance. He works with Thapar Team through Snobar Realty Group Inc., Brokerage.",
+        "about": "Etobicoke is a primary focus for Josh Schwartz and Opening Doors For U. From Mimico and the lake shore to Islington and inland family streets, he helps clients buy, sell, and lease with practical guidance. He works with Thapar Team through Right at Home Realty, Brokerage.",
         "schools": [
             "Families often compare schools across south Etobicoke and inland neighbourhoods when choosing between houses and condos.",
             "Proximity to parks, the waterfront trail, and community centres matters as much as classroom rankings for many buyers.",
@@ -344,7 +344,7 @@ def page_shell(
     json_ld: dict | None = None,
     og_image: str | None = None,
 ) -> str:
-    css = asset_href("assets/seo-pages.css", depth) + "?v=20261215header4"
+    css = asset_href("assets/seo-pages.css", depth) + "?v=20261223rah"
     icon_svg = asset_href("assets/js.svg", depth)
     icon_png = asset_href("assets/favicon-48.png", depth)
     icon_apple = asset_href("apple-touch-icon.png", depth)
@@ -354,7 +354,7 @@ def page_shell(
         home += "/"
     brand_home = "/"
     logo_js = asset_href("assets/js-on-light.svg", depth)
-    logo_snobar = asset_href("assets/snobar-dark.svg", depth)
+    logo_brokerage = asset_href("assets/right-at-home-dark.svg", depth)
     fonts = """
   <link rel="preload" href="{jakarta}" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="{cormorant}" as="font" type="font/woff2" crossorigin />
@@ -409,9 +409,9 @@ def page_shell(
         <div class="brand-lockup">
           <span class="brand-name">Josh Schwartz</span>
           <img
-            class="brand-snobar"
-            src="{logo_snobar}"
-            alt="Snobar Realty Group Inc., Brokerage"
+            class="brand-brokerage"
+            src="{logo_brokerage}"
+            alt="Right at Home Realty, Brokerage"
           />
         </div>
       </a>
@@ -705,7 +705,7 @@ def cards_html(
         loc = item.get("location") or item.get("area") or ""
         attr = ""
         if item.get("kind") == "team" or item.get("source") == "thapar":
-            note = item.get("attribution") or "Listed with Snobar Realty Group Inc. · Thapar Team"
+            note = item.get("attribution") or "Listed with Right at Home Realty · Thapar Team"
             attr = f'<p class="card-meta card-attr">{esc(note)}</p>'
         bits.append(
             f"""

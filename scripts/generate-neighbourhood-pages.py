@@ -678,7 +678,7 @@ def build_page(n: dict) -> tuple[str, str]:
         )
     realtor_q = f"Who can help me buy, sell or lease in {name}?"
     realtor_a = (
-        "Josh Schwartz, Sales Representative with Snobar Realty Group Inc., Brokerage "
+        "Josh Schwartz, Sales Representative with Right at Home Realty, Brokerage "
         "(RECO 4781243). Call or text +1-647-360-8179."
     )
     faq_pairs: list[tuple[str, str]] = []

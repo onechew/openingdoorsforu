@@ -112,7 +112,7 @@ def page_shell(
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0..1,0&display=swap" />
-  <link rel="stylesheet" href="{prefix}assets/seo-pages.css?v=20261215header4" />{ld}
+  <link rel="stylesheet" href="{prefix}assets/seo-pages.css?v=20261223rah" />{ld}
 </head>
 <body>
   <header class="site-header">
@@ -123,7 +123,7 @@ def page_shell(
         </div>
         <div class="brand-lockup">
           <span class="brand-name">Josh Schwartz</span>
-          <img class="brand-snobar" src="{prefix}assets/snobar-dark.svg" alt="Snobar Realty Group Inc., Brokerage" />
+          <img class="brand-brokerage" src="{prefix}assets/right-at-home-dark.svg" alt="Right at Home Realty, Brokerage" />
         </div>
       </a>
       <nav class="nav-links" id="primaryNav" aria-label="Primary navigation">
@@ -1564,7 +1564,7 @@ def write_building(b: dict) -> None:
             ),
             (
                 f"Who can help me buy, sell or lease at {b['name']}?",
-                "Josh Schwartz, Sales Representative with Snobar Realty Group Inc., Brokerage. "
+                "Josh Schwartz, Sales Representative with Right at Home Realty, Brokerage. "
                 "Call or text +1-647-360-8179.",
             ),
         ]
