@@ -655,7 +655,7 @@ def page_shell(
     }})();
   </script>
 {footer_js}
-<script src="/assets/snow.js?v=20261224z" defer></script>
+<script src="/assets/snow.js?v=20261224zb" defer></script>
 </body>
 </html>
 """)
@@ -1611,7 +1611,7 @@ def write_sold_hub_page() -> list[tuple[str, str, str]]:
 </head>
 <body>
   <p><a href="{target}">Sold &amp; Leased homes</a></p>
-<script src="/assets/snow.js?v=20261224z" defer></script>
+<script src="/assets/snow.js?v=20261224zb" defer></script>
 </body>
 </html>
 """

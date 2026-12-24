@@ -6054,13 +6054,20 @@
       0% { transform: translate(0.5ch, -0.7em) scale(0.3); opacity: 0; }
       8% { opacity: 1; }
       82% { opacity: 0.9; }
-      100% { transform: translate(13ch, calc(var(--rise, -2.6em) * 0.6)) scale(0.9); opacity: 0; }
+      100% { transform: translate(13ch, calc(var(--rise, -2.6em) * 0.25)) scale(0.7); opacity: 0; }
     }
 
     @media (max-width: 900px) {
       .ascii-puff { animation-name: ascii-puff-small; }
+      /* Room above the chimney so the puffs never cross the social icons */
+      .contact-bar-social { margin-bottom: 44px; }
+      .footer-note { text-wrap: balance; }
       /* Narrow screens have a shorter path, so fewer puffs keep them apart */
       .ascii-puff:nth-of-type(even) { display: none; }
+    }
+
+    @media (min-width: 601px) and (max-width: 900px) {
+      .contact-bar-social { margin-bottom: 100px; }
     }
 
     /* Above © Design by Wanshu Lu */
@@ -7282,8 +7289,26 @@
 
       .hero-inner {
         justify-content: center;
-        padding: 88px 0 28px;
+        padding: 128px 0 28px;
         gap: 0;
+      }
+
+      .hero-subtitle {
+        translate: 0 -14px;
+        text-wrap: balance;
+      }
+
+      .hero-actions {
+        translate: 0 -30px;
+      }
+
+      /* Portrait sits closer to the name; the name stays flat pure white */
+      .hero .agent-photo-frame {
+        translate: 0 8px;
+      }
+
+      .hero h1 {
+        text-shadow: none;
       }
 
       .agent-photo-frame {
@@ -9788,7 +9813,7 @@
           <a href="/privacy/">Privacy</a> ·
           <a href="/about/">About</a>
         </p>
-        <div>Josh Schwartz · Sales Representative · Right at Home Realty</div>
+        <div>Josh Schwartz · Sales Representative · <span style="white-space:nowrap">Right at Home Realty</span></div>
       </div>
       <p class="footer-note">
         <a href="https://wanshulu.com/project/opening-doors/" target="_blank" rel="noopener">© <span id="year">2026</span> Design by Wanshu Lu</a>
@@ -13194,6 +13219,6 @@ ___,,_____\\|/___,,_____|________\\|/_____,,___`
       }
     })();
   </script>
-  <script src="assets/snow.js?v=20261224z" defer></script>
+  <script src="assets/snow.js?v=20261224zb" defer></script>
 </body>
 </html>

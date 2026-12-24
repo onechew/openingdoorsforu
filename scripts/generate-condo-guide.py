@@ -432,7 +432,7 @@ def page_shell(
     }});
   </script>
 {footer_js}
-<script src="/assets/snow.js?v=20261224z" defer></script>
+<script src="/assets/snow.js?v=20261224zb" defer></script>
 </body>
 </html>
 """)

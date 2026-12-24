@@ -19,11 +19,15 @@
     "@keyframes site-snow{from{transform:translateY(0)}to{transform:translateY(calc(100vh + 32px))}}" +
     "@keyframes site-snow-sway{from{margin-left:-7px}to{margin-left:7px}}" +
     ".agent-photo-frame{position:relative}" +
+    /* Keep the name above the portrait's soft shadow, otherwise it looks grey */
+    ".hero h1,.hero-eyebrow{position:relative;z-index:1}" +
     ".holiday-hello{position:absolute;left:calc(100% + 14px);top:10px;transform:translateX(-6px);opacity:0;" +
     "white-space:nowrap;padding:9px 15px;border-radius:19px;background:#F2EFE4;color:#14161a;font-weight:500;font-size:15px;line-height:1.15;" +
     "letter-spacing:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease}" +
     ".holiday-hello::after{content:'';position:absolute;left:-6px;bottom:0;width:18px;height:16px;background:url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2018%2016%27%3E%3Cpath%20fill%3D%27%23F2EFE4%27%20d%3D%27M10%200C10%208%206%2013%200%2016c7%201%2014-1%2018-6V0z%27/%3E%3C/svg%3E\") no-repeat center/100% 100%}" +
     ".agent-photo-frame:hover .holiday-hello{opacity:1;transform:translateX(0)}" +
+    /* Phones: no room beside the portrait, so the bubble sits just above it */
+    "@media (max-width:700px){.holiday-hello{left:66%;top:-44px}}" +
     ".snow-cap{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none;transform-origin:50% 50%;transition:opacity 5s ease}" +
     ".snow-cap.is-off{opacity:0}" +
         ".snow-ball{position:absolute;border-radius:52% 48% 50% 50%;background:#FBFAF6;pointer-events:none}";
