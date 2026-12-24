@@ -4351,8 +4351,9 @@ button.btn.copy-email[data-tip]::after {
 }
 
 .about-brokerage--main img {
-  max-height: 56px;
-  max-width: 160px;
+  height: 72px;
+  max-height: 72px;
+  max-width: none;
 }
 
 .about-brokerage--thapar img {
@@ -4516,7 +4517,7 @@ button.btn.copy-email[data-tip]::after {
 /* Design credit link: looks exactly like the surrounding footer text, no hover change */
 .site-footer .footer-note a,
 .site-footer .footer-note a:hover,
-.site-footer .footer-note a:focus { color: inherit !important; text-decoration: none !important; cursor: default; transform: none; box-shadow: none; }
+.site-footer .footer-note a:focus { color: inherit !important; text-decoration: none !important; cursor: pointer; transform: none; box-shadow: none; }
 
 /* Neighbourhood guide layout */
 .hood-hero-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 44px; align-items: center; }

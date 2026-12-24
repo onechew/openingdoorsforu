@@ -344,7 +344,7 @@ def page_shell(
     json_ld: dict | None = None,
     og_image: str | None = None,
 ) -> str:
-    css = asset_href("assets/seo-pages.css", depth) + "?v=20261223rah"
+    css = asset_href("assets/seo-pages.css", depth) + "?v=20261224b"
     icon_svg = asset_href("assets/js.svg", depth)
     icon_png = asset_href("assets/favicon-48.png", depth)
     icon_apple = asset_href("apple-touch-icon.png", depth)
@@ -408,11 +408,6 @@ def page_shell(
         </div>
         <div class="brand-lockup">
           <span class="brand-name">Josh Schwartz</span>
-          <img
-            class="brand-brokerage"
-            src="{logo_brokerage}"
-            alt="Right at Home Realty, Brokerage"
-          />
         </div>
       </a>
       <nav class="nav-links" id="primaryNav" aria-label="Primary navigation">
@@ -660,6 +655,7 @@ def page_shell(
     }})();
   </script>
 {footer_js}
+<script src="/assets/snow.js?v=20261224z" defer></script>
 </body>
 </html>
 """)
@@ -1615,6 +1611,7 @@ def write_sold_hub_page() -> list[tuple[str, str, str]]:
 </head>
 <body>
   <p><a href="{target}">Sold &amp; Leased homes</a></p>
+<script src="/assets/snow.js?v=20261224z" defer></script>
 </body>
 </html>
 """

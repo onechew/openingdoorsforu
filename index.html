@@ -6017,12 +6017,50 @@
     /* Above Sales Representative */
     .ascii-house {
       left: auto;
-      right: max(-36px, calc((100% - var(--max)) / 2 - 56px));
+      right: max(12px, calc((100% - var(--max)) / 2 - 8px));
       transform: scale(0.92);
       transform-origin: bottom right;
       color: rgba(194, 199, 208, 0.82);
       z-index: 3;
       text-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    /* Puffs of cloud from the chimney, drifting right one by one */
+    .ascii-puff {
+      position: absolute;
+      left: 24.5ch;
+      bottom: 100%;
+      margin: 0;
+      font: inherit;
+      font-weight: 700;
+      line-height: 1;
+      white-space: pre;
+      color: rgba(214, 219, 228, 0.95);
+      -webkit-text-stroke: 0.5px currentColor;
+      opacity: 0;
+      transform-origin: 20% 100%;
+      animation: ascii-puff 13s linear infinite;
+      will-change: transform, opacity;
+    }
+
+    @keyframes ascii-puff {
+      0% { transform: translate(0.5ch, -0.7em) scale(0.3); opacity: 0; }
+      8% { opacity: 1; }
+      82% { opacity: 0.9; }
+      100% { transform: translate(calc(var(--far, 34) * 1ch), var(--rise, -2.6em)) scale(1); opacity: 0; }
+    }
+
+    @keyframes ascii-puff-small {
+      0% { transform: translate(0.5ch, -0.7em) scale(0.3); opacity: 0; }
+      8% { opacity: 1; }
+      82% { opacity: 0.9; }
+      100% { transform: translate(13ch, calc(var(--rise, -2.6em) * 0.6)) scale(0.9); opacity: 0; }
+    }
+
+    @media (max-width: 900px) {
+      .ascii-puff { animation-name: ascii-puff-small; }
+      /* Narrow screens have a shorter path, so fewer puffs keep them apart */
+      .ascii-puff:nth-of-type(even) { display: none; }
     }
 
     /* Above © Design by Wanshu Lu */
@@ -6470,7 +6508,7 @@
     .footer-note a:focus {
       color: inherit !important;
       text-decoration: none !important;
-      cursor: default;
+      cursor: pointer;
     }
 
     .footer-note {
@@ -7455,11 +7493,6 @@
         </div>
         <div class="brand-lockup">
           <span class="brand-name">Josh Schwartz</span>
-          <img
-            class="brand-brokerage"
-            src="assets/right-at-home.svg"
-            alt="Right at Home Realty, Brokerage"
-          />
         </div>
       </a>
 
@@ -9758,7 +9791,7 @@
         <div>Josh Schwartz · Sales Representative · Right at Home Realty</div>
       </div>
       <p class="footer-note">
-        © <span id="year">2026</span> Design by <a href="https://wanshulu.com/project/opening-doors/" target="_blank" rel="noopener">Wanshu Lu</a>
+        <a href="https://wanshulu.com/project/opening-doors/" target="_blank" rel="noopener">© <span id="year">2026</span> Design by Wanshu Lu</a>
       </p>
     </div>
   </footer>
@@ -9774,7 +9807,7 @@
   </button>
 
   <script src="assets/site-footer.js?v=20261025navmenu" defer></script>
-  <script src="assets/active-listings.js?v=20261223rah"></script>
+  <script src="assets/active-listings.js?v=20261224b"></script>
   <script>
     const header = document.getElementById("siteHeader");
     const backToTop = document.getElementById("backToTop");
@@ -13083,6 +13116,22 @@ ___,,_____\\|/___,,_____|________\\|/_____,,___`
       }
 
       houseEl.textContent = houseArt;
+      /* Uneven timing, height and reach so the puffs don't march out in a row */
+      [
+        [" .--.\n(    )\n `--'", 0, 13, -2.4, 34],
+        [" .-.\n(   )\n `-'", -3.1, 13, -3.0, 34],
+        [" .---.\n(     )\n `---'", -6.6, 13, -2.5, 34],
+        [" .-.\n(   )\n `-'", -9.7, 13, -3.2, 34]
+      ].forEach(([art, delay, duration, rise, far]) => {
+        const puff = document.createElement("span");
+        puff.className = "ascii-puff";
+        puff.textContent = art;
+        puff.style.animationDelay = delay + "s";
+        puff.style.animationDuration = duration + "s";
+        puff.style.setProperty("--rise", rise + "em");
+        puff.style.setProperty("--far", far);
+        houseEl.appendChild(puff);
+      });
 
       const desktopMq = window.matchMedia("(min-width: 901px)");
       let frame = 0;
@@ -13145,5 +13194,6 @@ ___,,_____\\|/___,,_____|________\\|/_____,,___`
       }
     })();
   </script>
+  <script src="assets/snow.js?v=20261224z" defer></script>
 </body>
 </html>

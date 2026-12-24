@@ -968,6 +968,7 @@ def write_humber_bay_redirect() -> None:
 </head>
 <body>
   <p>This page has moved to <a href="{target}">Humber Bay Shores Real Estate &amp; Condos</a>.</p>
+<script src="/assets/snow.js?v=20261224z" defer></script>
 </body>
 </html>
 """,
@@ -995,6 +996,7 @@ def write_neighbourhood_pages() -> list[tuple[str, str, str]]:
 </head>
 <body>
   <p>See <a href="../#neighbourhoods">South Etobicoke neighbourhoods</a>.</p>
+<script src="/assets/snow.js?v=20261224z" defer></script>
 </body>
 </html>
 """,
@@ -1020,6 +1022,7 @@ def write_neighbourhood_pages() -> list[tuple[str, str, str]]:
 </head>
 <body>
   <p>See <a href="../../#neighbourhoods">South Etobicoke neighbourhoods</a>.</p>
+<script src="/assets/snow.js?v=20261224z" defer></script>
 </body>
 </html>
 """,
