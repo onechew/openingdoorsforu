@@ -55,7 +55,7 @@
       "builder": "Camrost-Felcorp",
       "yearBuilt": 2013,
       "floors": 30,
-      "units": 367
+      "units": 372
     },
     {
       "name": "Westlake Phase I",
@@ -77,7 +77,7 @@
       "name": "Westlake Phase III",
       "address": "2212 Lake Shore Blvd W",
       "builder": "Onni Group",
-      "yearBuilt": null,
+      "yearBuilt": 2015,
       "floors": 47,
       "units": 428
     },
@@ -112,9 +112,9 @@
       "name": "Minto Longbranch",
       "address": "3600 Lake Shore Blvd W",
       "builder": "Minto Communities",
-      "yearBuilt": 2019,
+      "yearBuilt": 2018,
       "floors": 4,
-      "units": 982
+      "units": 463
     },
     {
       "name": "Longhaven Townhomes",
@@ -139,13 +139,13 @@
       "address": "784 The Queensway",
       "builder": "Urban Capital",
       "yearBuilt": 2020,
-      "floors": null,
+      "floors": 8,
       "units": 170
     },
     {
       "name": "859 West Condos",
       "address": "859 The Queensway",
-      "builder": "",
+      "builder": "First Avenue Properties, Latch Developments",
       "yearBuilt": 2021,
       "floors": 14,
       "units": 228
@@ -153,7 +153,7 @@
     {
       "name": "The Queensview at Backyard",
       "address": "25 Neighbourhood Ln",
-      "builder": "",
+      "builder": "VANDYK Properties",
       "yearBuilt": 2023,
       "floors": 10,
       "units": 134
@@ -358,8 +358,18 @@
       "image": "assets/buildings/ice-condos.webp",
       "pool": "Indoor pool",
       "amenities": [
-        "PATH link to Union Station"
-      ]
+        "Hot tub",
+        "Cold plunge",
+        "Sauna",
+        "Steam room",
+        "Theatre room",
+        "Party room",
+        "Business centre",
+        "Children's play room",
+        "PATH link to Union Station",
+        "Concierge"
+      ],
+      "gym": "Fitness centre and yoga studio"
     },
     {
       "name": "Aura at College Park",
@@ -368,7 +378,35 @@
       "yearBuilt": 2014,
       "floors": 78,
       "units": 995,
-      "image": "assets/buildings/aura.webp"
+      "image": "assets/buildings/aura.webp",
+      "gym": "40,000 sq ft fitness centre",
+      "pool": "No pool listed",
+      "amenities": [
+        "Yoga studio",
+        "Rooftop terrace with BBQs",
+        "Theatre room",
+        "Billiards room",
+        "Cyber lounge",
+        "Party rooms",
+        "Guest suites",
+        "Concierge"
+      ]
+    },
+    {
+      "name": "YC Condos",
+      "address": "7 Grenville St",
+      "builder": "Canderel Residential",
+      "yearBuilt": 2017,
+      "floors": 66,
+      "units": 639,
+      "gym": "Fitness centre and yoga studio",
+      "pool": "Infinity pool on the 66th floor",
+      "amenities": [
+        "Sky lounge on the 64th floor",
+        "Private dining room",
+        "Party room",
+        "Concierge"
+      ]
     },
     {
       "name": "One Bloor",
@@ -377,7 +415,19 @@
       "yearBuilt": 2017,
       "floors": 76,
       "units": 789,
-      "image": "assets/buildings/one-bloor.webp"
+      "image": "assets/buildings/one-bloor.webp",
+      "gym": "Gym with yoga and Pilates studios",
+      "pool": "Indoor and outdoor pools",
+      "amenities": [
+        "Spa with hot and cold plunge pools",
+        "Saunas and steam rooms",
+        "Hot tubs",
+        "Terrace with BBQs",
+        "Billiards room",
+        "Media lounge",
+        "Party rooms",
+        "Concierge"
+      ]
     },
     {
       "name": "Maple Leaf Square",
@@ -401,7 +451,20 @@
       "yearBuilt": 2017,
       "floors": "66 · 62",
       "units": 1305,
-      "image": "assets/buildings/harbour-plaza.webp"
+      "image": "assets/buildings/harbour-plaza.webp",
+      "gym": "Fitness centre, Pure Fitness membership",
+      "pool": "Indoor pool",
+      "amenities": [
+        "Steam rooms",
+        "Outdoor terrace with BBQs",
+        "Theatre lounge",
+        "Games room",
+        "Business centre",
+        "Party room",
+        "Guest suites",
+        "PATH link to Union Station",
+        "Concierge"
+      ]
     },
     {
       "name": "Ten York",
@@ -410,7 +473,21 @@
       "yearBuilt": 2018,
       "floors": 65,
       "units": 725,
-      "image": "assets/buildings/ten-york.webp"
+      "image": "assets/buildings/ten-york.webp",
+      "gym": "Fitness centre with yoga and spin studios",
+      "pool": "Outdoor pool",
+      "amenities": [
+        "Spa",
+        "Sauna",
+        "Juice bar",
+        "Theatre",
+        "Media and games room",
+        "Billiards room",
+        "Party room",
+        "Guest suites",
+        "Sun deck",
+        "Concierge"
+      ]
     },
     {
       "name": "Shangri-La Residences",
@@ -474,7 +551,20 @@
       "yearBuilt": 2015,
       "floors": 58,
       "units": 591,
-      "image": "assets/buildings/l-tower.webp"
+      "image": "assets/buildings/l-tower.webp",
+      "gym": "Gym and yoga studio",
+      "pool": "Indoor pool",
+      "amenities": [
+        "Hot tub",
+        "Sauna",
+        "Spa",
+        "Theatre room",
+        "Library",
+        "Rooftop garden",
+        "Party room",
+        "Guest suites",
+        "Concierge"
+      ]
     },
     {
       "name": "Festival Tower",
@@ -482,7 +572,20 @@
       "builder": "The Daniels Corporation",
       "yearBuilt": 2011,
       "floors": 42,
-      "units": 378
+      "units": 378,
+      "gym": "Gym and yoga studio",
+      "pool": "Indoor pool",
+      "amenities": [
+        "Hot tub",
+        "Sauna",
+        "Spa",
+        "55-seat cinema",
+        "Billiards room",
+        "Rooftop deck",
+        "Party room",
+        "Valet parking",
+        "Concierge"
+      ]
     },
     {
       "name": "Massey Tower",
@@ -509,14 +612,28 @@
       "builder": "Madison Group, Westdale Properties",
       "yearBuilt": 2024,
       "floors": 45,
-      "units": 660
+      "units": 660,
+      "gym": "Fitness centre with spin and yoga studios",
+      "pool": "No pool listed",
+      "amenities": [
+        "Hot tub",
+        "Cold plunge",
+        "Sauna",
+        "Steam room",
+        "Massage room",
+        "Screening room",
+        "Games lounge",
+        "Private dining room",
+        "Outdoor terrace with BBQs",
+        "Concierge"
+      ]
     },
     {
       "name": "The St. Regis Residences",
       "address": "311 Bay St",
       "builder": "Talon International",
       "yearBuilt": 2012,
-      "floors": null,
+      "floors": 65,
       "units": 118,
       "gym": "Exercise centre",
       "pool": "Indoor pool",
@@ -535,7 +652,7 @@
       "builder": "Fernbrook Homes, Cityzen Development Group",
       "yearBuilt": 2012,
       "floors": "56 · 50",
-      "units": null,
+      "units": 884,
       "image": "assets/buildings/absolute-world.webp"
     },
     {
@@ -567,7 +684,7 @@
     {
       "name": "Limelight North Tower",
       "address": "360 & 370 Square One Dr",
-      "builder": "",
+      "builder": "Daniels",
       "yearBuilt": 2012,
       "floors": 32,
       "units": 381
@@ -578,7 +695,7 @@
       "name": "Transit City",
       "address": "5 Buttermill Ave",
       "builder": "CentreCourt, SmartCentres REIT",
-      "yearBuilt": 2021,
+      "yearBuilt": 2020,
       "floors": 55,
       "units": 1700,
       "image": "assets/buildings/transit-city.webp"
@@ -587,9 +704,9 @@
       "name": "Expo City I",
       "address": "2900 Highway 7",
       "builder": "Cortel Group",
-      "yearBuilt": 2017,
-      "floors": 36,
-      "units": 353
+      "yearBuilt": 2016,
+      "floors": 37,
+      "units": 337
     },
     {
       "name": "Charisma",
@@ -744,15 +861,15 @@
         "Car wash",
         "Concierge"
       ],
-      "floors": "88 Palace Pier 16 · 80 Palace Pier 6"
+      "floors": "88 Palace Pier 15 · 80 Palace Pier 6"
     },
     {
       "name": "Voyager I & II at Waterview",
       "address": "2119 & 2121 Lake Shore Blvd W",
       "builder": "Monarch",
       "yearBuilt": 2004,
-      "floors": "2121 Lake Shore 27 · 2119 Lake Shore 15",
-      "units": 506,
+      "floors": "2121 Lake Shore 27 · 2119 Lake Shore 16",
+      "units": 507,
       "gym": "Gym",
       "pool": "Indoor pool",
       "amenities": [
@@ -800,6 +917,63 @@
       "yearBuilt": 2022,
       "floors": 16,
       "units": 174
+    },
+    {
+      "name": "South Beach Condos and Lofts II",
+      "address": "90 Park Lawn Rd",
+      "builder": "Amexon Development Corporation",
+      "yearBuilt": 2013,
+      "floors": 27,
+      "units": 313
+    },
+    {
+      "name": "Westlake Encore",
+      "address": "10 Park Lawn Rd",
+      "builder": "Onni Group",
+      "yearBuilt": 2018,
+      "floors": 46,
+      "units": 523
+    },
+    {
+      "name": "Hearthstone by the Bay",
+      "address": "3 Marine Parade Dr",
+      "builder": "Davies Smith Developments",
+      "yearBuilt": 2010,
+      "floors": 18,
+      "units": 144
+    },
+    {
+      "name": "Waterford Towers",
+      "address": "2083, 2087 & 2095 Lake Shore Blvd W",
+      "builder": "Canderel Stoneridge",
+      "yearBuilt": 2005,
+      "floors": 17,
+      "units": 284
+    },
+    {
+      "name": "Grenadier Landing",
+      "address": "5 Marine Parade Dr",
+      "builder": "Davies Smith Developments",
+      "yearBuilt": 2003,
+      "floors": 12,
+      "units": 259
+    },
+    {
+      "name": "Lakeside Place",
+      "address": "2067 Lake Shore Blvd W",
+      "builder": "Intracorp",
+      "yearBuilt": 2002,
+      "floors": 13,
+      "units": 92
+    },
+    {
+      "name": "Water's Edge at the Cove",
+      "address": "2163 Lake Shore Blvd W",
+      "builder": "The Conservatory Group",
+      "yearBuilt": 2025,
+      "floors": 56,
+      "units": 602,
+      "slug": "waters-edge-at-the-cove"
     }
   ]
 }

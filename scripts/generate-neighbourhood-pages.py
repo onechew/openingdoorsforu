@@ -68,7 +68,7 @@ SEO = {
     },
     "humber-bay-shores": {
         "title": "Humber Bay Shores Real Estate & Condos | Josh Schwartz",
-        "description": "Humber Bay Shores condos and real estate: {building_count} building guides, waterfront trails, transit to downtown, and recent results from local realtor Josh Schwartz.",
+        "description": "Humber Bay Shores condos and real estate: {building_count} condo buildings, waterfront trails, transit to downtown, and recent results from local realtor Josh Schwartz.",
         "geo": (43.6226, -79.4793),
         "condo_area": "humber",
     },
@@ -377,8 +377,8 @@ NEIGHBOURHOODS = [{'slug': 'mimico',
                'and lookouts toward the downtown skyline. The Martin Goodman Trail crosses the '
                'Humber Bay Arch Bridge to Sunnyside and High Park. Restaurants and cafes line Marine Parade '
                "Drive, and the Humber Bay Shores Farmers' Market sets up in the park on Saturdays.",
-  'housing': 'Eighteen condo buildings are listed here. Palace Pier (1978) and Palace Place (1993) have the '
-             'largest suites, starting above 800 sq ft. Most of the rest were built from 2000 to 2022. They '
+  'housing': 'Twenty-five condo buildings are listed here. Palace Pier (1978) and Palace Place (1993) have the '
+             'largest suites, starting above 800 sq ft. Most of the rest were built from 2000 to 2025. They '
              'are newer and taller, up to 66 storeys at Eau Du Soleil, and many have suites that start '
              'under 500 sq ft.',
   'transit': 'TTC streetcars on Lake Shore Boulevard West, the Gardiner from Park Lawn Road, and Mimico GO '
@@ -645,9 +645,15 @@ def build_page(n: dict) -> tuple[str, str]:
         seo.get("description")
         or f"{name} in Etobicoke with Josh Schwartz. Lifestyle, housing mix, transit context, "
         f"and clear local guidance for buyers, sellers, and renters."
-    ).format(building_count=len(area_blds))
+    ).format(building_count=len(_area_table_rows(n, depth)) or len(area_blds))
     img = asset_href(web_image(n["image"]), depth)
     stats = _building_stats(area_blds)
+    _all_rows = _area_table_rows(n, depth)
+    if _all_rows:
+        stats["building_count"] = len(_all_rows)
+        _yrs = [r["yearBuilt"] for r in _all_rows if isinstance(r.get("yearBuilt"), int)]
+        if _yrs:
+            stats["min_year"], stats["max_year"] = min(_yrs), max(_yrs)
     about_html = "".join(f"<p>{esc(_fill(p, stats))}</p>" for p in n["about"])
     living_cards = "".join(
         f"""
